@@ -1,0 +1,319 @@
+# Chess Middlegame: Strategy, Pawn Structure, and Tactics
+# Source 1: Edward Lasker, Chess Strategy (Project Gutenberg #5614, Chapters II, III, VI)
+#           https://www.gutenberg.org/ebooks/5614
+#           Note: Classical book examples use descriptive notation.
+# Source 2: Wikipedia Chess Tactics Articles (Algebraic notation)
+# Accessed: 2026-12-16
+
+========================================
+PART 1: TACTICS & COMBINATIONS (WIKIPEDIA)
+========================================
+
+### Chess tactic
+Source: https://en.wikipedia.org/wiki/Chess_tactic
+
+In chess, a tactic is a sequence of moves that each makes one or more immediate threats – a check, a material threat, a checkmating sequence threat, or the threat of another tactic or otherwise forcing moves – that culminates in the opponent's being unable to respond to all of the threats without making some kind of concession. Most often, the immediate benefit takes the form of a material advantage or mating attack; however, some tactics are used for defensive purposes and can salvage material that would otherwise be lost, or to induce stalemate in an otherwise lost position. 
+Tactics are usually contrasted with strategy, whereby the individual moves by themselves do not make indefensible threats, and the cumulative advantage of them takes longer to capitalise. The dichotomy can be summarised as tactics concerning short-term play and strategy concerning long-term play. Examples of strategic advantages are weaknesses in, compromised pawn structure in, and sustained pressure on, the opponent's position. Often, to dichotomize strategy and tactics, sequences of moves that make strategic instead of tactical threats or use tactical threats to obtain a strategic advantage are also classified as tactics.
+Tactics usually follow one of a number of repeating patterns; these include forks, skewers, batteries, discovered attacks, undermining, overloading, deflection, pins, and interference. The Encyclopedia of Chess Middlegames gives the following tactics categories: Annihilation of Defense, Blockade, Decoying, Deflection, Demolition of Pawns, Discovered Attack, Double Attack, Interception, Intermediate Move, Overloading, Passed Pawn, Pawns Breakthrough, Pin, Pursuit (perpetual attack), Space Clearance, Trapping a piece, and X-ray Attack. Often tactics of more than one type are conjoined in a combination. 
+
+== Attacking and defending pieces ==
+A piece is said to attack (or threaten) an opponent's piece if, on the next move, it could capture that piece. A piece is said to defend (or protect) a piece of the defender's color if, in case the defended piece were taken by the opponent, the defender could immediately recapture. Attacking a piece usually, but not always (see Sacrifice), forces the opponent to respond if the attacked piece is undefended, or if the attacking piece is of lower value than the one attacked.
+
+When the piece attacked is a king, then a player has at most three options:
+
+capture the attacking piece;
+move the king to an adjacent square that is not under attack;
+interpose another piece in between the king and the attacking piece (if the attacker is not a knight and is not directly adjacent to the attacked king).
+When the attacked piece is not a king, a player may have additional options, beyond the ones listed above:
+
+move the attacked piece to a square where it will not be under attack, or will be defended by another piece;
+move the attacked piece to a different attacked square, where a capture will result in a more advantageous position;
+defend the attacked piece, permitting an exchange;
+pin the attacking piece so the capture becomes illegal, unprofitable, or less damaging;
+capture a different piece of the opponent;
+allow the attacked piece to be captured without immediate material compensation (i.e. sacrificed) for some other tactical advantage or for tempo;
+employ a zwischenzug (create a counter-threat).
+
+== Gaining material ==
+When a player is able to capture the opponent's piece(s) without losing any of their own (or losing a piece of lesser value), the player is said to have "won material"; i.e., the opponent will have fewer (or less valuable) pieces remaining on the board. The goal of each basic tactic is to win material. At the professional level, often the mere threat of material loss (i.e., an anticipated tactic) induces the opponent to pursue an alternative line.  In amateur games, however, tactics often come to full fruition – unforeseen by the opponent and resulting in material gain and a corresponding, perhaps decisive, advantage. Material gain can be achieved by several different types of tactics.
+
+=== Discovered attack ===
+
+A discovered attack is a move that allows an attack by another piece. A piece is moved away so as to allow the attack of a friendly bishop, rook or queen on an enemy piece. If the attacked piece is the king, the situation is referred to as a discovered check. Discovered attacks are powerful since the moved piece may be able to pose a second threat.
+A special case of a discovered check is a double check, where both the piece being unmasked and the piece being moved (rarely a third piece instead, possible in the case of an en passant capture) attack the enemy king. A double check always forces the opponent to move the king, since it is impossible to defend against attacks from two directions in any other way.
+
+=== Fork ===
+
+A fork is a move that uses one piece to attack two or more of the opponent's pieces simultaneously, with the aim to achieve material advantage, since the opponent can counter only one of the threats. Knights are often used for forks, with their unique moving and jumping ability, which makes them able to attack any enemy piece except for an enemy knight without being attacked in return. A common situation is a knight played to c2 or c7, threatening both the enemy rook and king. Such forks checking a king are particularly effective, because the opponent is forced by the  rules of chess to immediately remove the check to their king. The opponent cannot choose to defend the other piece, or use a zwischenzug (other than a cross check) to complicate the situation. Pawns can also be effective in forking. By moving a pawn forward, it can attack two pieces—one diagonally to the left, and another diagonally to the right, and because it is worth less than all other pieces, it does not matter if either or both forked pieces are defended.
+The queen is also an excellent forking piece, since she can move in eight different directions. However, a queen fork is only useful if both pieces are undefended, or if one is undefended and the other is the enemy's king. The queen is the most valuable attacking piece, so it is usually not profitable for her to capture a defended piece.
+Fork attacks can be either relative (meaning the attacked pieces comprise pawn[s], knight[s], bishop[s], rook[s], or queen[s]), or absolute (one of the attacked pieces is the enemy king, in check). The targets of a fork do not have to be pieces. One or more of the targets can be a mate threat (for example, forking a loose knight and setting up a battery of queen and bishop that creates a mate threat as well) or implied threat (for example, a knight move that forks a loose bishop and also threatens to fork enemy queen and rook).
+
+=== Pin ===
+
+A pin is a move that inhibits an opponent piece from moving, because doing so would expose a more valuable (or vulnerable) piece behind it. Only bishops, rooks, and queens can perform a pin, since they can move more than one square in a straight line. If the pinned piece cannot move because doing so would produce check, the pin is called absolute. If moving the pinned piece would expose a non-king piece, the pin is called relative.
+
+=== Skewer ===
+
+A skewer is a move that attacks two pieces in a line, similar to a pin, except that the enemy piece of greater value is in front of the piece of lesser value. After the more valuable piece moves away, the lesser piece can be captured. Like pins, only queens, rooks, and bishops can perform the skewer, and skewer attacks can be either absolute (the more valuable piece in front is the king, in check) or relative (the piece in front is a non-king piece).
+
+== Pawns ==
+
+The pawn is the least valuable chess piece, so pawns are often used to capture defended pieces. A single pawn typically forces a more powerful piece, such as a rook or a knight, to retreat. The ability to fork two enemy  pieces by advancing a pawn is often a threat. Alternately, a pawn move can itself reveal a discovered attack. When pawns are arranged on a diagonal, with each pawn guarded by the pawn behind it, they form a wall or pawn chain protecting any friendly pieces behind them. A weak pawn structure, with unprotected or isolated pawns ahead of more valuable pieces, can be a decisive weakness. A pawn that has advanced all the way to the opposite side of the board is promoted to any other piece except a king.
+
+== Sacrifices ==
+
+A sacrifice of some material is often necessary to throw the opponent's position out of balance, potentially gaining positional advantage. The sacrificed material is sometimes later offset with a consequent material gain. Pawn sacrifices in the opening are known as gambits; they are usually not intended for material gain, but rather to achieve a more active position.
+Direct attacks against the enemy king are often started by sacrifices. A common example is sacrificing a bishop on h2 or h7, checking the king, who usually must take the bishop. This allows the queen and knight to develop a fulminant attack.
+
+== Zugzwang ==
+
+Zugzwang (German for "compulsion to move") occurs when a player is forced to make an undesirable move. The player is put at a disadvantage because they would prefer to pass and make no move, but a move has to be made, all choices of which weaken their position. Situations involving zugzwang seldom occur before the endgame, where there are fewer choices of available moves.
+
+== Zwischenzug ==
+
+Zwischenzug (German for "intermediate move") is a common tactic in which a player under threat, instead of directly countering or recapturing, introduces an even more devastating threat.  The tactic often involves a new attack against the opponent's queen or king. The opponent then may be forced to address the new threat, abandoning the earlier attack.
+
+---
+
+### Fork (chess)
+Source: https://en.wikipedia.org/wiki/Fork_(chess)
+
+In chess, a fork is a tactic in which a piece attacks multiple enemy pieces simultaneously. The attacker usually aims to capture one of the forked pieces. The defender often cannot counter every threat. A fork is most effective when it is forcing, such as when the king is put in check.
+
+== Terminology ==
+A fork is an example of a double attack. The type of fork is named after the type of forking piece. For example, a fork by a knight is a knight fork. The attacked pieces are forked. If the king is one of the attacked pieces, the term absolute fork is sometimes used, while a fork not involving the enemy king is a relative fork.
+A fork of the king and queen, the highest material-gaining fork possible, is sometimes called a royal fork. A fork of the enemy king, queen, and one (or both) rooks is sometimes called a grand fork. A knight fork of the enemy king, queen, and possibly other pieces is sometimes called a family fork or family check.
+
+== Strategy ==
+While any piece can deliver a fork, knights are particularly effective as the forking piece because they cannot be captured by the non-knight pieces they attack, and as a minor piece they are less valuable than rooks and queens.
+Compared to forks by other pieces, a queen fork requires more specific conditions to be helpful due to the queen's higher value. A queen fork can often lead to material or positional gain, however, when the forked pieces are undefended, poorly coordinated, or when one piece is the king.
+
+== Game examples ==
+
+This example is from the first round of the FIDE World Chess Championship 2004 between Mohamed Tissir and Alexey Dreev.  After 
+
+ 33... Nf2+ 34. Kg1 Nd3
+White resigned. In the final position the black knight forks White's queen and rook; after the queen moves away, Black will win the exchange.
+
+This example is from the ninth round of the Clarin GP Final between Guillermo Soppe and Fernando Braga.  After 
+
+ 40... Qh1+
+White resigned. The only move is 41.Ke2 which enables a royal fork with 41...Nc3+, winning the queen.
+
+In the Two Knights Defense (1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6) after 4.Nc3, Black can eliminate White's e4-pawn immediately with 
+
+4... Nxe4!
+due to the fork trick 
+
+5. Nxe4 d5
+regaining either the bishop or the knight.
+
+---
+
+### Pin (chess)
+Source: https://en.wikipedia.org/wiki/Pin_(chess)
+
+In chess, a pin is a tactic in which a defending piece cannot move out of an attacking piece's line of attack without exposing a more valuable defending piece. Moving the attacking piece to effect the pin is called pinning; the defending piece restricted by the pin is described as pinned. Only a piece that can move any number of squares along a horizontal, vertical, or diagonal line (i.e. a bishop, rook, or queen) can pin. Any piece can be pinned except the king. The pin is one of the most powerful chess tactics.  
+The inverse of a pin is a skewer, in which a more valuable piece under direct attack may move to expose a less valuable piece to an attack.
+
+== Types ==
+
+=== Absolute pin ===
+An absolute pin is one where the piece shielded by the pinned piece is the king. In this case it is illegal to move the pinned piece out of the line of attack, as that would place one's king in check (see diagram). A piece pinned in this way can still give check or defend another piece from capture by the opposing king.
+
+=== Relative pin ===
+A relative pin is one where the piece shielded by the pinned piece is a piece other than the king, but typically is more valuable than the pinned piece. Moving such a pinned piece is legal but may not be prudent, as the shielded piece would then be vulnerable to capture if the pinned piece moving does not put the opponent’s king in check.
+
+=== Partial pin ===
+
+Independently of whether it is absolute or relative, a pin might be a partial pin, in which the pinned piece can still move along the line of the pin, and it might be able to capture the piece that is pinning it, but it cannot leave that line. For example, a rook or queen can be partially pinned along a file or rank, or a bishop or queen can be partially pinned along a diagonal. Capturing the pinning piece can still be advantageous to the pinning player, as in the example diagram (the pinning rook is defended, so capturing it with the queen would lose material).
+A queen can only ever be partially pinned, as she can move in any linear direction, while a knight can only be completely pinned due to its unique movement. The pawn is a more complex case; due to its limited and conditional movement, whether a pin on a pawn is partial depends on the line and direction of the pin and on whether there are opposing pieces available for it to capture.
+It is possible for two opposing pieces to be partially pinning each other.
+
+=== Situational pin ===
+
+Sometimes a piece may be considered to be in a situational pin. Like a relative pin, a situational pin does not legally restrict the piece from moving, but moving the pinned piece out of the line of attack can result in some detriment to the player (e.g. checkmate, immediate loss of the game, occupation of a critical square by the opponent, etc.).
+Consider the diagrammed position with White to move. The black bishop on d5 is unprotected and White can capture it with 1.Nxd5; however, White should not play the capture or otherwise move the knight, due to the skewer attack 1...Rb1+ winning White's rook (the king is forced to move, then 2...Rxh1). It can be said that the white knight is "pinned to the b1-square" rather than pinned to a piece.
+
+=== Cross-pin ===
+A cross-pin consists of two or more pins, of any type, on the same piece. As there is only one king per side, only one of the pins can be absolute, but there are otherwise no restrictions on the types of pins involved.
+
+== Pin combinations ==
+Pinning can also be used in combination with other tactics.  For example, a piece can be pinned to prevent it from moving to attack, or a defending piece can be pinned as part of tactic undermining an opponent's defense. Another tactic which takes advantage of a pin can be called working the pin.  In this tactic, other pieces from the pinning piece's side attack the opposing pinned piece.  Since the pinned piece cannot move out of the line of attack, the player whose piece is pinned may move other pieces to defend the pinned piece, but the pinning player may yet attack with even more pieces, etc. Using a battery of doubled rooks with a queen behind them to this end is known as Alekhine's gun.
+A pinned piece can usually no longer be counted on as a defender of another friendly piece or as an attacker of an opposing piece (unless the subject piece is in the pinning line). A pinned piece can still give check to the opposing king, however, and therefore can still defend friendly pieces against captures made by the enemy king.
+
+== Unpinning ==
+Breaking a pin is called unpinning. This can be done in a number of ways: the piece creating the pin can be captured or chased away; another unit can be moved to block the line of the pin; the unit to which a piece is pinned can be moved; or, a relatively pinned piece can move despite the pin, such as in the Légal Trap and the Elephant Trap.
+
+== Pins commonly seen in gameplay ==
+
+A pinning move that often occurs in openings is Bb5 which, if Black has moved ...Nc6 and ...d6 or ...d5, pins the knight on c6, since moving the knight would expose the king on e8 to check. The same may occur on the other flank, with a bishop on g5; or by Black on White, with a bishop on b4 or g4.
+
+== Examples from games ==
+
+The diagram shows Vladimir Lenin–Maxim Gorky, Capri 1908, with White to move. Black is threatening the following rook sacrifice and forced mate: 27...Rh1+ 28.Kxh1 Qh2#. White cannot play 27.gxh3, because the queen on g3 is pinning the pawn to the g-file. The only move that postpones the mate is 27.Nf4, which temporarily blocks Black's bishop from protecting his queen, but to no avail as Black can simply play 27...Bxf4 renewing the mate threat. Or, Black can respond by mating a different way: 27.Nf4 Qh2+ 28.Kf2 Rhxf3#. In this case, White cannot capture 29.gxf3 because the queen now on h2 pins the pawn to the 2nd rank. With mate being inevitable, White resigned after move 26.
+
+---
+
+### Skewer (chess)
+Source: https://en.wikipedia.org/wiki/Skewer_(chess)
+
+In chess, a skewer is an attack upon two pieces in a line and is similar but opposite to a pin; the difference is that in a skewer, the more valuable piece is the one under direct attack and the less valuable piece is behind it. The opponent is compelled to move the more valuable piece to avoid its capture, thereby exposing the less valuable piece which can then be captured (see chess piece relative value). Only riders (sliding pieces, i.e., bishops, rooks, and queens) can skewer; kings, knights, and pawns cannot.
+
+== Details ==
+Compared to the pin, a passive action with only an implied threat, the skewer is a direct attack upon the more valuable piece, making it generally a much more powerful and effective tactic. The victim of a skewer often cannot avoid losing material; the only question is which material will be lost. The skewer occurs less often than the pin in actual play. When it does occur, however, it is often decisive.
+
+In this diagram, with White to move, the white king and queen are skewered by the black bishop. The rules of chess compel White to get out of check (if possible). After White chooses one of the handful of legal king moves available, Black will capture the white queen.
+
+In this diagram, with Black to move, the black queen and rook are skewered by White's bishop. If Black moves the queen to avoid capture, White can take the rook. Black is likely to move the queen, which is more valuable than the rook, but the choice is still available (unlike the king being skewered as above).
+
+== Examples from games ==
+
+In the game Nigel Short–Rafael Vaganian, Barcelona 1989, White sacrifices a bishop to win a queen by a skewer. White has just played 51.Be5+ skewering Black's king and queen (diagram). If Black responds 51...Kxe5 to avoid the immediate loss of the queen, 52.Qc3+ wins the queen by another skewer, when White will be favored to win. Black resigned in this position.
+
+== Conversion ==
+
+Skewers can be escaped by gaining a tempo with a credible threat. For example, if either defending piece leaves the skewer to give check, the other can be rescued on the next move. The skewer can also be reversed into a discovered attack: if the less valuable piece can attack the skewering piece, making a threat with the more valuable piece allows the defender to capture the attacker first (if the threat does not itself drive off the attacker).
+If there is empty space between the skewering and the skewered pieces, it may be possible to convert the skewer into a pin by moving a lower-valued piece to intervene.
+
+---
+
+### Discovered attack
+Source: https://en.wikipedia.org/wiki/Discovered_attack
+
+In chess, a discovered attack is a direct attack revealed when one piece moves out of the way of another. Discovered attacks can be extremely powerful, as the piece moved can make a threat independently of the piece it reveals.  Like many chess tactics, they often succeed because the opponent would be unable to meet two threats at once unless one of the attacked pieces can simultaneously move away from its own attack and either capture the other attacking piece or else pose a threat serious enough to buy a tempo.  While typically the consequence of a discovered attack is the gain of material, it does not have to do this to be effective; the tactic itself can be used merely to gain a tempo.  If the discovered attack is a check, it is called a discovered check. 
+
+== Types ==
+
+When the moving piece gives check to the opponent's king, the maneuver is often described as a discovered attack with check.  When the discovered attack is itself a check, it is called a discovered check.  If both pieces give check, a double check results.
+Discovered attacks—especially checks—can win material when the moving piece captures or attacks an opposing piece nominally protected by another opposing piece. If the opponent deals with the discovered attack (obligatory if it is a check), the attacking player will have time to return the moving piece out of harm's way.  This scenario is often referred to as a discovered attack (or check) with capture.  A discovered check can also win material if the moving piece ends up attacking another undefended piece.  In this case, it would be impossible for the opponent first to capture the moving piece unless the king can capture. 
+When the moving piece moves to a square from which it threatens to inflict checkmate on the next move, the tactic is called a discovered attack with mate threat.  A discovered checkmate itself is also possible.
+Less often, a move may discover multiple attacks, as in the first diagram where the knight's departure opens two crisscrossing diagonals. And in exceptional circumstances, it is even possible for two checks to be revealed simultaneously. The only way for this to happen in orthodox chess is by way of an en passant capture. In the position shown in the second diagram, Black has just played 1...g7–g5. White replies 2.hxg6e.p.+. The result is a double check: One check is given by the rook, discovered by the capturing pawn's move; the other by the bishop, created by the captured pawn's removal. (The bishop’s check is not a discovered check, as the black pawn is captured and not moved.) Such a check is extremely rare in practical play, but it is sometimes found in problems.
+
+== Example ==
+
+The diagram illustrates a trap in the Advance Variation of the French Defence, based on a discovered attack. If, after 1.e4 e6 2.d4 d5 3.e5 c5 4.c3 Nc6 5.Nf3 Qb6 6.Bd3 cxd4 7.cxd4, Black mistakenly attempts to win White's d-pawn with 7...Nxd4?? 8.Nxd4 Qxd4 (diagram), White can play 9.Bb5+, a discovered attack (White's bishop gets out of the way of White's queen) against Black's queen with check. Black must get out of check, then White can follow up with 10.Qxd4.
+
+========================================
+PART 2: STRATEGY & MIDDLEGAME (EDWARD LASKER)
+========================================
+
+## CHAPTER II HINTS FOR BEGINNERS—ELEMENTARY COMBINATIONS
+
+THE mental development of the chess player is a gradual struggle from a state of chaos to a clear conception of the game. The period required for such development largely depends upon the special gifts the learner may possess, but in the main the question of methods predominates. Most beginners do not trouble very much about any particular plan in their study of chess, but as soon as they have learnt the moves, rush into the turmoil of practical play. It is self-evident that their prospects under such conditions cannot be very bright. The play of a beginner is planless, because he has too many plans, and the capacity for subordinating all his combinations to one leading idea is non- existent. Yet it cannot be denied upon investigation that a certain kind of method is to be found in the play of all beginners, and seems to come to them quite naturally. At first the pawns are pushed forward frantically, because there is no appreciation of the power and value of the pieces. Conscious of the inferiority of the pawns, the beginner does not conclude that it must be advantageous to employ the greater power of the pieces, but is chiefly concerned with attacking the opposing pieces with his pawns in the hope of capturing them. His aim is not to develop his own forces, but to weaken those of his opponent. His combinations are made in the hope that his adversary may not see through them, nor does he trouble much about his opponent’s intentions. When most of his pawns are gone, then only do his pieces get their chance. He has a great liking for the Queen and the Knight, the former because of her tremendous mobility, the latter on account of his peculiar step, which seems particularly adapted to take the enemy by surprise. When watching beginners you will frequently observe numberless moves by a peripatetic Queen, reckless incursions by a Knight into the enemy’s camp, and when the other pieces join in the fray, combination follows combination in bewildering sequence and fantastic chaos. Captures of pieces are planned, mating nets are woven, perhaps with two pieces, against a King’s position, where five pieces are available for defence. This unsteadiness in the first childish stages of development makes it very difficult for the beginner to get a general view of the board. Yet the surprises which each move brings afford him great enjoyment.
+
+A few dozen such games are by no means wasted. After certain particular dispositions of pieces have proved his undoing, the beginner will develop the perception of threats. He sees dangers one or two moves ahead, and thereby reaches the second stage in his development.
+
+His combinations will become more and more sound, he will learn to value his forces more correctly, and therefore to husband his pieces and even his pawns with greater care. In this second stage his strength will increase steadily, but, and this is the drawback, only as far as his power of combination is concerned. Unless a player be exceptionally gifted, he will only learn after years of practice, if at all, what may be termed “positional play.” For that, it is necessary to know how to open a game so as to lay the foundation for a favourable middle game, and how to treat a middle game, without losing sight of the possibilities of the end-game. It is hopeless to try to memorise the various openings which analysis have proved correct, for this empirical method fails as soon as the opponent swerves from the recognised lines of play. One must learn to recognise the characteristics of sound play. They apply to all and any position, and the underlying principles must be propounded in a manner generally applicable. And this brings me to the substance of my subject, round which I will endeavour to build up a system compatible with common sense and logic.
+
+Before I proceed to develop my theme, I shall set down a number of elementary rules which will facilitate the understanding of such simple combinations as occur at every step in chess.
+
+If we ignore the comparatively small proportion of games in which the mating of the opponent’s King is accomplished on a full board, we can describe a normal, average game of chess in the following way. Both sides will employ their available forces more or less advantageously to execute attacking and defensive manœuvres which should gradually lead to exchanges. If one side or the other emerges from the conflict with some material gain, it will generally be possible to force a mate in the end-game, whilst if both sides have succeeded by careful play to preserve equality of material, a draw will generally ensue.
+
+It will be found a little later that a single pawn may suffice, with some few exceptions, to achieve a victory, and we shall adopt the following leading principle for all combinations, viz. loss of material must be avoided, even if only a pawn. It is a good habit to look upon every pawn as a prospective Queen. This has a sobering influence on premature and impetuous plans of attack.
+
+On the other hand, victory is often brought about by a timely sacrifice of material.
+
+But in such cases the sacrificing of material has its compensation in some particular advantage of position. As principles of position are difficult for beginners to grasp, I propose to defer their consideration for the present and to devote my attention first to such combinations as involve questions of material. Let us master a simple device that makes most combinations easy both for attack and defence. It amounts merely to a matter of elementary arithmetic, and if the beginner neglects it, he will soon be at a material disadvantage.
+
+Diagram 4 may serve as an example:
+
+Diag. 4
+
+It is Black’s move, and we will suppose he wishes to play P-K4. A beginner will probably calculate thus: I push on my pawn, he takes with his pawn, my Knight takes, so does his, then my Bishop takes, and so on. This is quite wrong, and means waste of time and energy.
+
+When the beginner considers a third or fourth move in such a combination, he will already have forgotten which pieces he intended to play in the first moves. The calculation is perfectly simple upon the following lines: I play P-K4, then my pawn is attacked by a pawn and two Knights, a Bishop and two Rooks, six times in all. It is supported by a Bishop, two Knights, two Rooks and a Queen, six times in all. Therefore I can play P-K4, provided the six units captured at K4 are not of greater value than the six white units which are recaptured. In the present instance both sides lose a pawn, two Knights, two Rooks, and a Bishop, and there is no material loss. This established, he can embark on the advance of the KP without any fear.
+
+Therefore: in any combination which includes a number of exchanges on one square, all you have to do is to count the number of attacking and defending units, and to compare their relative values; the latter must never be forgotten. If Black were to play KtxP in the following position, because the pawn at K 5 is attacked three times, and only supported twice, it would be an obvious miscalculation, for the value of the defending pieces is smaller. [2]
+
+[2] It is difficult to compare the relative value of the different pieces, as so much depends on the peculiarities of each position, but, generally speaking, minor pieces, Bishop and Knight, are reckoned as equal; the Rook as equal to a minor piece and one or two pawns (to have a Rook against a minor piece, is to be the “exchange” ahead). The Queen is equal to two Rooks or three minor pieces.
+
+Diag. 5
+
+Chess would be an easy game if all combinations could be tested and probed exhaustively by the mathematical process just shown. But we shall find that the complications met with are extremely varied. To give the beginner an idea of this, I will mention a few of the more frequent examples. It will be seen that the calculation may be, and very frequently
+
+Diag. 6
+
+is, upset by one of the pieces involved being exchanged or sacrificed. An example of this is found in Diagram 6; KtxP
+
+Diag. 7
+
+fails on account of R X B; this leaves the Knight unprotected, and White wins two pieces for his Rook. Neither can the Bishop capture on K5 because of R X Kt. leaving the Bishop unprotected, after which BxKt does not retrieve the situation because the Rook recaptures from B6.
+
+A second important case, in which our simple calculation is of no avail, occurs in a position where one of the defending pieces is forced away by a threat, the evasion of which is more important than the capture of the unit it defends. In Diagram 7, for instance, Black may not play KtxP, because White, by playing P- Q6, would force the Bishop to Kt4 or B1, to prevent the pawn from Queening and the Knight would be lost. A further example of the same type is given in Diagram 8. Here a peculiar mating threat, which occurs not
+
+Diag. 8
+
+infrequently in practical play, keeps the Black Queen tied to her KB2 and unavailable for the protection of the B at BI.
+
+White wins as follows:
+
+1. KtxB, KtxKt; 2. RxKt, QxR; 3. Kt-B7ch, K-Kt1; 4. Kt-R6 double ch, K-R1; 5 Q-Kt8ch, RxQ; 6. Kt-B7 mate.
+
+We will now go a step further and turn from “acute” combinations to such combinations as are, as it were, impending. Here, too, I urgently recommend beginners (advanced players do it as a matter of course) to proceed by way of simple arithmetical calculations, but, instead of enumerating the attacking and defending pieces, to count the number of possibilities of attack and defence.
+
+Let us consider a few typical examples. In Diagram 9, if Black plays P-Q5, he must first have probed the position in the following way. The pawn at Q5 is attacked once and supported once to start with, and can be attacked by three more White units in three more moves (1. R-Q1, 2. R(B2)-Q2, 3. B-B2) Black can also mobilise three more units for the defence in the same number of moves (1. Kt-B4 or K3, 2. B-Kt2, 3. R-Q1). There is, consequently, no immediate danger, nor is there anything to fear for some time to come, as White has no other piece which could attack the pawn for the fifth time.
+
+Diag. 9
+
+It would be obviously wrong to move the pawn to Q6 after White’s R-Q1, because White could bring another two pieces to bear on the P, the other Rook and the Knight, whilst Black has only one more piece available for the defence, namely, his Rook.
+
+The following examples show typical positions, in which simple calculation is complicated by side issues.
+
+In Diagram 10, the point of attack, namely, the Black Knight at KB3, can be supported by as many Black units as White can bring up for the attack, but the defensive efficiency of one of Black’s pieces is illusory, because it can be taken by a White piece. The plan would be as follows: White threatens Black’s Knight for the third time with Kt-K4, and Black must reply QKt-Q2, because covering with R-K3 would cost the “exchange,” as will appear from a comparison of the value of the pieces concerned. The “exchange” is, however, lost for Black on the next move, because
+
+Diag. 10
+
+White’s further attack on the Knight by Q-B3 forces the Rook to defend on K3, where it gets into the diagonal of the Bishop, which at present is masked by White’s Knight. The sequel would be 3. QKtxKtch, RxKt (not BxKt on account of BxR winning a whole Rook), 4. BxR, and so on. A similar case is shown in Diagram 11.
+
+Diag. 11
+
+Here, too, there is a flaw in the simple calculation, because the defending units are not secure. Beginners should devote special attention to this position, which is in practice of frequent occurrence.
+
+It can be easily perceived that the Bishop cannot capture the pawn at B7 on account of P-QR3. But to take with the Knight would also be an error, because Black would then keep chasing away the covering Bishop.
+
+1. P-Kt4; 2. B-Q6, K-B3; 3. Kt-K8, B-B2; and wins one of the pieces.
+
+Finally, one more example, in which one of the defending pieces being pinned makes simple calculation impracticable.
+
+In Diagram 12 it seems at first sight as if Black could play KtxP: although White can pin the Knight with R-K1
+
+Diag. 12
+
+and then attack it once more with his Knight, Black would appear to have sufficient protection available, with his Kt and B. White has no time to double Rooks, because if he does so, after his R- K2 Black would play the King away from his file and allow the Knight to escape.
+
+But White can, by a simple sacrifice, bring the slumbering R at R1 into sudden action:
+
+1. … KtxP; 2 R-K1, B-B4; 3. Kt-B3, Kt-Q3; 4. RxKt, KtxR; 5. R- K1, and White wins two pieces for his Rook.
+
+These illustrations will be sufficient to give the beginner an understanding of economy of calculation in all kinds of combinations. His power of combining will grow speedily on this basis, and thrive in the fire of practical experience. Where an opponent is missing, the gap must be filled by reference to such books as treat of the science of combination and give examples taken from actual play.
+
+## CHAPTER III GENERAL PRINCIPLES OF CHESS STRATEGY
+
+In bringing the teachings of this book under the collective heading “Chess Strategy,” it was not in any way my intention to draw anything like an exact parallel between the manœuvres on the chess-board and military operations in actual warfare. In trying to seek such analogies there is great danger of being led astray, and little likelihood of gaining knowledge that might be of use in practical play. Plain common-sense will give us all we need, without our being influenced by those tactical and strategical considerations that have been found useful in war.
+
+The following definition may not be out of place: Strategy sets down the whole of the problems which must be solved in war, in order to attain the ultimate result aimed at; tactics solve such problems in various ways, and according to the conditions prevailing in the particular case. Sound strategy, when setting the task, must never lose sight of tactical practicability, and only a thorough knowledge of tactical resources makes correct strategy possible.
+
+Now we shall not under any circumstances, as unfortunately even great chess masters have done, seek in outward similarities justification for transferring to chess the teachings of the strategy and tactics of war. It sounds pretty enough to say: Chess is a game of war—the various pieces represent the various kinds of forces: the pawns represent the infantry, the Knights take the place of cavalry, the Rooks do the work of heavy artillery, sweeping broad lines; the different ways in which the pieces move find a parallel in the topography of the theatre of war, in that the various battle-fields are more or less easy of access. But it is quite unjustifiable to assign to the Knights the functions of scouts, and to say that Rooks should stay in the background, as heavy artillery, and so on. Such pronouncements would not have the slightest practical value. What we take from the science of warfare is merely the definition. In each game the strategy of chess should set us the tasks which must be accomplished (in order to mate the opponent’s King), and tactics point the way in which it is possible to solve such problems. Correct chess strategy will only set such tasks as are tactically possible, and, if we wish to expound the principles of chess strategy, we cannot exclude chess tactics from the field of our observations. If here and there the results of our deliberations bear some analogy to actual warfare, we may certainly give way to a kind of aesthetic satisfaction in that our own occupation has some parallel in real life, but we must never fashion our principles in accordance with such fortuitous circumstances.
+
+Having surveyed the problems we have to solve, we can now plunge into our subject.
+
+In the first chapter, when considering special cases in elementary combinations, we have already noticed the important part played in each skirmish by the balance between the attacking and defending units. Speaking quite generally, common-sense will tell us that, in all operations on the chess-board, the main consideration for the defence will be to maintain that balance, and that there is only justification for an attack when it is possible to concentrate more forces on the strategic point than can be mustered by the defence. However, one very important point must not be neglected, though I did not touch upon it when discussing elementary combinations for fear of complicating matters for beginners: the balance between the contending forces is by no means established by their numerical equality. A paramount factor is the mobility of such forces, and as soon as it is no longer one of the elementary cases of capture and recapture described previously, this factor must be taken into account in order to decide, on a general survey, whether there is a sufficient defence to an impending attack, or whether one’s own intended attack is likely to prevail. That mobility is the first and foremost consideration should be self-evident, since the relative value of the pieces can only make itself felt by their greater or lesser mobility.
+
+Except in certain positions, which are brought about by some particular array of the pieces, the intrinsic value of a Rook is greater than that of a Bishop, because it can command all the squares on the board, whilst a Bishop is tied to its own colour; Knight and Bishop are considered equivalent, because the Knight’s advantage in being able to act on all the squares of either colour is balanced by the fact that the Bishop can sweep long diagonals. Two Bishops are, generally speaking, of greater value than two Knights, because together they also act on all the squares, and their command of long diagonals is a clear advantage. The whole of this valuation, however, comes to nought when the pieces are hindered in their mobility by the peculiarity of any particular position.
+
+We will consider one instance from end-game play, and one from the openings.
+
+In Diagram 13, White derives no advantage from being
+
+Diag. 13
+
+the exchange to the good, for the Rook has no file which could be used to break into the Black camp.
+
+In Diagram 14, the numerical equality of forces will not save Black, because bad development reduces the mobility of his pieces to such an extent that he has no resources with which he can parry the impending attack.
+
+Diag. 14
+
+White will assail the Black King’s position on the Queen side, and Black is unable to concentrate his forces quickly enough for the defence of the jeopardised entrenchments. Let us therefore bear in mind that the mobility of the pieces is the deciding factor of their efficiency, and that mobility is the highest criterion by which to judge the merits (or demerits) of their operations.
+
+We will now consider this principle in its application to the three stages of play, namely, the opening, the middle-game, and the ending.

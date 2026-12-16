@@ -1,0 +1,717 @@
+# General Chess Opening Repertoire (PGN Studies)
+# Generated from PGN files in: General Repertoire
+# Total variation blocks: 59
+
+### Variation 1: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 Nf6 6. d4 cxd4 7. Nxd4 Nxd4 8. Qxd4 O-O 9. O-O d6 10. Qd3 a6 11. Bd2 Bf5 12. e4 Be6 13. b3 Rc8 14. Rac1
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 6. d4]: The best way to avoid symmetry: Opening up the position | [After 8. Qxd4]: Black cannot easily take advantage of the discovered attack | [After 10. Qd3]: The main line. | [After 14. Rac1]: Most of the lines end with some sort of Maroczy Bind hold with c4 and e4. Watch for the pawn break b5 by BLack. Do not rush this position!
+
+---
+
+### Variation 2: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 Nf6 6. d4 cxd4 7. Nxd4 Nxd4 8. Qxd4 O-O 9. O-O d6 10. Qd3 Rb8 11. Be3 b6 12. Bd4 Bb7 13. e4
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 6. d4]: The best way to avoid symmetry: Opening up the position | [After 8. Qxd4]: Black cannot easily take advantage of the discovered attack | [After 10. Qd3]: The main line. | [After 13. e4]: Again, the very standard Maroczy Bind structure. Play solid, line your rooks on the d and e-files, and slowly play for a squeeze.
+
+---
+
+### Variation 3: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 Nf6 6. d4 cxd4 7. Nxd4 Nxd4 8. Qxd4 O-O 9. O-O d6 10. Qd3 Bf5 11. e4 Be6 12. b3 Rc8 13. Be3 a6 14. Bd4
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 6. d4]: The best way to avoid symmetry: Opening up the position | [After 8. Qxd4]: Black cannot easily take advantage of the discovered attack | [After 10. Qd3]: The main line. | [After 14. Bd4]: Typical Maroczy Bind structure. Very solid.
+
+---
+
+### Variation 4: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 e6 6. d4 cxd4 7. Nb5 d5 8. cxd5 Qa5+ 9. Nd2 Qxb5 10. dxc6 bxc6 11. a4 Qb6 12. Nc4 Qb4+ 13. Bd2 Qxc4 14. Rc1
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 5... e6]: The Fischer System, in my opinion one of the toughest systems to beat. | [After 6. d4]: I recommend this line as it sidesteps the center controlling Nge7 + d5 by BLack. | [After 11... Qb6]: Plenty of compensation for the pawn, and likely will win back the pawn on c6 and more!
+
+---
+
+### Variation 5: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 e6 6. d4 cxd4 7. Nb5 d5 8. cxd5 exd5 9. O-O Nge7 10. Nbxd4
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 5... e6]: The Fischer System, in my opinion one of the toughest systems to beat. | [After 6. d4]: I recommend this line as it sidesteps the center controlling Nge7 + d5 by BLack. | [After 10. Nbxd4]: With good play against the isolated d5 pawn
+
+---
+
+### Variation 6: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 e6 6. d4 Nxd4 7. Nxd4 cxd4 8. Nb5 Qb6 9. e3
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 5... e6]: The Fischer System, in my opinion one of the toughest systems to beat. | [After 6. d4]: I recommend this line as it sidesteps the center controlling Nge7 + d5 by BLack. | [After 9. e3]: With pressure on the dark square holes.
+
+---
+
+### Variation 7: English Opening: Symmetrical Variation, Full Symmetry Line (c4 c5 Copycat English)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-copycat-english_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. e4 d6 6. Nge2 e6 7. O-O Nge7 8. d3 O-O 9. Be3 Nd4
+Final Evaluation: Not specified
+Comments: [After 4... Nc6]: Commonly stated by experts as "mutual zugzwang". There has been lots of debates of what the best move to play by white is. What if Black copies? Can white really prove an advantage with the first move? My recommendation is Nf3. | [After 5. e4]: My recommendation against the Kings Indian is e4, the Botvinnik setup. From experience, I find the Botvinnik is not effective if Black has not committed either Nf6 or e5. | [After 9... Nd4]: Black is doing well here. No advantage whatsoever for White.
+
+---
+
+### Variation 8: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 (c4 c5 part 2)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-part-2_by_Mr_Penings_2020.06.15.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 e5 6. a3 Nge7 7. b4 cxb4 8. axb4 Nxb4 9. Ba3 Nbc6 10. Nb5 O-O 11. Bd6 e4 12. Bc7 Qe8 13. Nd6
+Final Evaluation: Not specified
+Comments: [After 5... e5]: This leads to a familiar position: Botvinnik setup against the King's Indian with colors reversed! However, the extra tempo for playing White does make a difference if acted fast enough. | [After 6. a3]: Delaying 0-0 | [After 7. b4]: The main idea here! Black is not ready to break open the position. There is a nice hole on d6 for White to take advantage of | [After 7... cxb4]: Usually not good to accept the gambit. | [After 13. Nd6]: Queen's trapped. Of course this does not end well for Black, but other tries will still torture black for the rest of the game.
+
+---
+
+### Variation 9: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 (c4 c5 part 2)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-part-2_by_Mr_Penings_2020.06.15.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 e5 6. a3 Nge7 7. b4 d6 8. O-O O-O 9. Rb1
+Final Evaluation: Not specified
+Comments: [After 5... e5]: This leads to a familiar position: Botvinnik setup against the King's Indian with colors reversed! However, the extra tempo for playing White does make a difference if acted fast enough. | [After 6. a3]: Delaying 0-0 | [After 7. b4]: The main idea here! Black is not ready to break open the position. There is a nice hole on d6 for White to take advantage of | [After 9. Rb1]: White does get quick play on the queenside.
+
+---
+
+### Variation 10: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 (c4 c5 part 2)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-part-2_by_Mr_Penings_2020.06.15.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 e5 6. a3 a5 7. O-O Nge7 8. Ne1 O-O 9. Nc2 d6 10. Ne3 Be6 11. Ned5 Rb8 12. d3 h6 13. Rb1 Kh7 14. Bd2 f5 15. b4 axb4 16. axb4
+Final Evaluation: Not specified
+Comments: [After 5... e5]: This leads to a familiar position: Botvinnik setup against the King's Indian with colors reversed! However, the extra tempo for playing White does make a difference if acted fast enough. | [After 6. a3]: Delaying 0-0 | [After 6... a5]: With knowledge of the gambit with 7. b4 below, it may be smart for Black to just prevent b4 altogether. | [After 8. Ne1]: Knight goes on a journey to the juicy d5 outpost! It is important to delay d3 (for now) | [After 16. axb4]: White has achieved plenty of play on the queenside.
+
+---
+
+### Variation 11: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 (c4 c5 part 2)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-part-2_by_Mr_Penings_2020.06.15.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 d6 6. O-O Nh6 7. d4 cxd4 8. Bxh6 Bxh6 9. Nxd4 Bd7 10. c5
+Final Evaluation: Not specified
+Comments: [After 6... Nh6]: See variation below. Once White castles, Nh6 comes and h4 is no longer a viable option. So what next? No fear, there is a solution | [After 9. Nxd4]: White loses the bishop pair, but the Bg2 has long range and quick development. Plus, the Bh6 for black is quite misplaced for now.
+
+---
+
+### Variation 12: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 (c4 c5 part 2)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-part-2_by_Mr_Penings_2020.06.15.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. Nf3 Nh6 6. h4 Nf5 7. h5 d6 8. d3 Bd7 9. h6 Bf6 10. Ne4
+Final Evaluation: Not specified
+Comments: [After 5... Nh6]: Nh6 with plans of Nf5 are quite annoying because it stops d4, and playing e4 yourself to kick the knight will only bring it to its dream outpost on d4. | [After 6. h4]: According to GM Marin, h4 is the way to punish an early Nh6 since Black cannot play the typical h5! Again, the common theme is to find the drawback in each other Black's moves and base a plan to exploit that drawback. | [After 10. Ne4]: The h6 pawn acts as a thorn in Black's kingside.
+
+---
+
+### Variation 13: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nc7 6. Nf3 Nc6 7. O-O e5 8. a3 Be7 9. b4 cxb4 10. axb4 Bxb4 11. Nxe5 Nxe5 12. Qa4+ Nc6 13. Bxc6+ bxc6 14. Qxb4
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 5... Nc7]: The main line to keep a stable center. Ideally, BLack wants to maintain the standard Maroczy Bind center with c5 and e5. | [After 9. b4]: Shocking for Black! Since Black has no castled yet, the king runs into some trouble. | [After 14. Qxb4]: Better pawn structure and immense long term control on the queenside for white.
+
+---
+
+### Variation 14: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nc7 6. Nf3 Nc6 7. O-O e5 8. a3 Be7 9. b4 cxb4 10. axb4 Bxb4 11. Nxe5 Bxc3 12. Nxc6 bxc6 13. dxc3
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 5... Nc7]: The main line to keep a stable center. Ideally, BLack wants to maintain the standard Maroczy Bind center with c5 and e5. | [After 9. b4]: Shocking for Black! Since Black has no castled yet, the king runs into some trouble.
+
+---
+
+### Variation 15: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nc7 6. Nf3 Nc6 7. O-O e5 8. a3 Be7 9. b4 O-O 10. b5 Nd4 11. Nxe5
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 5... Nc7]: The main line to keep a stable center. Ideally, BLack wants to maintain the standard Maroczy Bind center with c5 and e5. | [After 9. b4]: Shocking for Black! Since Black has no castled yet, the king runs into some trouble.
+
+---
+
+### Variation 16: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nc7 6. Nf3 Nc6 7. O-O e5 8. a3 Be7 9. b4 f6 10. bxc5 Bxc5 11. e3 O-O 12. d4 exd4 13. Na4
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 5... Nc7]: The main line to keep a stable center. Ideally, BLack wants to maintain the standard Maroczy Bind center with c5 and e5. | [After 9. b4]: Shocking for Black! Since Black has no castled yet, the king runs into some trouble. | [After 13. Na4]: Typically any break in the center leads to an advantage for the side playing against the Maroczy Bind since now f6 is awkwardly placed.
+
+---
+
+### Variation 17: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nc7 6. Nf3 Nc6 7. O-O e5 8. a3 f6 9. e3 Be7 10. d4 cxd4 11. exd4 exd4 12. Ne2 d3 13. Nf4 Bf5 14. Nh4
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 5... Nc7]: The main line to keep a stable center. Ideally, BLack wants to maintain the standard Maroczy Bind center with c5 and e5. | [After 10. d4]: A thematic break! Notice Black hasn't castled yet | [After 14. Nh4]: Eventually the d3 pawn is regained and White's pieces are actively placed with open lines on all sides of the board.
+
+---
+
+### Variation 18: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nc7 6. Nf3 Nc6 7. O-O e5 8. a3 f6 9. e3 Be7 10. d4 cxd4 11. exd4 exd4 12. Ne2 Ne6
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 5... Nc7]: The main line to keep a stable center. Ideally, BLack wants to maintain the standard Maroczy Bind center with c5 and e5. | [After 10. d4]: A thematic break! Notice Black hasn't castled yet
+
+---
+
+### Variation 19: English Opening: Symmetrical Variation, Rubinstein Variation (c4 c5 with early d5 by Black)
+Source PGN: lichess_study_english-opening-repertoire_c4-c5-with-early-d5-by-black_by_Mr_Penings_2020.06.17.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 c5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nxc3 6. bxc3 Nc6 7. Rb1 e5 8. Qa4 Qc7 9. Nf3
+Final Evaluation: Not specified
+Comments: [After 3... d5]: This move order is the only way for Black to break open the center first. Given White moved first, the presence of Black taking initiative first is quite bold. However, White has tricks up his sleeve, ones that break open the center when Black least expects. | [After 9. Nf3]: White has a lot of pressure on the queenside from afar.
+
+---
+
+### Variation 20: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nb6 6. e3 Nc6 7. Nge2 Be7 8. O-O O-O 9. f4 exf4 10. Nxf4 Ne5 11. d4 Ng6
+Final Evaluation: Not specified
+Comments: [After 3... d5]: The Reversed Dragon, another very theoretical battle. It is heavily debated whether the extra tempo for White will create more chances, since it is often stated that the Accelerated Dragon does not offer Black many good winning chances. | [After 6. e3]: 6. Nf3 is more mainstream, but this 6. e3 line is one of my pet lines. If Black has not seen this before, it would throw him off. Instead of Nf3, White develops with Nge2 followed by an early f4 to try to get 2 central pawns against none for Black.
+
+---
+
+### Variation 21: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nb6 6. e3 Nc6 7. Nge2 Be7 8. O-O O-O 9. f4 f6 10. f5 Bd7 11. d4 exd4 12. exd4 Be8 13. d5 Ne5 14. Nf4
+Final Evaluation: Not specified
+Comments: [After 3... d5]: The Reversed Dragon, another very theoretical battle. It is heavily debated whether the extra tempo for White will create more chances, since it is often stated that the Accelerated Dragon does not offer Black many good winning chances. | [After 6. e3]: 6. Nf3 is more mainstream, but this 6. e3 line is one of my pet lines. If Black has not seen this before, it would throw him off. Instead of Nf3, White develops with Nge2 followed by an early f4 to try to get 2 central pawns against none for Black. | [After 14. Nf4]: Huge space advantage and a nice outpost on e6 to hop in anytime
+
+---
+
+### Variation 22: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nb6 6. e3 Nc6 7. Nge2 h5 8. d4 h4 9. d5 h3 10. Bf3 Qf6 11. Be4
+Final Evaluation: Not specified
+Comments: [After 3... d5]: The Reversed Dragon, another very theoretical battle. It is heavily debated whether the extra tempo for White will create more chances, since it is often stated that the Accelerated Dragon does not offer Black many good winning chances. | [After 6. e3]: 6. Nf3 is more mainstream, but this 6. e3 line is one of my pet lines. If Black has not seen this before, it would throw him off. Instead of Nf3, White develops with Nge2 followed by an early f4 to try to get 2 central pawns against none for Black. | [After 7... h5]: I've faced an early h5 multiple times. The best bet is to strike back in the center and ignore the pawn.
+
+---
+
+### Variation 23: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nc3 Nb6 6. e3 Nc6 7. Nge2 h5 8. d4 exd4 9. Nxd4 Nxd4 10. exd4 h4 11. O-O hxg3 12. Re1+ Be7 13. hxg3
+Final Evaluation: Not specified
+Comments: [After 3... d5]: The Reversed Dragon, another very theoretical battle. It is heavily debated whether the extra tempo for White will create more chances, since it is often stated that the Accelerated Dragon does not offer Black many good winning chances. | [After 6. e3]: 6. Nf3 is more mainstream, but this 6. e3 line is one of my pet lines. If Black has not seen this before, it would throw him off. Instead of Nf3, White develops with Nge2 followed by an early f4 to try to get 2 central pawns against none for Black. | [After 7... h5]: I've faced an early h5 multiple times. The best bet is to strike back in the center and ignore the pawn. | [After 11. O-O]: This pawn is not to worry about. Black's king, on the other hand, is!
+
+---
+
+### Variation 24: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 c6 4. d4 exd4 5. Qxd4 d5 6. Nf3 Be7 7. O-O O-O 8. cxd5 cxd5 9. Nc3 Nc6 10. Qa4 Be6 11. Bf4
+Final Evaluation: Not specified
+Comments: [After 3... c6]: Another one of the lines I find annoying (and which I play myself as Black!). I've tried lots of different moves against the Reversed Alapin, and found d4 to be the most effective. | [After 11. Bf4]: Should not bring White a lot of trouble. Simply blockade the isolated d5 pawn and not overextend.
+
+---
+
+### Variation 25: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 c6 4. d4 e4 5. d5 cxd5 6. cxd5 Bb4+ 7. Bd2 Bxd2+ 8. Qxd2 O-O 9. Nc3 Re8 10. d6
+Final Evaluation: Not specified
+Comments: [After 3... c6]: Another one of the lines I find annoying (and which I play myself as Black!). I've tried lots of different moves against the Reversed Alapin, and found d4 to be the most effective. | [After 5. d5]: To not allow BLack to complete the pawn chain with d5 | [After 10. d6]: An interesting try to cramp Black's position, though it does allow Nc6
+
+---
+
+### Variation 26: English Opening: King's English Variation (c4 e5 Reversed Dragon)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5-reversed-dragon_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 c6 4. d4 e4 5. d5 cxd5 6. cxd5 Bb4+ 7. Bd2 Qa5 8. Nc3 Bxc3 9. Bxc3 Qxd5 10. Qxd5 Nxd5 11. Bxg7 Rg8 12. Bxe4 Rxg7 13. Bxd5
+Final Evaluation: Not specified
+Comments: [After 3... c6]: Another one of the lines I find annoying (and which I play myself as Black!). I've tried lots of different moves against the Reversed Alapin, and found d4 to be the most effective. | [After 5. d5]: To not allow BLack to complete the pawn chain with d5 | [After 13. Bxd5]: White's up a clean pawn and has wide open lines.
+
+---
+
+### Variation 27: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bc5 5. e3 d6 6. Nge2 O-O 7. O-O Bg4 8. h3 Bh5 9. g4 Bg6 10. d4 Bb6 11. f4
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 5. e3]: I have had success with both 5. Nf3 and 5. e3, but e3 seems to be the more straightforward one, with the clear plan to shut off the Bc5's diagonal. | [After 11. f4]: Punishing black for developing the light squared bishop too early. It gets trapped on its own territory!
+
+---
+
+### Variation 28: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bc5 5. e3 d6 6. Nge2 O-O 7. O-O Be6 8. d4
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 5. e3]: I have had success with both 5. Nf3 and 5. e3, but e3 seems to be the more straightforward one, with the clear plan to shut off the Bc5's diagonal. | [After 7... Be6]: This blunder occurs so often, even at the advanced level. Seems like normaly development, right? Wrong | [After 8. d4]: Fork coming right up
+
+---
+
+### Variation 29: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bc5 5. e3 d5 6. cxd5 Nb4 7. d4 exd4 8. exd4 Be7 9. Nge2 Nbxd5 10. O-O O-O 11. Nf4 c6 12. Nfxd5 Nxd5 13. Nxd5 cxd5 14. Qb3
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 5. e3]: I have had success with both 5. Nf3 and 5. e3, but e3 seems to be the more straightforward one, with the clear plan to shut off the Bc5's diagonal. | [After 5... d5]: Scores well for Black in practice, so I will go over this line a bit. | [After 6... Nb4]: You can see it's not really a pawn sacrifice. Black will regain the pawn on d5 since White cannot allow Nd3+ | [After 14. Qb3]: With a fairly balanced position, but having the initiative.
+
+---
+
+### Variation 30: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bc5 5. e3 d5 6. cxd5 Nb4 7. d4 exd4 8. exd4 Bxd4 9. Qa4+
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 5. e3]: I have had success with both 5. Nf3 and 5. e3, but e3 seems to be the more straightforward one, with the clear plan to shut off the Bc5's diagonal. | [After 5... d5]: Scores well for Black in practice, so I will go over this line a bit. | [After 6... Nb4]: You can see it's not really a pawn sacrifice. Black will regain the pawn on d5 since White cannot allow Nd3+ | [After 9. Qa4+]: Fork!
+
+---
+
+### Variation 31: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bb4 5. Nd5 Bc5 6. e3 O-O 7. Ne2 d6 8. O-O Nxd5 9. cxd5 Ne7 10. d4 exd4 11. Nxd4
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 6. e3]: Sort of transposing back to the 4. Bc5 variation.
+
+---
+
+### Variation 32: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bb4 5. Nd5 Bc5 6. e3 O-O 7. Ne2 d6 8. O-O Nxd5 9. cxd5 Ne7 10. d4 Bb6 11. b3 f5 12. dxe5 dxe5 13. Bb2
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 6. e3]: Sort of transposing back to the 4. Bc5 variation. | [After 13. Bb2]: With pressure along both long diagonals
+
+---
+
+### Variation 33: English Opening: King's English Variation (c4 e5)
+Source PGN: lichess_study_english-opening-repertoire_c4-e5_by_Mr_Penings_2020.05.27.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bb4 5. Nd5 Bc5 6. e3 O-O 7. Ne2 d6 8. O-O Be6 9. d4 exd4 10. exd4 Bb6 11. Nxb6 axb6 12. d5
+Final Evaluation: Not specified
+Comments: [After 4. Nc3]: While there are tons of possible setups for Black, I will only cover the two major ones: Bb4 and Bc5. My recommendations against these lines lead to pretty similar positions. | [After 6. e3]: Sort of transposing back to the 4. Bc5 variation.
+
+---
+
+### Variation 34: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! c6? 5. axb5 cxb5?? 6. Qf3!! Nc6 7. Qxc6+ Bd7 8. Qa6
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 4... c6?]: Black has made another mistake because of their greed, and they probably should have been fine with losing their c4 pawn, because they had anyway won a pawn before. With this c6 move white plays the final moves to this cunning trap. | [After 5. axb5]: white first captures black's b-pawn. Here, black should not recapture, but play e6 instead, and try to survive a little longer. | [After 5... cxb5??]: Black recaptures, which is a very greedy mistake because of qf3, trapping the rook! | [After 6. Qf3!!]: Because black was so greedy, the light squares are extremely weak, thus the rook got trapped. Please notice that going back to move 3 if white had played e4, this trap wouldn't have worked becuase, the diaganol controlled by white's queen would be blocked by their pawn. Please also notice that black is not losing a full rook here since they can play nc6 or bb7 but white will win at least a piece. | [After 6... Nc6]: Other variations : | [After 7... Bd7]: black blocks the check with their bishop which allows black's queen to defend their rook. Even though white isn't going to win a rook, they are up a full knight and have a very easy game from here, especially since black's pawns on the queen side are very vunerable and cannot be easily defended, once there is an endgame.
+
+---
+
+### Variation 35: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! c6? 5. axb5 cxb5?? 6. Qf3!! Bb7 7. Qxb7 Nd7 8. Qxb5 e6 9. Bxc4
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 4... c6?]: Black has made another mistake because of their greed, and they probably should have been fine with losing their c4 pawn, because they had anyway won a pawn before. With this c6 move white plays the final moves to this cunning trap. | [After 5. axb5]: white first captures black's b-pawn. Here, black should not recapture, but play e6 instead, and try to survive a little longer. | [After 5... cxb5??]: Black recaptures, which is a very greedy mistake because of qf3, trapping the rook! | [After 6. Qf3!!]: Because black was so greedy, the light squares are extremely weak, thus the rook got trapped. Please notice that going back to move 3 if white had played e4, this trap wouldn't have worked becuase, the diaganol controlled by white's queen would be blocked by their pawn. Please also notice that black is not losing a full rook here since they can play nc6 or bb7 but white will win at least a piece.
+
+---
+
+### Variation 36: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! c6? 5. axb5 cxb5?? 6. Qf3!! Nf6?? 7. Qxa8
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 4... c6?]: Black has made another mistake because of their greed, and they probably should have been fine with losing their c4 pawn, because they had anyway won a pawn before. With this c6 move white plays the final moves to this cunning trap. | [After 5. axb5]: white first captures black's b-pawn. Here, black should not recapture, but play e6 instead, and try to survive a little longer. | [After 5... cxb5??]: Black recaptures, which is a very greedy mistake because of qf3, trapping the rook! | [After 6. Qf3!!]: Because black was so greedy, the light squares are extremely weak, thus the rook got trapped. Please notice that going back to move 3 if white had played e4, this trap wouldn't have worked becuase, the diaganol controlled by white's queen would be blocked by their pawn. Please also notice that black is not losing a full rook here since they can play nc6 or bb7 but white will win at least a piece.
+
+---
+
+### Variation 37: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! c6? 5. axb5 cxb5?? 6. Qf3!! Qc7? 7. Qxa8 Bb7 8. Qxa7
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 4... c6?]: Black has made another mistake because of their greed, and they probably should have been fine with losing their c4 pawn, because they had anyway won a pawn before. With this c6 move white plays the final moves to this cunning trap. | [After 5. axb5]: white first captures black's b-pawn. Here, black should not recapture, but play e6 instead, and try to survive a little longer. | [After 5... cxb5??]: Black recaptures, which is a very greedy mistake because of qf3, trapping the rook! | [After 6. Qf3!!]: Because black was so greedy, the light squares are extremely weak, thus the rook got trapped. Please notice that going back to move 3 if white had played e4, this trap wouldn't have worked becuase, the diaganol controlled by white's queen would be blocked by their pawn. Please also notice that black is not losing a full rook here since they can play nc6 or bb7 but white will win at least a piece. | [After 8. Qxa7]: No queen traps here :)
+
+---
+
+### Variation 38: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! c6? 5. axb5 cxb5?? 6. Qf3!! Qb6? 7. Qxa8 Bb7?? 8. Qxb8+
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 4... c6?]: Black has made another mistake because of their greed, and they probably should have been fine with losing their c4 pawn, because they had anyway won a pawn before. With this c6 move white plays the final moves to this cunning trap. | [After 5. axb5]: white first captures black's b-pawn. Here, black should not recapture, but play e6 instead, and try to survive a little longer. | [After 5... cxb5??]: Black recaptures, which is a very greedy mistake because of qf3, trapping the rook! | [After 6. Qf3!!]: Because black was so greedy, the light squares are extremely weak, thus the rook got trapped. Please notice that going back to move 3 if white had played e4, this trap wouldn't have worked becuase, the diaganol controlled by white's queen would be blocked by their pawn. Please also notice that black is not losing a full rook here since they can play nc6 or bb7 but white will win at least a piece. | [After 7. Qxa8]: if black tried to trap white's queen with a move like bb7 here, they would only lose more material.
+
+---
+
+### Variation 39: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! a6? 5. axb5 Bb7 6. bxa6 Nxa6 7. Nf3
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 7. Nf3]: There are no more tactics but the important thing is that they got their pawn back and have a lot more control over the center. Black's c-pawns are also still very weak, and it is very difficult for black to defend the extremely weak c4 pawn which is being attacked by white's light squared bishop.
+
+---
+
+### Variation 40: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 b5?! 4. a4! a6? 5. axb5 axb5?? 6. Rxa8
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here. | [After 3. e3]: Other popular variations : | [After 3... b5?!]: Black will often try to defend the pawn, with this strange move, but this is actually a bad move black should probably just give the pawn back and develop their other pieces, with a move such as Nf6 or Bf5 here white needs to attack the base of the pawn chain with a4. | [After 4. a4!]: This is putting a lot of pressure on black, all because they were to greedy and wanted to keep the pawn, in this position black often plays c6 to defend their b5 pawn, because if they played a6, then white would play Axb5 and black's pawn on a6 would be pinned to their rook on a8. | [After 6. Rxa8]: Here black, would lose their rook.
+
+---
+
+### Variation 41: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e4 Nf6 4. e5 Nd5 5. Bxc4
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here.
+
+---
+
+### Variation 42: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 e6 4. e3 c5 5. Bxc4 cxd4 6. exd4 Bb4+ 7. Nc3
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here.
+
+---
+
+### Variation 43: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. Nc3 a6 4. e3 b5 5. a4
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here.
+
+---
+
+### Variation 44: Queen's Gambit Accepted: Old Variation (Chapter 1 : Queen's Gambit, Trap 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-1-queens-gambit-trap-1_by_Yonushke_2022.12.30.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. Bf4 Nf6 4. Nc3 c6 5. Nf3
+Final Evaluation: Not specified
+Comments: [After 1. d4]: 1.D4 is the start to a very deep and incredible opening known as the queen's gambit.
+Let's start with black's most natural and common possibility which is D5. | [After 1... d5]: With this move black is basically trying to accomplish the same thing as white, which is to control the center and develop the minor pieces, the same thing with white's first move being e4, rather than d4. The only difference about the queen's gambit is that the next move is c4, which seemingly hangs a pawn, after all that is what makes it a gambit. | [After 2. c4]: Black normally takes this pawn. | [After 2... dxc4]: Here white has many possible moves, like e4 or nf3, but there is actually a trap that black can fall for which starts with white playing e3 here.
+
+---
+
+### Variation 45: Queen's Gambit Declined: Exchange Variation (Chapter 2 : Queen's Gambit Declined Variation 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-2-queens-gambit-declined-variation-1_by_Yonushke_2022.12.31.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Nf3
+Final Evaluation: Not specified
+Comments: [After 2. c4]: Here we come back to the queen's gambit to explore another variation, known as the queen's gambit declined. | [After 2... e6]: Here black is declining the gambit, they don't want any trouble so they don't take the c4 pawn. Here white should simply continue with their development. | [After 3. Nc3]: White develops their knight and if black takes on c4 white plays e4 with tempo | [After 3... Nf6]: Here, it is fine to take on d5 and simply trade pawns, if you wanted you could continue with a move like nf3 or bf4. | [After 5. Nf3]: Now it is a completely equal position and both players have an interesting game.
+
+---
+
+### Variation 46: Queen's Gambit Declined: Exchange Variation (Chapter 2 : Queen's Gambit Declined Variation 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-2-queens-gambit-declined-variation-1_by_Yonushke_2022.12.31.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 e6 3. Nc3 dxc4 4. e4!
+Final Evaluation: Not specified
+Comments: [After 2. c4]: Here we come back to the queen's gambit to explore another variation, known as the queen's gambit declined. | [After 2... e6]: Here black is declining the gambit, they don't want any trouble so they don't take the c4 pawn. Here white should simply continue with their development. | [After 3. Nc3]: White develops their knight and if black takes on c4 white plays e4 with tempo | [After 4. e4!]: White now has two very strong center pawns and is attacking c4. Even if white does not get the pawn back, they still have a slight advantage because of their lead in development.
+
+---
+
+### Variation 47: Queen's Gambit Declined: Exchange Variation (Chapter 2 : Queen's Gambit Declined Variation 1)
+Source PGN: lichess_study_the-queens-gambit_chapter-2-queens-gambit-declined-variation-1_by_Yonushke_2022.12.31.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 e6 3. cxd5 exd5 4. Nc3
+Final Evaluation: Not specified
+Comments: [After 2. c4]: Here we come back to the queen's gambit to explore another variation, known as the queen's gambit declined. | [After 2... e6]: Here black is declining the gambit, they don't want any trouble so they don't take the c4 pawn. Here white should simply continue with their development. | [After 4. Nc3]: This is also fine.
+
+---
+
+### Variation 48: Slav Defense: Quiet Variation, Schallopp Defense (Chapter 3 : Queen's Gambit Declined Variation 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-3-queens-gambit-declined-variation-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3! Bf5 5. Nc3
+Final Evaluation: Not specified
+Comments: [After 2. c4]: In the previous chapter we already saw what happens if black declines the queen's gambit with e6, but there is another way for black to decline the gambit, which is c6. | [After 2... c6]: This is known as the Slav Defense, and is very interesting. You will also be able to see some variations with the Slav in future chapters as BLACK. Going back to our position, white can take on d5, or can develop more pieces with moves like nf3 or nc3. | [After 3... Nf6]: If black takes, white anyway plays e4. | [After 4. e3!]: white continues, to develop, and e3 is very nice because it makes way for the light squared bishop to defend the c4 pawn. | [After 5. Nc3]: The game is pretty much equal and white has a nice position and perhaps a little more development.
+
+---
+
+### Variation 49: Slav Defense: Quiet Variation, Schallopp Defense (Chapter 3 : Queen's Gambit Declined Variation 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-3-queens-gambit-declined-variation-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3! dxc4?! 5. Bxc4
+Final Evaluation: Not specified
+Comments: [After 2. c4]: In the previous chapter we already saw what happens if black declines the queen's gambit with e6, but there is another way for black to decline the gambit, which is c6. | [After 2... c6]: This is known as the Slav Defense, and is very interesting. You will also be able to see some variations with the Slav in future chapters as BLACK. Going back to our position, white can take on d5, or can develop more pieces with moves like nf3 or nc3. | [After 3... Nf6]: If black takes, white anyway plays e4. | [After 4. e3!]: white continues, to develop, and e3 is very nice because it makes way for the light squared bishop to defend the c4 pawn. | [After 4... dxc4?!]: If black takes, it is only helping white, to develop. | [After 5. Bxc4]: +0.8 for white.
+
+---
+
+### Variation 50: Slav Defense: Quiet Variation, Schallopp Defense (Chapter 3 : Queen's Gambit Declined Variation 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-3-queens-gambit-declined-variation-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. cxd5 cxd5
+Final Evaluation: Not specified
+Comments: [After 2. c4]: In the previous chapter we already saw what happens if black declines the queen's gambit with e6, but there is another way for black to decline the gambit, which is c6. | [After 2... c6]: This is known as the Slav Defense, and is very interesting. You will also be able to see some variations with the Slav in future chapters as BLACK. Going back to our position, white can take on d5, or can develop more pieces with moves like nf3 or nc3. | [After 3... Nf6]: If black takes, white anyway plays e4. | [After 4... cxd5]: Also fine.
+
+---
+
+### Variation 51: Slav Defense: Quiet Variation, Schallopp Defense (Chapter 3 : Queen's Gambit Declined Variation 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-3-queens-gambit-declined-variation-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 c6 3. Nf3 dxc4 4. e4
+Final Evaluation: Not specified
+Comments: [After 2. c4]: In the previous chapter we already saw what happens if black declines the queen's gambit with e6, but there is another way for black to decline the gambit, which is c6. | [After 2... c6]: This is known as the Slav Defense, and is very interesting. You will also be able to see some variations with the Slav in future chapters as BLACK. Going back to our position, white can take on d5, or can develop more pieces with moves like nf3 or nc3. | [After 3... dxc4]: e3 is an alternative
+
+---
+
+### Variation 52: Slav Defense: Quiet Variation, Schallopp Defense (Chapter 3 : Queen's Gambit Declined Variation 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-3-queens-gambit-declined-variation-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 c6 3. Nf3 dxc4 4. e3 b5 5. a4 e6 6. b3
+Final Evaluation: Not specified
+Comments: [After 2. c4]: In the previous chapter we already saw what happens if black declines the queen's gambit with e6, but there is another way for black to decline the gambit, which is c6. | [After 2... c6]: This is known as the Slav Defense, and is very interesting. You will also be able to see some variations with the Slav in future chapters as BLACK. Going back to our position, white can take on d5, or can develop more pieces with moves like nf3 or nc3. | [After 3... dxc4]: e3 is an alternative | [After 6. b3]: Slightly complicated, but is slightly better for white.
+
+---
+
+### Variation 53: Slav Defense: Quiet Variation, Schallopp Defense (Chapter 3 : Queen's Gambit Declined Variation 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-3-queens-gambit-declined-variation-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Bf4 Nf6 5. Nc3
+Final Evaluation: Not specified
+Comments: [After 2. c4]: In the previous chapter we already saw what happens if black declines the queen's gambit with e6, but there is another way for black to decline the gambit, which is c6. | [After 2... c6]: This is known as the Slav Defense, and is very interesting. You will also be able to see some variations with the Slav in future chapters as BLACK. Going back to our position, white can take on d5, or can develop more pieces with moves like nf3 or nc3. | [After 5. Nc3]: The position is completely equal.
+
+---
+
+### Variation 54: Queen's Gambit Accepted: Gunsberg Defense (Chapter 4 : Queen's Gambit, Trap 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-4-queens-gambit-trap-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 c5 4. e3 cxd4 5. Bxc4 dxe3?? 6. Bxf7+!! Kxf7 7. Qxd8
+Final Evaluation: Not specified
+Comments: [After 2... dxc4]: * Queen's Gambit Accepted. | [After 3... c5]: Black is trying to un-double their pawns, but white isn't going to take | [After 4... cxd4]: Now white takes on c4 | [After 5... dxe3??]: Black has gotten to greedy, by taking those pawns and now white has a very nice tactic. | [After 6. Bxf7+!!]: White gives away the bishop to deflect the black king from the queen. Kxf7 is forced | [After 7. Qxd8]: White has just won a queen and has a huge advantage!!
+
+---
+
+### Variation 55: Queen's Gambit Accepted: Gunsberg Defense (Chapter 4 : Queen's Gambit, Trap 2)
+Source PGN: lichess_study_the-queens-gambit_chapter-4-queens-gambit-trap-2_by_Yonushke_2023.01.01.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 c5 4. dxc5?! Qxd1+ 5. Kxd1 Nf6
+Final Evaluation: Not specified
+Comments: [After 2... dxc4]: * Queen's Gambit Accepted. | [After 3... c5]: Black is trying to un-double their pawns, but white isn't going to take | [After 5... Nf6]: This is fine for white as well, but it is better to play e3. Besides White has now lost their castling rights.
+
+---
+
+### Variation 56: Queen's Gambit Accepted: Old Variation (Chapter 5 : Queen's Gambit Trap 3)
+Source PGN: lichess_study_the-queens-gambit_chapter-5-queens-gambit-trap-3_by_Yonushke_2023.01.03.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 g6 5. Nf3 Bg7 6. Qa4+ Bd7? 7. Qb3
+Final Evaluation: Not specified
+Comments: [After 3. e3]: This is known as the queen's gambit excepted, old variation. | [After 3... Nf6]: This Nf6 move happens a lot more often when you play the queen's gambit against higher opponents, it is one of the many safe ways black can play after excepting the gambit. | [After 4. Bxc4]: White gladly takes the pawn back. Material is now back to equal. | [After 4... g6]: Here black plays g6. They are going to fianchetto their bishop, or in other words play bg7. | [After 5. Nf3]: White keeps on developing. | [After 5... Bg7]: Now white plays Qa4+ | [After 6... Bd7?]: Now black has made a mistake, this bd7 move allows qb3, c6 was better. | [After 7. Qb3]: White is winning at least a pawn. Please note that this is kind of a less common trap and it doesn't win a queen or something like that, but this one MIGHT happen in someone's game.
+
+---
+
+### Variation 57: Queen's Gambit Accepted: Old Variation (Chapter 5 : Queen's Gambit Trap 3)
+Source PGN: lichess_study_the-queens-gambit_chapter-5-queens-gambit-trap-3_by_Yonushke_2023.01.03.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 g6 5. Nf3 Bg7 6. Qa4+ c6 7. Qc2 O-O 8. Nc3
+Final Evaluation: Not specified
+Comments: [After 3. e3]: This is known as the queen's gambit excepted, old variation. | [After 3... Nf6]: This Nf6 move happens a lot more often when you play the queen's gambit against higher opponents, it is one of the many safe ways black can play after excepting the gambit. | [After 4. Bxc4]: White gladly takes the pawn back. Material is now back to equal. | [After 4... g6]: Here black plays g6. They are going to fianchetto their bishop, or in other words play bg7. | [After 5. Nf3]: White keeps on developing. | [After 5... Bg7]: Now white plays Qa4+
+
+---
+
+### Variation 58: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation (Chapter 6 : Queen's Gambit Trap 4)
+Source PGN: lichess_study_the-queens-gambit_chapter-6-queens-gambit-trap-4_by_Yonushke_2023.01.03.pgn
+Repertoire Color (Orientation): White
+Label: General Repertoire
+Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 c6 8. Qc2 Nbd7 9. Nf3 Re8 10. O-O h6 11. Bf4 Nh5?? 12. Nxd5!! cxd5 13. Bc7 Qxc7 14. Qxc7
+Final Evaluation: Not specified
+Comments: [After 2... e6]: This is a very common way of declining the queen's gambit as black. (see chapters 2-3). | [After 3. Nc3]: white develops.... | [After 3... Nf6]: black develops.... | [After 4. cxd5]: Here white trades. | [After 6... O-O]: Black castles. so far things are going pretty normal. | [After 8. Qc2]: Here white begins to set their trap. | [After 11... Nh5??]: This is a blunder, here comes the trap! | [After 12. Nxd5!!]: white sacrifices their knight to trap black's queen! | [After 13. Bc7]: The queen is trapped. | [After 14. Qxc7]: Now white has won a queen and it is completely winning. This is also called the Rubenstien Trap. Please note that you don't need to memorize all this, because it isn't likely to happen in your games, this is just a fun pattern, that can be used in other parts of the game.
+
+---
+
+### Variation 59: Nimzo-Indian Defense: St. Petersburg Variation (Nimzo-Indian Defense as Black)
+Source PGN: lichess_study_the-queens-gambit_nimzo-indian-defense-as-black_by_Yonushke_2023.01.04.pgn
+Repertoire Color (Orientation): Black
+Label: General Repertoire
+Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 b6 5. e3 Bb7 6. Qc2 Ne4 7. Bd3 f5! 8. O-O Nxc3 9. bxc3 Bxf3 10. gxf3 Be7
+Final Evaluation: Not specified
+Comments: [After 2... e6]: * Nimzo-Indian Defense. | [After 4... b6]: Black tends to Fianchetto the light squared bishop, and later on bring a knight to e4. | [After 7... f5!]: This f5 move might seem bad at first but it helps defend black's powerful knight and prepares a very strong attack on the king side. | [After 10... Be7]: Black is soon going to castle, and have a nice game. Though black didn't get an attack they sometimes have to be okay with that. In the next chapter There will be an example game, where black DOES get to attack with this opening.
+
+
+---
+
+## General Repertoire Reference Summary
+# Curated general repertoire lines (moves verified legal with python-chess).
+
+
+---
+
+### General Reference 1: Queen's Gambit Declined, Exchange (D35)
+Repertoire Color: White
+Opponent / Line: 1...d5 2.c4 e6 (QGD)
+Label: General Repertoire
+Moves: 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.cxd5 exd5 5.Bg5 Be7 6.e3
+Main Idea: Minority attack with b4-b5 on the queenside.
+
+---
+
+### General Reference 2: Queen's Gambit Accepted
+Repertoire Color: White
+Opponent / Line: 1...d5 2.c4 dxc4 (QGA)
+Label: General Repertoire
+Moves: 1.d4 d5 2.c4 dxc4 3.e3 Nf6 4.Bxc4 e6 5.Nf3 c5 6.O-O
+Main Idea: Play 3.e3 to recover the c4 pawn cleanly, develop pieces rapidly, and control the center.
+
+---
+
+### General Reference 3: Slav Exchange (D14)
+Repertoire Color: White
+Opponent / Line: 1...d5 2.c4 c6 (Slav)
+Label: General Repertoire
+Moves: 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.cxd5 cxd5 5.Nc3 Nc6 6.Bf4
+Main Idea: Symmetrical pawn structure; contest the open c-file and keep active piece play.
+
+---
+
+### General Reference 4: King's Indian, Classical
+Repertoire Color: White
+Opponent / Line: 1...Nf6 2.c4 g6
+Label: General Repertoire
+Moves: 1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Nf3 O-O 6.Be2 e5 7.O-O
+Main Idea: Claim central space and expand on the queenside.
+
+---
+
+### General Reference 5: Nimzo-Indian, Rubinstein 4.e3
+Repertoire Color: White
+Opponent / Line: 1...Nf6 2.c4 e6 3.Nc3 Bb4
+Label: General Repertoire
+Moves: 1.d4 Nf6 2.c4 e6 3.Nc3 Bb4 4.e3
+Main Idea: Solid development supporting the center and preparing Bd3/Nf3.
+
+---
+
+### General Reference 6: Queen's Indian, 4.g3
+Repertoire Color: White
+Opponent / Line: 1...Nf6 2.c4 e6 3.Nf3 b6
+Label: General Repertoire
+Moves: 1.d4 Nf6 2.c4 e6 3.Nf3 b6 4.g3
+Main Idea: Fianchetto the light-squared bishop on g2 to oppose Black's bishop on b7.
+
+---
+
+### General Reference 7: Dutch Defense, 2.g3
+Repertoire Color: White
+Opponent / Line: 1...f5
+Label: General Repertoire
+Moves: 1.d4 f5 2.g3 Nf6 3.Bg2
+Main Idea: Fianchetto on g2 to exert pressure along the long light-squared diagonal.
+
+---
+
+### General Reference 8: Scandinavian Defense, 3.Bb5+
+Repertoire Color: Black
+Opponent / Line: 1.e4 d5 2.exd5 Nf6 3.Bb5+
+Label: General Repertoire
+Moves: 1.e4 d5 2.exd5 Nf6 3.Bb5+ Bd7
+Main Idea: Challenge the checking bishop and regain the d5 pawn cleanly.
+
+---
+
+### General Reference 9: Scandinavian Sideline, 2.Nc3
+Repertoire Color: Black
+Opponent / Line: 1.e4 d5 2.Nc3
+Label: General Repertoire
+Moves: 1.e4 d5 2.Nc3 dxe4 3.Nxe4 Nf6 4.Nxf6+ exf6
+Main Idea: Free piece development after recapturing toward the center.
+
+---
+
+### General Reference 10: Slav Defense (D17)
+Repertoire Color: Black
+Opponent / Line: 1.d4 (main)
+Label: General Repertoire
+Moves: 1.d4 d5 2.c4 c6 3.Nf3 Nf6 4.Nc3 dxc4 5.a4 Bf5
+Main Idea: Solid defense; bring the light-squared c8 bishop actively to f5 before playing e6.
+
+---
+
+### General Reference 11: Against London System
+Repertoire Color: Black
+Opponent / Line: 1.d4 d5 2.Bf4
+Label: General Repertoire
+Moves: 1.d4 d5 2.Bf4 c5 3.e3 Nc6
+Main Idea: Strike the d4 pawn early with c5 and pressure the center.
+
+---
+
+### General Reference 12: English Opening, Reversed Sicilian
+Repertoire Color: Black
+Opponent / Line: 1.c4
+Label: General Repertoire
+Moves: 1.c4 e5 2.Nc3 Nf6
+Main Idea: Claim central space with e5 and develop naturally.

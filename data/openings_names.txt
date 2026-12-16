@@ -1,0 +1,1188 @@
+# Chess Opening Names and ECO Codes
+# Source: https://github.com/lichess-org/chess-openings (a.tsv - e.tsv)
+# Accessed: 2026-12-16
+# Filtered relevant entries: 1183
+
+ECO: A00 | Opening: Hungarian Opening: Dutch Defense | Moves: 1. g3 f5
+ECO: A00 | Opening: Polish Opening: Dutch Defense | Moves: 1. b4 f5
+ECO: A00 | Opening: Polish Opening: King's Indian Variation | Moves: 1. b4 Nf6 2. Bb2 g6
+ECO: A00 | Opening: Polish Opening: King's Indian Variation, Schiffler Attack | Moves: 1. b4 Nf6 2. Bb2 g6 3. e4
+ECO: A00 | Opening: Polish Opening: King's Indian Variation, Sokolsky Attack | Moves: 1. b4 Nf6 2. Bb2 g6 3. c4 Bg7 4. e3 d6 5. Nf3 O-O 6. d4
+ECO: A00 | Opening: Polish Opening: Queen's Indian Variation | Moves: 1. b4 e6 2. Bb2 Nf6 3. b5 b6
+ECO: A00 | Opening: Van Geet Opening: Reversed Scandinavian | Moves: 1. Nc3 e5 2. d4 exd4 3. Qxd4 Nc6 4. Qa4
+ECO: A04 | Opening: Zukertort Opening: Queen's Gambit Invitation | Moves: 1. Nf3 e6
+ECO: A05 | Opening: King's Indian Attack | Moves: 1. Nf3 Nf6 2. g3 d5
+ECO: A05 | Opening: King's Indian Attack: Smyslov Variation | Moves: 1. Nf3 Nf6 2. g3 g6 3. b4
+ECO: A05 | Opening: King's Indian Attack: Spassky Variation | Moves: 1. Nf3 Nf6 2. g3 b5
+ECO: A05 | Opening: King's Indian Attack: Symmetrical Defense | Moves: 1. Nf3 Nf6 2. g3 g6
+ECO: A05 | Opening: King's Indian Attack: Wahls Defense | Moves: 1. Nf3 Nf6 2. g3 g6 3. Bg2 Bg7 4. O-O O-O 5. d3 d5
+ECO: A06 | Opening: Zukertort Opening: Tennison Gambit | Moves: 1. e4 d5 2. Nf3
+ECO: A06 | Opening: Zukertort Opening: Tennison Gambit, Brigg's Trap | Moves: 1. e4 d5 2. Nf3 dxe4 3. Ng5 Nf6 4. Nc3 Bf5 5. Qe2 Qd4
+ECO: A07 | Opening: King's Indian Attack | Moves: 1. Nf3 d5 2. g3
+ECO: A07 | Opening: King's Indian Attack, with Bf5 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bf5
+ECO: A07 | Opening: King's Indian Attack, with Bf5 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bf5 5. d3 h6
+ECO: A07 | Opening: King's Indian Attack, with Bf5 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bf5 5. d3 h6 6. c4 dxc4
+ECO: A07 | Opening: King's Indian Attack, with Bf5 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bf5 5. d3 e6 6. Nbd2
+ECO: A07 | Opening: King's Indian Attack, with Bf5 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bf5 5. d3 e6 6. Nh4
+ECO: A07 | Opening: King's Indian Attack, with e6 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 e6
+ECO: A07 | Opening: King's Indian Attack, with e6 | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 e6 4. O-O Be7
+ECO: A07 | Opening: King's Indian Attack: Double Fianchetto | Moves: 1. Nf3 d5 2. g3 g6
+ECO: A07 | Opening: King's Indian Attack: Keres Variation | Moves: 1. Nf3 d5 2. g3 Bg4
+ECO: A07 | Opening: King's Indian Attack: Keres Variation | Moves: 1. Nf3 d5 2. g3 Bg4 3. Bg2 Nd7
+ECO: A07 | Opening: King's Indian Attack: Keres Variation | Moves: 1. Nf3 d5 2. g3 c6 3. Bg2 Bg4 4. O-O Nd7
+ECO: A07 | Opening: King's Indian Attack: Keres Variation | Moves: 1. Nf3 d5 2. g3 c6 3. Bg2 Bg4 4. O-O Nd7 5. d4 Ngf6 6. c4 e6 7. cxd5 exd5 8. Nc3 Bd6
+ECO: A07 | Opening: King's Indian Attack: Omega-Delta Gambit | Moves: 1. Nf3 d5 2. g3 e5
+ECO: A07 | Opening: King's Indian Attack: Pachman System | Moves: 1. Nf3 d5 2. g3 g6 3. Bg2 Bg7 4. O-O e5 5. d3 Ne7
+ECO: A07 | Opening: King's Indian Attack: Sicilian Variation | Moves: 1. Nf3 d5 2. g3 c5
+ECO: A07 | Opening: King's Indian Attack: Yugoslav Variation | Moves: 1. Nf3 Nf6 2. g3 d5 3. Bg2 c6 4. O-O Bg4
+ECO: A07 | Opening: King's Indian Attack: Yugoslav Variation | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 b6 5. O-O
+ECO: A08 | Opening: King's Indian Attack: French Variation | Moves: 1. Nf3 d5 2. g3 c5 3. Bg2 Nc6
+ECO: A08 | Opening: King's Indian Attack: Sicilian Variation | Moves: 1. e4 e6 2. d3 d5 3. Nd2 Nf6 4. Ngf3 c5 5. g3 Nc6 6. Bg2 Be7 7. O-O O-O 8. Re1
+ECO: A08 | Opening: King's Indian Attack: Sicilian Variation | Moves: 1. Nf3 d5 2. g3 c5 3. Bg2
+ECO: A08 | Opening: King's Indian Attack: Sicilian Variation | Moves: 1. Nf3 d5 2. g3 c5 3. Bg2 Nf6 4. O-O e6 5. d3
+ECO: A10 | Opening: English Opening | Moves: 1. c4
+ECO: A10 | Opening: English Opening: Achilles-Omega Gambit | Moves: 1. c4 Nf6 2. e4
+ECO: A10 | Opening: English Opening: Adorjan Defense | Moves: 1. c4 g6 2. e4 e5
+ECO: A10 | Opening: English Opening: Anglo-Dutch Defense | Moves: 1. c4 f5
+ECO: A10 | Opening: English Opening: Anglo-Dutch Defense, Hickmann Gambit | Moves: 1. c4 f5 2. e4
+ECO: A10 | Opening: English Opening: Anglo-Dutch Variation, Chabanon Gambit | Moves: 1. c4 f5 2. Nf3 d6 3. e4
+ECO: A10 | Opening: English Opening: Anglo-Dutch Variation, Ferenc Gambit | Moves: 1. c4 f5 2. Nc3 Nf6 3. e4
+ECO: A10 | Opening: English Opening: Anglo-Lithuanian Variation | Moves: 1. c4 Nc6
+ECO: A10 | Opening: English Opening: Anglo-Scandinavian Defense | Moves: 1. c4 d5
+ECO: A10 | Opening: English Opening: Anglo-Scandinavian Defense, Löhn Gambit | Moves: 1. c4 d5 2. cxd5 e6
+ECO: A10 | Opening: English Opening: Anglo-Scandinavian Defense, Malvinas Variation | Moves: 1. c4 d5 2. cxd5 Qxd5 3. Nc3 Qa5
+ECO: A10 | Opening: English Opening: Anglo-Scandinavian Defense, Schulz Gambit | Moves: 1. c4 d5 2. cxd5 Nf6
+ECO: A10 | Opening: English Opening: Great Snake Variation | Moves: 1. c4 g6
+ECO: A10 | Opening: English Opening: Jaenisch Gambit | Moves: 1. c4 b5
+ECO: A10 | Opening: English Opening: King's English Variation, Botvinnik System, Prickly Pawn Pass System | Moves: 1. c4 g6 2. Nc3 Bg7 3. g3 Nf6 4. Bg2 O-O 5. e4 d6 6. Nge2 e5 7. O-O c6 8. d3 a6
+ECO: A10 | Opening: English Opening: Myers Defense | Moves: 1. c4 g5
+ECO: A10 | Opening: English Opening: Myers Gambit | Moves: 1. c4 g5 2. d4 Bg7
+ECO: A10 | Opening: English Opening: Porcupine Variation | Moves: 1. c4 f5 2. Nc3 Nf6 3. e4 fxe4 4. g4
+ECO: A10 | Opening: English Opening: Wade Gambit | Moves: 1. c4 f5 2. g4
+ECO: A10 | Opening: English Opening: Zilbermints Gambit | Moves: 1. c4 g5 2. d4 e5
+ECO: A11 | Opening: English Opening: Caro-Kann Defensive System | Moves: 1. c4 c6
+ECO: A13 | Opening: English Opening: Agincourt Defense | Moves: 1. c4 e6
+ECO: A13 | Opening: English Opening: Agincourt Defense | Moves: 1. c4 e6 2. Nf3
+ECO: A13 | Opening: English Opening: Agincourt Defense | Moves: 1. c4 e6 2. Nf3 d5
+ECO: A13 | Opening: English Opening: Agincourt Defense | Moves: 1. c4 e6 2. Nf3 d5 3. b3 Nf6 4. Bb2 Be7 5. e3 O-O
+ECO: A13 | Opening: English Opening: Agincourt Defense | Moves: 1. c4 e6 2. Nf3 d5 3. b3 Nf6 4. Bb2 Be7 5. e3 O-O 6. d4
+ECO: A13 | Opening: English Opening: Agincourt Defense, Bogoljubow Defense | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Bd6
+ECO: A13 | Opening: English Opening: Agincourt Defense, Catalan Defense | Moves: 1. c4 e6 2. Nf3 d5 3. g3 b6 4. Bg2 Bb7 5. O-O
+ECO: A13 | Opening: English Opening: Agincourt Defense, Catalan Defense | Moves: 1. c4 e6 2. Nf3 d5 3. g3 c5
+ECO: A13 | Opening: English Opening: Agincourt Defense, Catalan Defense Accepted | Moves: 1. c4 e6 2. Nf3 Nf6 3. g3 d5 4. Bg2 dxc4
+ECO: A13 | Opening: English Opening: Agincourt Defense, Catalan Defense, Semi-Slav Defense | Moves: 1. c4 e6 2. Nf3 Nf6 3. g3 d5 4. Bg2 c6
+ECO: A13 | Opening: English Opening: Agincourt Defense, Kurajica Defense | Moves: 1. c4 e6 2. Nf3 d5 3. g3 c6
+ECO: A13 | Opening: English Opening: Agincourt Defense, Tarrasch Defense | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 c5 5. b3 Nc6 6. O-O Be7
+ECO: A13 | Opening: English Opening: Agincourt Defense, Wimpy System | Moves: 1. c4 e6 2. Nf3 Nf6 3. b3 d5 4. Bb2 c5 5. e3
+ECO: A13 | Opening: English Opening: Neo-Catalan | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6
+ECO: A13 | Opening: English Opening: Neo-Catalan Declined | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7
+ECO: A13 | Opening: English Opening: Romanishin Gambit | Moves: 1. c4 Nf6 2. Nf3 e6 3. g3 a6 4. Bg2 b5
+ECO: A14 | Opening: English Opening: Agincourt Defense, Keres Defense | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7 5. O-O c5 6. cxd5 Nxd5 7. Nc3 Nc6
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7 5. O-O
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7 5. O-O O-O 6. b3
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined | Moves: 1. Nf3 d5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. b3 c5
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined | Moves: 1. Nf3 d5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. b3 c5 7. e3
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined | Moves: 1. Nf3 d5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. b3 c5 7. e3 d4
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined | Moves: 1. Nf3 d5 2. g3 Nf6 3. Bg2 e6 4. O-O Be7 5. c4 O-O 6. b3 c5 7. e3 Nc6
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined, Early b3 | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7 5. b3
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined, Early b3 | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7 5. b3 b6
+ECO: A14 | Opening: English Opening: Agincourt Defense, Neo-Catalan Declined, Early b3 | Moves: 1. c4 e6 2. Nf3 d5 3. g3 Nf6 4. Bg2 Be7 5. b3 c5
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense | Moves: 1. c4 Nf6
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Anti-Anti-Grünfeld | Moves: 1. c4 Nf6 2. Nc3 g6 3. Nf3 Bg7 4. e4
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Grünfeld Formation | Moves: 1. c4 Nf6 2. Nf3 g6 3. g3 d5
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, King's Indian Formation | Moves: 1. c4 Nf6 2. Nf3 g6
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, King's Indian Formation, Double Fianchetto | Moves: 1. c4 Nf6 2. Nf3 g6 3. g3 b6 4. Bg2 Bb7
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, King's Knight Variation | Moves: 1. c4 Nf6 2. Nf3
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Old Indian Formation | Moves: 1. c4 Nf6 2. Nf3 d6
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Queen's Indian Formation | Moves: 1. c4 Nf6 2. Nf3 b6
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Queen's Indian Formation | Moves: 1. c4 e6 2. Nf3 Nf6 3. g3 b6 4. Bg2 Bb7
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Romanishin Variation | Moves: 1. c4 e6 2. Nf3 Nf6 3. g3 a6
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Scandinavian Defense | Moves: 1. c4 Nf6 2. Nf3 d5
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Scandinavian Defense, Exchange Variation | Moves: 1. c4 Nf6 2. Nf3 d5 3. cxd5 Nxd5
+ECO: A15 | Opening: English Opening: Anglo-Indian Defense, Slav Formation | Moves: 1. c4 Nf6 2. Nf3 g6 3. g3 c6
+ECO: A16 | Opening: English Opening: Anglo-Grünfeld Defense | Moves: 1. c4 Nf6 2. Nc3 d5
+ECO: A16 | Opening: English Opening: Anglo-Grünfeld Defense, Korchnoi Variation | Moves: 1. c4 Nf6 2. Nc3 d5 3. cxd5 Nxd5 4. Nf3 g6 5. g3 Bg7 6. Bg2 e5
+ECO: A16 | Opening: English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation | Moves: 1. c4 Nf6 2. Nc3 d5 3. cxd5 Nxd5 4. Nf3
+ECO: A16 | Opening: English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation | Moves: 1. c4 Nf6 2. Nc3 d5 3. cxd5 Nxd5 4. Nf3 g6
+ECO: A16 | Opening: English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation | Moves: 1. c4 Nf6 2. Nc3 d5 3. cxd5 Nxd5 4. g3 g6 5. Bg2 Nb6
+ECO: A16 | Opening: English Opening: Anglo-Indian Defense, Anglo-Grünfeld Variation | Moves: 1. c4 Nf6 2. Nc3 d5 3. cxd5 Nxd5 4. g3 g6 5. Bg2 Nxc3
+ECO: A16 | Opening: English Opening: Anglo-Indian Defense, Queen's Knight Variation | Moves: 1. c4 Nf6 2. Nc3
+ECO: A17 | Opening: English Opening: Anglo-Indian Defense | Moves: 1. c4 Nf6 2. Nc3 d5 3. cxd5 Nxd5 4. Nf3 c5 5. e3 e6
+ECO: A17 | Opening: English Opening: Anglo-Indian Defense, Hedgehog System | Moves: 1. c4 Nf6 2. Nc3 e6
+ECO: A17 | Opening: English Opening: Anglo-Indian Defense, Nimzo-English | Moves: 1. c4 Nf6 2. Nc3 e6 3. Nf3 Bb4
+ECO: A17 | Opening: English Opening: Anglo-Indian Defense, Queen's Indian Formation | Moves: 1. c4 e6 2. Nc3 Nf6 3. Nf3 b6
+ECO: A17 | Opening: English Opening: Anglo-Indian Defense, Queen's Indian Variation | Moves: 1. c4 e6 2. Nc3 Nf6 3. Nf3 b6 4. e4 Bb7 5. Bd3
+ECO: A17 | Opening: English Opening: Anglo-Indian Defense, Zvjaginsev-Krasenkow Attack | Moves: 1. c4 e6 2. Nc3 Nf6 3. Nf3 Bb4 4. g4
+ECO: A18 | Opening: English Opening: Mikenas-Carls Variation | Moves: 1. c4 e6 2. Nc3 Nf6 3. e4
+ECO: A18 | Opening: English Opening: Mikenas-Carls Variation | Moves: 1. c4 e6 2. Nc3 Nf6 3. e4 Nc6
+ECO: A18 | Opening: English Opening: Mikenas-Carls Variation | Moves: 1. c4 e6 2. Nc3 Nf6 3. e4 d5 4. e5
+ECO: A19 | Opening: English Opening: Anglo-Indian Defense, Flohr-Mikenas-Carls Variation, Nei Gambit | Moves: 1. c4 e6 2. Nc3 Nf6 3. e4 c5 4. e5 Ng8
+ECO: A19 | Opening: English Opening: Mikenas-Carls, Sicilian | Moves: 1. c4 e6 2. Nc3 Nf6 3. e4 c5
+ECO: A20 | Opening: English Opening: Drill Variation | Moves: 1. c4 e5 2. g3 h5
+ECO: A20 | Opening: English Opening: King's English Variation | Moves: 1. c4 e5
+ECO: A20 | Opening: English Opening: King's English Variation, Kahiko-Hula Gambit | Moves: 1. c4 e5 2. e3 Nf6 3. f4 exf4 4. Nf3
+ECO: A20 | Opening: English Opening: King's English Variation, Nimzowitsch Variation | Moves: 1. c4 e5 2. Nf3
+ECO: A20 | Opening: English Opening: King's English Variation, Nimzowitsch-Flohr Variation | Moves: 1. c4 e5 2. Nf3 e4
+ECO: A21 | Opening: English Opening: King's English Variation | Moves: 1. c4 e5 2. Nc3 d6 3. Nf3
+ECO: A21 | Opening: English Opening: King's English Variation, Keres Defense | Moves: 1. c4 e5 2. Nc3 d6 3. g3 c6
+ECO: A21 | Opening: English Opening: King's English Variation, Kramnik-Shirov Counterattack | Moves: 1. c4 e5 2. Nc3 Bb4
+ECO: A21 | Opening: English Opening: King's English Variation, Reversed Sicilian | Moves: 1. c4 e5 2. Nc3
+ECO: A21 | Opening: English Opening: King's English Variation, Smyslov Defense | Moves: 1. c4 e5 2. Nc3 d6 3. Nf3 Bg4
+ECO: A21 | Opening: English Opening: King's English Variation, Troger Defense | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 d6 4. Bg2 Be6
+ECO: A22 | Opening: English Opening: Carls-Bremen System | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3
+ECO: A22 | Opening: English Opening: King's English Variation, Adhiban Gambit | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 e4 4. Ng5 c6
+ECO: A22 | Opening: English Opening: King's English Variation, Bellon Gambit | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 e4 4. Ng5 b5
+ECO: A22 | Opening: English Opening: King's English Variation, Two Knights Variation | Moves: 1. c4 e5 2. Nc3 Nf6
+ECO: A22 | Opening: English Opening: King's English Variation, Two Knights Variation, Reversed Dragon | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 d5
+ECO: A22 | Opening: English Opening: King's English Variation, Two Knights Variation, Smyslov System | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 Bb4
+ECO: A22 | Opening: English Opening: King's English, Erbenheimer Gambit | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 e4 4. Ng5 Ng4
+ECO: A22 | Opening: English Opening: King's English, Mazedonisch | Moves: 1. c4 e5 2. Nc3 Nf6 3. f4
+ECO: A23 | Opening: English Opening: King's English Variation, Two Knights Variation, Keres Variation | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 c6
+ECO: A23 | Opening: English Opening: King's English Variation, Two Knights Variation, Keres Variation | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 Bc5 4. Bg2 c6
+ECO: A24 | Opening: English Opening: King's English Variation, Two Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 g6
+ECO: A25 | Opening: English Opening: Closed, Taimanov Variation | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Rb1 Nh6 5. Bg2 Bg7
+ECO: A25 | Opening: English Opening: Closed, Taimanov Variation | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. e3 d6 6. Nge2 Nh6
+ECO: A25 | Opening: English Opening: King's English Variation, Bremen-Hort Variation | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. e3 d6 6. Nge2 Be6
+ECO: A25 | Opening: English Opening: King's English Variation, Closed System | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3
+ECO: A25 | Opening: English Opening: King's English Variation, Hungarian Attack | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Rb1
+ECO: A25 | Opening: English Opening: King's English Variation, Reversed Closed Sicilian | Moves: 1. c4 e5 2. Nc3 Nc6
+ECO: A25 | Opening: English Opening: King's English Variation, Reversed Closed Sicilian | Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bb4 5. Nd5
+ECO: A25 | Opening: English Opening: King's English Variation, Reversed Closed Sicilian | Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bb4 5. e4 d6 6. Nge2
+ECO: A25 | Opening: English Opening: King's English Variation, Reversed Closed Sicilian | Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 Nc6 4. Nc3 Bb4 5. e4 d6 6. Nge2 Bg4
+ECO: A25 | Opening: English Opening: King's English Variation, Reversed Closed Sicilian | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 Bb4 4. e4 O-O 5. Nge2 Nc6 6. Bg2
+ECO: A25 | Opening: English Opening: King's English Variation, Taimanov Variation | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7
+ECO: A26 | Opening: English Opening: King's English Variation, Botvinnik System | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6 6. e4
+ECO: A26 | Opening: English Opening: King's English Variation, Closed System, Full Symmetry | Moves: 1. c4 e5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. d3 d6
+ECO: A27 | Opening: English Opening: King's English Variation, Three Knights System | Moves: 1. c4 e5 2. Nc3 Nc6 3. Nf3
+ECO: A28 | Opening: English Opening: Four Knights System, Nimzowitsch Variation | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e4
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 exd4 5. Nxd4 Bb4 6. Bg5 h6 7. Bh4 Bxc3+ 8. bxc3 Ne5
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation, Bradley Beach Variation | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d4 e4
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation, Flexible Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. d3
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation, Korchnoi Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. a3
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation, Quiet Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation, Quiet Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 Bxc3
+ECO: A28 | Opening: English Opening: King's English Variation, Four Knights Variation, Quiet Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. e3 Bb4 5. Qc2 O-O 6. Nd5 Re8 7. Qf5
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bb4
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bb4 5. Bg2 Bxc3 6. dxc3 d6 7. O-O O-O
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nf3 Nc6
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nf3 Nc6 6. d3
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line | Moves: 1. c4 e5 2. g3 Nf6 3. Bg2 d5 4. cxd5 Nxd5 5. Nf3 Nc6 6. d3 Be7 7. O-O O-O
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, Delayed .. Nc6 | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 Bb4 4. Bg2 O-O 5. Nf3 Re8 6. O-O e4 7. Nd4 Nc6
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6 | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bc5 5. d3 d6 6. Bg2
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6 | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bc5 5. d3 d6 6. Bg2 O-O 7. O-O
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6, Be7 | Moves: 1. c4 e5 2. Nc3 Nf6 3. g3 Nc6 4. Bg2 d6 5. d3 Be7 6. Nf3 O-O
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6, a6 | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bc5 5. d3 d6 6. Bg2 a6
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with .. d6, h6 | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 Bc5 5. d3 d6 6. Bg2 h6
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with Bc5 | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 6. Bg2 Bc5
+ECO: A29 | Opening: English Opening: King's English Variation, Four Knights Variation, Fianchetto Line, with Nb6 | Moves: 1. c4 e5 2. Nc3 Nf6 3. Nf3 Nc6 4. g3 d5 5. cxd5 Nxd5 6. Bg2 Nb6
+ECO: A30 | Opening: English Opening: Symmetrical Variation | Moves: 1. c4 c5
+ECO: A30 | Opening: English Opening: Symmetrical Variation | Moves: 1. c4 c5 2. Nf3
+ECO: A30 | Opening: English Opening: Symmetrical Variation, Hedgehog Defense | Moves: 1. c4 e6 2. Nf3 Nf6 3. Nc3 c5 4. g3 b6 5. Bg2 Bb7 6. O-O Be7
+ECO: A30 | Opening: English Opening: Symmetrical Variation, Napolitano Gambit | Moves: 1. c4 c5 2. Nf3 Nf6 3. b4
+ECO: A30 | Opening: English Opening: Symmetrical, Hedgehog, Flexible Formation | Moves: 1. c4 e6 2. Nf3 c5 3. Nc3 Nf6 4. g3 b6 5. Bg2 Bb7 6. O-O Be7 7. d4 cxd4 8. Qxd4 d6 9. Rd1 a6 10. b3 Nbd7
+ECO: A30 | Opening: English Opening: Wing Gambit | Moves: 1. c4 c5 2. b4
+ECO: A31 | Opening: English Opening: Symmetrical Variation, Anti-Benoni Variation | Moves: 1. c4 Nf6 2. d4 c5 3. Nf3
+ECO: A31 | Opening: English Opening: Symmetrical Variation, Anti-Benoni Variation, Kasparov-Vaganian Gambit | Moves: 1. d4 Nf6 2. c4 c5 3. Nf3 cxd4 4. Nxd4 e5 5. Nb5 d5
+ECO: A32 | Opening: English Opening: Symmetrical Variation, Anti-Benoni Variation, Spielmann Defense | Moves: 1. c4 e6 2. d4 c5 3. Nf3 cxd4 4. Nxd4 Nf6
+ECO: A33 | Opening: English Opening: Symmetrical Variation, Anti-Benoni Variation, Geller Variation | Moves: 1. c4 e6 2. Nf3 Nf6 3. Nc3 c5 4. d4 Nc6 5. g3 cxd4 6. Nxd4 Qb6
+ECO: A33 | Opening: English Opening: Symmetrical Variation, Anti-Benoni Variation, Spielmann Defense | Moves: 1. c4 e6 2. Nf3 Nf6 3. Nc3 c5 4. d4 cxd4 5. Nxd4 Nc6
+ECO: A34 | Opening: English Opening: Symmetrical Variation | Moves: 1. c4 c5 2. Nf3 Nf6 3. Nc3 Nc6 4. g3 d5 5. d4 cxd4
+ECO: A34 | Opening: English Opening: Symmetrical Variation, Fianchetto Variation | Moves: 1. c4 Nf6 2. Nc3 c5 3. g3
+ECO: A34 | Opening: English Opening: Symmetrical Variation, Normal Variation | Moves: 1. c4 c5 2. Nc3
+ECO: A34 | Opening: English Opening: Symmetrical Variation, Rubinstein Variation | Moves: 1. c4 Nf6 2. Nc3 c5 3. g3 d5 4. cxd5 Nxd5 5. Bg2 Nc7
+ECO: A34 | Opening: English Opening: Symmetrical Variation, Rubinstein Variation | Moves: 1. c4 c5 2. Nf3 Nf6 3. Nc3 d5 4. cxd5 Nxd5 5. g3 Nc6 6. Bg2 Nc7
+ECO: A34 | Opening: English Opening: Symmetrical Variation, Three Knights Variation | Moves: 1. c4 c5 2. Nc3 Nf6 3. Nf3
+ECO: A35 | Opening: English Opening: Symmetrical Variation | Moves: 1. c4 c5 2. Nc3 Nf6 3. Nf3 e5
+ECO: A35 | Opening: English Opening: Symmetrical Variation, Four Knights Variation | Moves: 1. c4 c5 2. Nf3 Nf6 3. Nc3 Nc6
+ECO: A35 | Opening: English Opening: Symmetrical Variation, Four Knights Variation, Keres-Parma System | Moves: 1. c4 c5 2. Nf3 Nf6 3. Nc3 Nc6 4. g3 e6
+ECO: A35 | Opening: English Opening: Symmetrical Variation, Two Knights Variation | Moves: 1. c4 c5 2. Nc3 Nc6
+ECO: A36 | Opening: English Opening: Symmetrical Variation, Botvinnik System | Moves: 1. c4 c5 2. e4 Nc6 3. Nc3 g6 4. g3 Bg7 5. Bg2
+ECO: A36 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with e3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. e3 e5
+ECO: A36 | Opening: English Opening: Symmetrical Variation, Two Knights, Fianchetto Variation | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3
+ECO: A36 | Opening: English Opening: Symmetrical Variation, Ultra-Symmetrical Variation | Moves: 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 e5
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 e5 6. O-O d6
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 e5 6. O-O Nge7
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 e5 6. O-O Nge7 7. a3
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 e5 6. O-O Nge7 7. d3
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Botvinnik System Reversed, with Nf3 | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 e5 6. O-O Nge7 7. d3 d6
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation | Moves: 1. c4 c5 2. Nf3 Nc6 3. g3 g6 4. Bg2 Bg7 5. O-O d6 6. Nc3
+ECO: A37 | Opening: English Opening: Symmetrical Variation, Three Knights, Fianchetto Variation | Moves: 1. c4 c5 2. Nf3 Nc6 3. g3 g6 4. Bg2 Bg7 5. O-O e6 6. Nc3
+ECO: A38 | Opening: English Opening: Symmetrical Variation, Double Fianchetto | Moves: 1. c4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Bg7 5. Nf3 Nf6 6. O-O O-O 7. b3
+ECO: A38 | Opening: English Opening: Symmetrical Variation, Duchamp Variation | Moves: 1. c4 Nf6 2. Nf3 g6 3. g3 Bg7 4. Bg2 O-O 5. O-O c5 6. Nc3 Nc6 7. d3
+ECO: A38 | Opening: English Opening: Symmetrical Variation, Full Symmetry Line | Moves: 1. c4 Nf6 2. Nf3 c5 3. Nc3 Nc6 4. g3 g6 5. Bg2 Bg7
+ECO: A39 | Opening: English Opening: Symmetrical Variation, Mecking Variation | Moves: 1. c4 Nf6 2. Nf3 c5 3. Nc3 Nc6 4. g3 g6 5. Bg2 Bg7 6. O-O O-O 7. d4
+ECO: A45 | Opening: Indian Defense: Accelerated London System | Moves: 1. d4 Nf6 2. Bf4
+ECO: A46 | Opening: Indian Defense: London System | Moves: 1. d4 Nf6 2. Nf3 e6 3. Bf4
+ECO: A47 | Opening: Pseudo Queen's Indian Defense | Moves: 1. d4 Nf6 2. Nf3 b6
+ECO: A47 | Opening: Pseudo Queen's Indian Defense | Moves: 1. d4 Nf6 2. Nf3 b6 3. e3 Bb7 4. Bd3 e6 5. Nbd2 c5 6. b3 Be7
+ECO: A48 | Opening: Indian Defense: Colle System, King's Indian Variation | Moves: 1. d4 Nf6 2. Nf3 g6 3. e3 Bg7 4. Bd3 d6
+ECO: A48 | Opening: London System | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4
+ECO: A48 | Opening: London System | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3
+ECO: A48 | Opening: London System | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6
+ECO: A48 | Opening: London System, with Bd3 | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Bd3
+ECO: A48 | Opening: London System, with Be2 | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2
+ECO: A48 | Opening: London System, with Be2 | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. Be2 O-O
+ECO: A48 | Opening: London System, with Be2 | Moves: 1. d4 Nf6 2. Nf3 g6 3. Bf4 Bg7 4. e3 d6 5. h3 c5 6. Be2
+ECO: A50 | Opening: Queen's Indian Accelerated | Moves: 1. d4 Nf6 2. c4 b6
+ECO: A56 | Opening: Benoni Defense: King's Indian System | Moves: 1. d4 Nf6 2. c4 c5 3. d5 e5 4. Nc3 d6 5. e4 g6
+ECO: A80 | Opening: Dutch Defense | Moves: 1. d4 f5
+ECO: A80 | Opening: Dutch Defense: Alapin Variation | Moves: 1. d4 f5 2. Qd3
+ECO: A80 | Opening: Dutch Defense: Barcza Variation | Moves: 1. d4 f5 2. Nf3 Nf6 3. c3
+ECO: A80 | Opening: Dutch Defense: Hevendehl Gambit | Moves: 1. d4 f5 2. g4 e5
+ECO: A80 | Opening: Dutch Defense: Hopton Attack | Moves: 1. d4 f5 2. Bg5
+ECO: A80 | Opening: Dutch Defense: Janzen-Korchnoi Gambit | Moves: 1. d4 f5 2. h3 Nf6 3. g4
+ECO: A80 | Opening: Dutch Defense: Kingfisher Gambit | Moves: 1. d4 f5 2. Nc3 d5 3. e4
+ECO: A80 | Opening: Dutch Defense: Korchnoi Attack | Moves: 1. d4 f5 2. h3
+ECO: A80 | Opening: Dutch Defense: Krejcik Gambit | Moves: 1. d4 f5 2. g4
+ECO: A80 | Opening: Dutch Defense: Krejcik Gambit, Tate Gambit | Moves: 1. d4 f5 2. g4 fxg4 3. e4 d5 4. Nc3
+ECO: A80 | Opening: Dutch Defense: Manhattan Gambit, Anti-Classical Line | Moves: 1. d4 f5 2. Qd3 e6 3. g4
+ECO: A80 | Opening: Dutch Defense: Manhattan Gambit, Anti-Leningrad | Moves: 1. d4 f5 2. Qd3 g6 3. g4
+ECO: A80 | Opening: Dutch Defense: Manhattan Gambit, Anti-Modern | Moves: 1. d4 f5 2. Qd3 d6 3. g4
+ECO: A80 | Opening: Dutch Defense: Manhattan Gambit, Anti-Stonewall | Moves: 1. d4 f5 2. Qd3 d5 3. g4
+ECO: A80 | Opening: Dutch Defense: Omega-Isis Gambit | Moves: 1. d4 f5 2. Nf3 e5
+ECO: A80 | Opening: Dutch Defense: Raphael Variation | Moves: 1. d4 f5 2. Nc3
+ECO: A80 | Opening: Dutch Defense: Senechaud Gambit | Moves: 1. d4 f5 2. Bf4 e6 3. g4
+ECO: A80 | Opening: Dutch Defense: Spielmann Gambit | Moves: 1. d4 f5 2. Nc3 Nf6 3. g4
+ECO: A81 | Opening: Dutch Defense: Blackburne Variation | Moves: 1. d4 f5 2. g3 Nf6 3. Bg2 e6 4. Nh3
+ECO: A81 | Opening: Dutch Defense: Fianchetto Attack | Moves: 1. d4 f5 2. g3
+ECO: A81 | Opening: Dutch Defense: Leningrad Variation, Carlsbad Variation | Moves: 1. d4 f5 2. g3 g6 3. Bg2 Bg7 4. Nh3
+ECO: A81 | Opening: Dutch Defense: Leningrad, Basman System | Moves: 1. d4 f5 2. g3 c6 3. Bg2 g6 4. Nf3 Bg7 5. O-O Nh6
+ECO: A81 | Opening: Dutch Defense: Semi-Leningrad Variation | Moves: 1. d4 f5 2. g3 Nf6 3. Bg2 g6
+ECO: A82 | Opening: Dutch Defense: Blackmar's Second Gambit | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. f3
+ECO: A82 | Opening: Dutch Defense: Staunton Gambit | Moves: 1. d4 f5 2. e4
+ECO: A82 | Opening: Dutch Defense: Staunton Gambit Accepted | Moves: 1. d4 f5 2. e4 fxe4
+ECO: A82 | Opening: Dutch Defense: Staunton Gambit, American Attack | Moves: 1. d4 f5 2. e4 fxe4 3. Nd2
+ECO: A82 | Opening: Dutch Defense: Staunton Gambit, Tartakower Variation | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. g4
+ECO: A83 | Opening: Dutch Defense: Staunton Gambit | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5
+ECO: A83 | Opening: Dutch Defense: Staunton Gambit, Alekhine Variation | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 g6 5. h4
+ECO: A83 | Opening: Dutch Defense: Staunton Gambit, Chigorin Variation | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 c6
+ECO: A83 | Opening: Dutch Defense: Staunton Gambit, Lasker Variation | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 g6 5. f3
+ECO: A83 | Opening: Dutch Defense: Staunton Gambit, Nimzowitsch Variation | Moves: 1. d4 f5 2. e4 fxe4 3. Nc3 Nf6 4. Bg5 b6
+ECO: A84 | Opening: Dutch Defense | Moves: 1. d4 f5 2. c4
+ECO: A84 | Opening: Dutch Defense: Bellon Gambit | Moves: 1. d4 f5 2. c4 e6 3. e4
+ECO: A84 | Opening: Dutch Defense: Bladel Variation | Moves: 1. d4 f5 2. c4 g6 3. Nc3 Nh6
+ECO: A84 | Opening: Dutch Defense: Classical Variation | Moves: 1. d4 f5 2. c4 e6
+ECO: A84 | Opening: Dutch Defense: Krause Variation | Moves: 1. d4 f5 2. c4 Nf6 3. Nc3 d6 4. Nf3 Nc6
+ECO: A84 | Opening: Dutch Defense: Normal Variation | Moves: 1. d4 f5 2. c4 Nf6
+ECO: A84 | Opening: Dutch Defense: Rubinstein Variation | Moves: 1. d4 f5 2. c4 e6 3. Nc3
+ECO: A85 | Opening: Dutch Defense: Queen's Knight Variation | Moves: 1. d4 f5 2. c4 Nf6 3. Nc3
+ECO: A86 | Opening: Dutch Defense: Fianchetto Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3
+ECO: A86 | Opening: Dutch Defense: Hort-Antoshin System | Moves: 1. d4 f5 2. c4 Nf6 3. g3 d6 4. Bg2 c6 5. Nc3 Qc7
+ECO: A86 | Opening: Dutch Defense: Leningrad Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 g6
+ECO: A87 | Opening: Dutch Defense: Leningrad Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 g6 4. Bg2 Bg7 5. Nf3
+ECO: A88 | Opening: Dutch Defense: Leningrad Variation, Warsaw Variation | Moves: 1. d4 f5 2. g3 Nf6 3. Bg2 g6 4. Nf3 Bg7 5. O-O O-O 6. c4 d6 7. Nc3 c6
+ECO: A89 | Opening: Dutch Defense: Leningrad Variation, Matulovic Variation | Moves: 1. d4 f5 2. g3 Nf6 3. Bg2 g6 4. Nf3 Bg7 5. O-O O-O 6. c4 d6 7. Nc3 Nc6
+ECO: A90 | Opening: Dutch Defense: Classical Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2
+ECO: A90 | Opening: Dutch Defense: Classical Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 d5 5. Nf3
+ECO: A90 | Opening: Dutch Defense: Nimzo-Dutch Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Bb4+
+ECO: A90 | Opening: Dutch Defense: Nimzo-Dutch Variation, Alekhine Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Bb4+ 5. Bd2 Be7
+ECO: A90 | Opening: Dutch Defense: Stonewall Variation, Modern Variation | Moves: 1. d4 f5 2. c4 e6 3. Nf3 Nf6 4. g3 c6 5. Bg2 d5 6. O-O Bd6
+ECO: A91 | Opening: Dutch Defense: Classical Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7
+ECO: A91 | Opening: Dutch Defense: Classical Variation, Blackburne Attack | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nh3
+ECO: A92 | Opening: Dutch Defense: Alekhine Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O Ne4
+ECO: A92 | Opening: Dutch Defense: Classical Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O
+ECO: A92 | Opening: Dutch Defense: Stonewall Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. Nc3
+ECO: A92 | Opening: Dutch Defense: Stonewall Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5
+ECO: A93 | Opening: Dutch Defense: Stonewall Variation, Botvinnik Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. b3
+ECO: A94 | Opening: Dutch Defense: Stonewall Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. b3 c6 8. Ba3
+ECO: A95 | Opening: Dutch Defense: Stonewall Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. Nc3 c6
+ECO: A95 | Opening: Dutch Defense: Stonewall Variation, Chekhover Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d5 7. Nc3 c6 8. Qc2 Qe8 9. Bg5
+ECO: A96 | Opening: Dutch Defense: Classical Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6
+ECO: A96 | Opening: Dutch Defense: Classical Variation, Buenos Aires Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 a5
+ECO: A96 | Opening: Dutch Defense: Classical Variation, Huisl Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 Ne4
+ECO: A97 | Opening: Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8
+ECO: A97 | Opening: Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Winter Variation | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. Re1
+ECO: A98 | Opening: Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Alatortsev-Lisitsyn Line | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. Qc2
+ECO: A99 | Opening: Dutch Defense: Classical Variation, Ilyin-Zhenevsky Variation, Modern Main Line | Moves: 1. d4 f5 2. c4 Nf6 3. g3 e6 4. Bg2 Be7 5. Nf3 O-O 6. O-O d6 7. Nc3 Qe8 8. b3
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation | Moves: 1. e4 Nc6 2. d4 d5
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Aachen Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. exd5 Nb4
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Advance Variation | Moves: 1. e4 Nc6 2. d4 d5 3. e5
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 dxe4
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Brandics Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 a6
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Erben Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 g6
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Heinola-Deppe Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 e5
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Nimzowitsch Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 dxe4 4. d5 Ne5
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Richter Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 dxe4 4. d5 Nb8 5. f3
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Bogoljubow Variation, Vehre Variation | Moves: 1. e4 Nc6 2. d4 d5 3. Nc3 Nf6
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Exchange Variation | Moves: 1. e4 Nc6 2. d4 d5 3. exd5 Qxd5
+ECO: B00 | Opening: Nimzowitsch Defense: Scandinavian Variation, Exchange Variation, Marshall Gambit | Moves: 1. e4 Nc6 2. d4 d5 3. exd5 Qxd5 4. Nc3
+ECO: B01 | Opening: Scandinavian Defense | Moves: 1. e4 d5
+ECO: B01 | Opening: Scandinavian Defense | Moves: 1. e4 d5 2. b3
+ECO: B01 | Opening: Scandinavian Defense: Anderssen Counterattack | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 e5
+ECO: B01 | Opening: Scandinavian Defense: Anderssen Counterattack, Collijn Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 e5 5. Nf3 Bg4
+ECO: B01 | Opening: Scandinavian Defense: Anderssen Counterattack, Goteborg System | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 e5 5. Nf3
+ECO: B01 | Opening: Scandinavian Defense: Anderssen Counterattack, Orthodox Attack | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 e5 5. dxe5 Nc6 6. Nf3 Bb4 7. Bd2
+ECO: B01 | Opening: Scandinavian Defense: Blackburne Gambit | Moves: 1. e4 d5 2. exd5 c6 3. dxc6 Nxc6
+ECO: B01 | Opening: Scandinavian Defense: Blackburne-Kloosterboer Gambit | Moves: 1. e4 d5 2. exd5 c6
+ECO: B01 | Opening: Scandinavian Defense: Boehnke Gambit | Moves: 1. e4 d5 2. exd5 e5 3. dxe6 Bxe6
+ECO: B01 | Opening: Scandinavian Defense: Bronstein Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nf3 a6
+ECO: B01 | Opening: Scandinavian Defense: Classical Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bf5
+ECO: B01 | Opening: Scandinavian Defense: Grünfeld Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bf5 6. Ne5 c6 7. g4
+ECO: B01 | Opening: Scandinavian Defense: Gubinsky-Melts Defense | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6
+ECO: B01 | Opening: Scandinavian Defense: Icelandic-Palme Gambit | Moves: 1. e4 d5 2. exd5 Nf6 3. c4 e6
+ECO: B01 | Opening: Scandinavian Defense: Kiel Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Nxd5 4. c4 Nb4
+ECO: B01 | Opening: Scandinavian Defense: Kloosterboer Gambit | Moves: 1. e4 d5 2. exd5 c6 3. dxc6 e5
+ECO: B01 | Opening: Scandinavian Defense: Kádas Gambit | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 c6 4. dxc6 e5
+ECO: B01 | Opening: Scandinavian Defense: Lasker Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bg4 6. h3
+ECO: B01 | Opening: Scandinavian Defense: Main Line | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5
+ECO: B01 | Opening: Scandinavian Defense: Main Line, Leonhardt Gambit | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. b4
+ECO: B01 | Opening: Scandinavian Defense: Main Line, Mieses Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6
+ECO: B01 | Opening: Scandinavian Defense: Marshall Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Nxd5
+ECO: B01 | Opening: Scandinavian Defense: Mieses-Kotrč Variation | Moves: 1. e4 d5 2. exd5 Qxd5
+ECO: B01 | Opening: Scandinavian Defense: Modern Variation | Moves: 1. e4 d5 2. exd5 Nf6
+ECO: B01 | Opening: Scandinavian Defense: Modern Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4
+ECO: B01 | Opening: Scandinavian Defense: Modern Variation, Gipslis Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Nxd5 4. Nf3 Bg4
+ECO: B01 | Opening: Scandinavian Defense: Modern Variation, Wing Gambit | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 g6 4. c4 b5
+ECO: B01 | Opening: Scandinavian Defense: Panov Transfer | Moves: 1. e4 d5 2. exd5 Nf6 3. c4 c6
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Banker Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. f3 Bf5 5. c4
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Classical Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. Nf3
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Correspondence Refutation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. f3 Bf5 5. g4
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Elbow Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. Bb5+ c6
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Jadoul Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. f3 Bf5 5. Bb5+ Nbd7 6. c4
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Lusophobe Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. Bb5+ Nbd7 5. Be2
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Melbourne Shuffle Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. f3 Bf5 5. Bb5+ Nbd7 6. Nc3
+ECO: B01 | Opening: Scandinavian Defense: Portuguese Gambit, Wuss Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Bg4 4. Be2
+ECO: B01 | Opening: Scandinavian Defense: Richter Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 Nxd5 4. Nf3 g6
+ECO: B01 | Opening: Scandinavian Defense: Richter Variation | Moves: 1. e4 d5 2. exd5 Nf6 3. d4 g6
+ECO: B01 | Opening: Scandinavian Defense: Schiller-Pytel Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 c6
+ECO: B01 | Opening: Scandinavian Defense: Schiller-Pytel Variation, Modern Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Bc4 c6 6. Nge2 Bf5 7. Bf4 Qb4
+ECO: B01 | Opening: Scandinavian Defense: Valencian Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd8
+ECO: B01 | Opening: Scandinavian Defense: Valencian Variation, Ilundain Variation | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd8 4. d4 Nf6 5. Nf3 c6
+ECO: B01 | Opening: Scandinavian Defense: Valencian Variation, Main Line | Moves: 1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd8 4. d4 Nf6 5. Nf3 Bg4
+ECO: B01 | Opening: Scandinavian Defense: Zilbermints Gambit | Moves: 1. e4 d5 2. b4
+ECO: B02 | Opening: Alekhine Defense: Scandinavian Variation | Moves: 1. e4 Nf6 2. Nc3 d5
+ECO: B02 | Opening: Alekhine Defense: Scandinavian Variation, Geschev Gambit | Moves: 1. e4 Nf6 2. Nc3 d5 3. exd5 c6
+ECO: B02 | Opening: Alekhine Defense: Scandinavian Variation, Myers Gambit | Moves: 1. e4 Nf6 2. Nc3 d5 3. d3 dxe4 4. Bg5
+ECO: B10 | Opening: Caro-Kann Defense | Moves: 1. e4 c6
+ECO: B10 | Opening: Caro-Kann Defense | Moves: 1. e4 c6 2. Nc3
+ECO: B10 | Opening: Caro-Kann Defense | Moves: 1. e4 c6 2. Nc3 d5
+ECO: B10 | Opening: Caro-Kann Defense: Accelerated Panov Attack | Moves: 1. e4 c6 2. c4
+ECO: B10 | Opening: Caro-Kann Defense: Accelerated Panov Attack | Moves: 1. e4 c6 2. c4 d5
+ECO: B10 | Opening: Caro-Kann Defense: Accelerated Panov Attack, Modern Variation | Moves: 1. e4 c6 2. c4 d5 3. exd5 cxd5 4. cxd5 Nf6
+ECO: B10 | Opening: Caro-Kann Defense: Accelerated Panov Attack, Open Variation | Moves: 1. e4 c6 2. c4 e5
+ECO: B10 | Opening: Caro-Kann Defense: Accelerated Panov Attack, Pseudo-Scandinavian | Moves: 1. e4 c6 2. c4 d5 3. exd5 cxd5 4. cxd5 Qxd5
+ECO: B10 | Opening: Caro-Kann Defense: Accelerated Panov Attack, Van Weersel Attack | Moves: 1. e4 c6 2. c4 d5 3. cxd5 cxd5 4. Qb3
+ECO: B10 | Opening: Caro-Kann Defense: Apocalypse Attack | Moves: 1. e4 c6 2. Nf3 d5 3. exd5 cxd5 4. Ne5
+ECO: B10 | Opening: Caro-Kann Defense: Breyer Variation | Moves: 1. e4 c6 2. d3
+ECO: B10 | Opening: Caro-Kann Defense: Breyer Variation, Stein Attack | Moves: 1. e4 c6 2. d3 d5 3. Nd2 g6 4. Ngf3 Bg7 5. g3 e5 6. Bg2 Ne7 7. O-O O-O 8. b4
+ECO: B10 | Opening: Caro-Kann Defense: Dinic Gambit | Moves: 1. e4 c6 2. Nf3 d5 3. d3 dxe4 4. Ng5
+ECO: B10 | Opening: Caro-Kann Defense: Endgame Offer | Moves: 1. e4 c6 2. Nf3 d5 3. d3
+ECO: B10 | Opening: Caro-Kann Defense: Endgame Variation | Moves: 1. e4 c6 2. Nf3 d5 3. d3 dxe4 4. dxe4 Qxd1+ 5. Kxd1
+ECO: B10 | Opening: Caro-Kann Defense: Euwe Attack | Moves: 1. e4 c6 2. b3
+ECO: B10 | Opening: Caro-Kann Defense: Goldman Variation | Moves: 1. e4 c6 2. Nc3 d5 3. Qf3
+ECO: B10 | Opening: Caro-Kann Defense: Hector Gambit | Moves: 1. e4 c6 2. Nc3 d5 3. Nf3 dxe4 4. Ng5
+ECO: B10 | Opening: Caro-Kann Defense: Hillbilly Attack | Moves: 1. e4 c6 2. Bc4
+ECO: B10 | Opening: Caro-Kann Defense: Hillbilly Attack, Schaeffer Gambit | Moves: 1. e4 c6 2. Bc4 d5 3. Bb3 dxe4 4. Qh5
+ECO: B10 | Opening: Caro-Kann Defense: Labahn Attack | Moves: 1. e4 c6 2. b4
+ECO: B10 | Opening: Caro-Kann Defense: Labahn Attack, Double Gambit | Moves: 1. e4 c6 2. b4 d5 3. b5
+ECO: B10 | Opening: Caro-Kann Defense: Labahn Attack, Polish Variation | Moves: 1. e4 c6 2. b4 e5 3. Bb2
+ECO: B10 | Opening: Caro-Kann Defense: Scorpion-Horus Gambit | Moves: 1. e4 c6 2. Nc3 d5 3. d3 dxe4 4. Bg5
+ECO: B10 | Opening: Caro-Kann Defense: Spike Variation | Moves: 1. e4 c6 2. g4
+ECO: B10 | Opening: Caro-Kann Defense: Spike Variation, Scorpion-Grob Gambit | Moves: 1. e4 c6 2. g4 d5 3. Nc3 dxe4 4. d3
+ECO: B10 | Opening: Caro-Kann Defense: St. Patrick's Attack | Moves: 1. e4 c6 2. Nc3 d5 3. h3
+ECO: B10 | Opening: Caro-Kann Defense: Toikkanen Gambit | Moves: 1. e4 c6 2. c4 d5 3. e5
+ECO: B10 | Opening: Caro-Kann Defense: Two Knights Attack | Moves: 1. e4 c6 2. Nc3 d5 3. Nf3
+ECO: B11 | Opening: Caro-Kann Defense: Two Knights Attack, Mindeno Variation | Moves: 1. e4 c6 2. Nc3 d5 3. Nf3 Bg4
+ECO: B11 | Opening: Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Exchange Line | Moves: 1. e4 c6 2. Nc3 d5 3. Nf3 Bg4 4. h3 Bxf3
+ECO: B11 | Opening: Caro-Kann Defense: Two Knights Attack, Mindeno Variation, Retreat Line | Moves: 1. e4 c6 2. Nc3 d5 3. Nf3 Bg4 4. h3 Bh5
+ECO: B12 | Opening: Caro-Kann Defense | Moves: 1. e4 c6 2. d4
+ECO: B12 | Opening: Caro-Kann Defense | Moves: 1. e4 c6 2. d4 d5
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation | Moves: 1. e4 c6 2. d4 d5 3. e5
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Bayonet Attack | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. g4
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Botvinnik-Carls Defense | Moves: 1. e4 c6 2. d4 d5 3. e5 c5
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Bronstein Variation | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. Ne2
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Prins Attack | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. b4
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Short Variation | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Tal Variation | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. h4
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Van der Wiel Attack | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Van der Wiel Attack | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 e6 5. g4 Bg6 6. Nge2 c5 7. h4
+ECO: B12 | Opening: Caro-Kann Defense: Advance Variation, Van der Wiel Attack, Dreyev Defense | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 Qb6
+ECO: B12 | Opening: Caro-Kann Defense: Advance, Short Variation | Moves: 1. e4 c6 2. d4 d5 3. e5 Bf5 4. c3 e6 5. Be2
+ECO: B12 | Opening: Caro-Kann Defense: De Bruycker Defense | Moves: 1. e4 c6 2. d4 Na6
+ECO: B12 | Opening: Caro-Kann Defense: De Bruycker Defense | Moves: 1. e4 c6 2. d4 Na6 3. Nc3 Nc7
+ECO: B12 | Opening: Caro-Kann Defense: Edinburgh Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 Qb6
+ECO: B12 | Opening: Caro-Kann Defense: Maróczy Variation | Moves: 1. e4 c6 2. d4 d5 3. f3
+ECO: B12 | Opening: Caro-Kann Defense: Maróczy Variation, Maróczy Gambit | Moves: 1. e4 c6 2. d4 d5 3. f3 dxe4 4. fxe4 e5 5. Nf3 exd4 6. Bc4
+ECO: B12 | Opening: Caro-Kann Defense: Masi Variation | Moves: 1. e4 c6 2. d4 Nf6
+ECO: B12 | Opening: Caro-Kann Defense: Massachusetts Defense | Moves: 1. e4 c6 2. d4 f5
+ECO: B12 | Opening: Caro-Kann Defense: Mieses Attack, Landau Gambit | Moves: 1. e4 c6 2. d4 d5 3. Bd3 Nf6 4. e5 Nfd7 5. e6
+ECO: B12 | Opening: Caro-Kann Defense: Mieses Gambit | Moves: 1. e4 c6 2. d4 d5 3. Be3
+ECO: B12 | Opening: Caro-Kann Defense: Modern Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2
+ECO: B12 | Opening: Caro-Kann Defense: Ulysses Gambit | Moves: 1. e4 c6 2. d4 d5 3. Nf3 dxe4 4. Ng5
+ECO: B13 | Opening: Caro-Kann Defense: Exchange Variation | Moves: 1. e4 c6 2. d4 d5 3. exd5
+ECO: B13 | Opening: Caro-Kann Defense: Exchange Variation | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5
+ECO: B13 | Opening: Caro-Kann Defense: Exchange Variation | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bf4
+ECO: B13 | Opening: Caro-Kann Defense: Exchange Variation | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Nf3 Nc6
+ECO: B13 | Opening: Caro-Kann Defense: Exchange Variation, Bulla Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. g4
+ECO: B13 | Opening: Caro-Kann Defense: Exchange Variation, Rubinstein Variation | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 5. c3 Nf6 6. Bf4
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack, Gunderam Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. c5
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack, Modern Defense | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack, Modern Defense, Carlsbad Line | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Bg5 e6
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack, Modern Defense, Czerniak Line | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Bg5 Qa5
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack, Modern Defense, Mieses Line | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Nf3 Bg4
+ECO: B13 | Opening: Caro-Kann Defense: Panov Attack, Modern Defense, Reifir-Spielmann Line | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Bg5 Qb6
+ECO: B13 | Opening: Caro-Kann Defense: Panov-Botvinnik, Herzog Defense | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Bg5 dxc4 7. d5 Na5
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 e6
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nc6 5. Nc3 Nf6 6. Nf3 e6 7. cxd5 exd5 8. Bb5 Bg4
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nc6 5. Nc3 Nf6 6. Nf3 e6 7. cxd5 exd5 8. Bb5 Bd6 9. Bg5 O-O 10. O-O
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 Nc6 6. Nf3 e6 7. c5
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack, Fianchetto Defense | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack, Fianchetto Defense, Fianchetto Gambit | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 g6 6. cxd5 Bg7
+ECO: B14 | Opening: Caro-Kann Defense: Panov Attack, Main Line | Moves: 1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 Nf6 5. Nc3 e6 6. Nf3 Bb4
+ECO: B15 | Opening: Caro-Kann Defense | Moves: 1. e4 c6 2. d4 d5 3. Nc3
+ECO: B15 | Opening: Caro-Kann Defense | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4
+ECO: B15 | Opening: Caro-Kann Defense: Alekhine Gambit | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Bd3
+ECO: B15 | Opening: Caro-Kann Defense: Alien Gambit | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Ng5 h6 6. Nxf7
+ECO: B15 | Opening: Caro-Kann Defense: Campomanes Attack | Moves: 1. e4 c6 2. d4 d5 3. Nc3 Nf6
+ECO: B15 | Opening: Caro-Kann Defense: Forgacs Variation | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. Bc4
+ECO: B15 | Opening: Caro-Kann Defense: Gurgenidze Counterattack | Moves: 1. e4 c6 2. d4 d5 3. Nc3 b5
+ECO: B15 | Opening: Caro-Kann Defense: Gurgenidze System | Moves: 1. e4 c6 2. d4 d5 3. Nc3 g6
+ECO: B15 | Opening: Caro-Kann Defense: Main Line | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4
+ECO: B15 | Opening: Caro-Kann Defense: Rasa-Studier Gambit | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. f3
+ECO: B15 | Opening: Caro-Kann Defense: Tartakower Variation | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6
+ECO: B15 | Opening: Caro-Kann Defense: Tartakower Variation, Perlis Line | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ exf6 6. c3 Bd6 7. Bd3 O-O 8. Qc2 h6
+ECO: B15 | Opening: Caro-Kann Defense: von Hennig Gambit | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Bc4
+ECO: B16 | Opening: Caro-Kann Defense: Bronstein-Larsen Variation | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nf6 5. Nxf6+ gxf6
+ECO: B16 | Opening: Caro-Kann Defense: Finnish Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 h6
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Modern Main Line | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Ng5 Ngf6 6. Bd3 e6 7. N1f3 Bd6 8. Qe2 h6 9. Ne4 Nxe4 10. Qxe4
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Modern Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Ng5
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Modern Variation, Ivanchuk Defense | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Ng5 Ndf6
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Modern Variation, Kasparov Attack | Moves: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Nd7 5. Nf3 Ngf6 6. Ng3
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Smyslov Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Bc4 Ngf6 6. Ng5 e6 7. Qe2 Nb6
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Smyslov Variation, Main Line | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Bc4 Ngf6 6. Ng5 e6 7. Qe2 Nb6 8. Bb3
+ECO: B17 | Opening: Caro-Kann Defense: Karpov Variation, Tiviakov-Fischer Attack | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nd7 5. Bc4 Ngf6 6. Nxf6+ Nxf6
+ECO: B18 | Opening: Caro-Kann Defense: Classical Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5
+ECO: B18 | Opening: Caro-Kann Defense: Classical Variation, Flohr Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nh3
+ECO: B18 | Opening: Caro-Kann Defense: Classical Variation, Main Line | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4
+ECO: B18 | Opening: Caro-Kann Defense: Classical Variation, Maróczy Attack | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. f4
+ECO: B18 | Opening: Caro-Kann Defense: Martian Gambit | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng5 Bg6 6. N1f3 h6 7. Ne6
+ECO: B19 | Opening: Caro-Kann Defense: Classical Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7
+ECO: B19 | Opening: Caro-Kann Defense: Classical Variation, Lobron System | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 e6 11. Bd2 Ngf6 12. O-O-O Be7
+ECO: B19 | Opening: Caro-Kann Defense: Classical Variation, Seirawan Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5 Bh7 9. Bd3 Bxd3 10. Qxd3 Ngf6 11. Bd2 e6 12. O-O-O Bd6
+ECO: B19 | Opening: Caro-Kann Defense: Classical Variation, Spassky Variation | Moves: 1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. h4 h6 7. Nf3 Nd7 8. h5
+ECO: B21 | Opening: Sicilian Defense: Smith-Morra Gambit Declined, Scandinavian Formation | Moves: 1. e4 c5 2. d4 cxd4 3. c3 d5
+ECO: C00 | Opening: French Defense: King's Indian Attack | Moves: 1. e4 e6 2. d3
+ECO: C00 | Opening: French Defense: King's Indian Attack, Franco-Hiva Gambit | Moves: 1. e4 e6 2. d3 f5
+ECO: C20 | Opening: English Opening: The Whale | Moves: 1. e4 e5 2. c4
+ECO: D00 | Opening: Queen's Pawn Game: Accelerated London System | Moves: 1. d4 d5 2. Bf4
+ECO: D00 | Opening: Queen's Pawn Game: Accelerated London System, Steinitz Countergambit | Moves: 1. d4 d5 2. Bf4 c5
+ECO: D00 | Opening: Queen's Pawn Game: Accelerated London System, Steinitz Countergambit Accepted | Moves: 1. d4 d5 2. Bf4 c5 3. dxc5
+ECO: D00 | Opening: Queen's Pawn Game: Accelerated London System, Steinitz Countergambit, Morris Countergambit | Moves: 1. d4 d5 2. Bf4 c5 3. e4
+ECO: D00 | Opening: Queen's Pawn Game: Accelerated London System, Steinitz Countergambit, Morris Countergambit Accepted | Moves: 1. d4 d5 2. Bf4 c5 3. e4 dxe4
+ECO: D02 | Opening: London System: Poisoned Pawn Variation | Moves: 1. d4 Nf6 2. Nf3 d5 3. Bf4 c5 4. e3 Qb6 5. Nc3
+ECO: D02 | Opening: Queen's Gambit Declined: Baltic Defense, Pseudo-Slav | Moves: 1. d4 d5 2. Nf3 Bf5 3. c4 e6 4. Nc3 c6
+ECO: D02 | Opening: Queen's Pawn Game: London System | Moves: 1. d4 d5 2. Nf3 Nf6 3. Bf4
+ECO: D02 | Opening: Queen's Pawn Game: London System | Moves: 1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. e3
+ECO: D02 | Opening: Queen's Pawn Game: London System | Moves: 1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. e3 Nc6 5. Nbd2
+ECO: D02 | Opening: Queen's Pawn Game: London System | Moves: 1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. e3 Nc6 5. Nbd2 e6 6. c3
+ECO: D02 | Opening: Queen's Pawn Game: London System, Pterodactyl Variation | Moves: 1. d4 g6 2. Nf3 Bg7 3. Bf4 c5 4. c3 cxd4 5. cxd4 Qa5+
+ECO: D02 | Opening: Queen's Pawn Game: London System, with e6 | Moves: 1. d4 d5 2. Nf3 e6 3. Bf4
+ECO: D02 | Opening: Queen's Pawn Game: London System, with e6 | Moves: 1. d4 d5 2. Nf3 e6 3. Bf4 Nf6
+ECO: D05 | Opening: Rubinstein Opening: Semi-Slav Defense | Moves: 1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 Bd6 5. O-O O-O 6. b3 Nbd7 7. Bb2
+ECO: D05 | Opening: Rubinstein Opening: Semi-Slav Defense | Moves: 1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 Bd6 5. O-O O-O 6. b3 Nbd7 7. Bb2 c6
+ECO: D05 | Opening: Rubinstein Opening: Semi-Slav Defense | Moves: 1. d4 d5 2. Nf3 Nf6 3. e3 e6 4. Bd3 Bd6 5. O-O O-O 6. b3 Nbd7 7. Bb2 c6 8. Nbd2
+ECO: D06 | Opening: Queen's Gambit | Moves: 1. d4 d5 2. c4
+ECO: D06 | Opening: Queen's Gambit Declined: Austrian Attack, Salvio Countergambit | Moves: 1. d4 d5 2. c4 c5 3. dxc5 d4
+ECO: D06 | Opening: Queen's Gambit Declined: Austrian Defense | Moves: 1. d4 d5 2. c4 c5
+ECO: D06 | Opening: Queen's Gambit Declined: Austrian Defense, Gusev Countergambit | Moves: 1. d4 d5 2. c4 c5 3. cxd5 Nf6
+ECO: D06 | Opening: Queen's Gambit Declined: Austrian Defense, Haberditz Variation | Moves: 1. d4 d5 2. c4 c5 3. cxd5 Nf6 4. e4 Nxe4 5. dxc5 Qa5+
+ECO: D06 | Opening: Queen's Gambit Declined: Baltic Defense | Moves: 1. d4 d5 2. c4 Bf5
+ECO: D06 | Opening: Queen's Gambit Declined: Baltic Defense, Argentinian Gambit | Moves: 1. d4 d5 2. c4 Bf5 3. cxd5 Bxb1 4. Qa4+ c6 5. dxc6 Nxc6
+ECO: D06 | Opening: Queen's Gambit Declined: Baltic Defense, Pseudo-Chigorin | Moves: 1. d4 d5 2. c4 Bf5 3. Nc3 e6 4. Nf3 Nc6
+ECO: D06 | Opening: Queen's Gambit Declined: Baltic Defense, Queen Attack | Moves: 1. d4 d5 2. c4 Bf5 3. Qb3
+ECO: D06 | Opening: Queen's Gambit Declined: Baltic Defense, Queen Attack Deferred | Moves: 1. d4 d5 2. c4 Bf5 3. Nc3 e6 4. Qb3
+ECO: D06 | Opening: Queen's Gambit Declined: Marshall Defense | Moves: 1. d4 d5 2. c4 Nf6
+ECO: D06 | Opening: Queen's Gambit Declined: Marshall Defense, Tan Gambit | Moves: 1. d4 d5 2. c4 Nf6 3. cxd5 c6
+ECO: D06 | Opening: Queen's Gambit Declined: Zilbermints Gambit | Moves: 1. d4 d5 2. c4 b5
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense | Moves: 1. d4 d5 2. c4 Nc6
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3 dxc4
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3 e6 4. Nf3 Nf6
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3 e6 4. Nf3 Nf6 5. a3
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Exchange Variation | Moves: 1. d4 d5 2. c4 Nc6 3. cxd5 Qxd5
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Exchange Variation, Costa's Line | Moves: 1. d4 d5 2. c4 Nc6 3. cxd5 Qxd5 4. e3 e5 5. Nc3 Bb4 6. Bd2 Bxc3 7. Bxc3 exd4 8. Ne2
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Janowski Variation | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3 dxc4 4. Nf3
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Lazard Gambit | Moves: 1. d4 d5 2. c4 Nc6 3. Nf3 e5
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Main Line | Moves: 1. d4 d5 2. c4 Nc6 3. Nf3 Bg4
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Main Line, Alekhine Variation | Moves: 1. d4 d5 2. c4 Nc6 3. Nf3 Bg4 4. Qa4
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Modern Gambit | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3 dxc4 4. Nf3 Nf6
+ECO: D07 | Opening: Queen's Gambit Declined: Chigorin Defense, Tartakower Gambit | Moves: 1. d4 d5 2. c4 Nc6 3. Nc3 e5
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit | Moves: 1. d4 d5 2. c4 e5
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Balogh Variation | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. Nbd2 Qe7
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Janowski Variation | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. Nbd2 f6
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Krenosz Variation | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. Nbd2 Bg4 6. h3 Bxf3 7. Nxf3 Bb4+ 8. Bd2 Qe7
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Lasker Trap | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. e3 Bb4+ 5. Bd2 dxe3
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Modern Line | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. Nbd2
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Normal Line | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Spassky Variation | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. e4
+ECO: D08 | Opening: Queen's Gambit Declined: Albin Countergambit, Tartakower Defense | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 c5
+ECO: D09 | Opening: Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3
+ECO: D09 | Opening: Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation, Be6 Line | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Be6
+ECO: D09 | Opening: Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation, Bf5 Line | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Bf5
+ECO: D09 | Opening: Queen's Gambit Declined: Albin Countergambit, Fianchetto Variation, Bg4 Line | Moves: 1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Bg4
+ECO: D10 | Opening: Slav Defense | Moves: 1. d4 d5 2. c4 c6
+ECO: D10 | Opening: Slav Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3
+ECO: D10 | Opening: Slav Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 dxc4
+ECO: D10 | Opening: Slav Defense: Diemer Gambit | Moves: 1. d4 d5 2. c4 c6 3. e4
+ECO: D10 | Opening: Slav Defense: Exchange Variation | Moves: 1. d4 d5 2. c4 c6 3. cxd5
+ECO: D10 | Opening: Slav Defense: Exchange Variation, Boor Attack | Moves: 1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nf6 5. f3
+ECO: D10 | Opening: Slav Defense: Slav Gambit, Alekhine Attack | Moves: 1. d4 d5 2. c4 c6 3. Nc3 dxc4 4. e4
+ECO: D10 | Opening: Slav Defense: Winawer Countergambit | Moves: 1. d4 d5 2. c4 c6 3. Nc3 e5
+ECO: D10 | Opening: Slav Defense: Winawer Countergambit, Anti-Winawer Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nc3 e5 4. e4
+ECO: D11 | Opening: Slav Defense: Bonet Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Bg5
+ECO: D11 | Opening: Slav Defense: Breyer Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nbd2
+ECO: D11 | Opening: Slav Defense: Modern Line | Moves: 1. d4 d5 2. c4 c6 3. Nf3
+ECO: D11 | Opening: Slav Defense: Modern Line | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. g3 dxc4 5. Bg2 g6
+ECO: D11 | Opening: Slav Defense: Modern Line | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. g3 Bg4 5. Bg2 e6 6. O-O
+ECO: D11 | Opening: Slav Defense: Modern Line | Moves: 1. d4 d5 2. Nf3 Nf6 3. g3 c6 4. Bg2 Bg4 5. O-O Nbd7 6. c4
+ECO: D11 | Opening: Slav Defense: Quiet Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3
+ECO: D11 | Opening: Slav Defense: Quiet Variation, Pin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bg4
+ECO: D12 | Opening: Slav Defense: Quiet Variation, Amsterdam Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. cxd5 cxd5 6. Nc3 e6 7. Ne5 Nfd7
+ECO: D12 | Opening: Slav Defense: Quiet Variation, Landau Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. cxd5 cxd5 6. Qb3 Qc8 7. Bd2 e6 8. Na3
+ECO: D12 | Opening: Slav Defense: Quiet Variation, Schallopp Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5
+ECO: D12 | Opening: Slav Defense: Quiet Variation, Schallopp Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. Nc3 e6
+ECO: D13 | Opening: Slav Defense: Exchange Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. cxd5 cxd5
+ECO: D13 | Opening: Slav Defense: Exchange Variation, Schallopp Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 Bf5 5. cxd5 cxd5 6. Nc3
+ECO: D14 | Opening: Slav Defense: Exchange Variation, Symmetrical Line | Moves: 1. d4 d5 2. c4 c6 3. cxd5 cxd5 4. Nc3 Nf6 5. Nf3 Nc6 6. Bf4 Bf5
+ECO: D14 | Opening: Slav Defense: Exchange Variation, Trifunovic Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. cxd5 cxd5 5. Nc3 Nc6 6. Bf4 Bf5 7. e3 e6 8. Qb3 Bb4
+ECO: D15 | Opening: Slav Defense: Alekhine Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. e3
+ECO: D15 | Opening: Slav Defense: Chebanenko Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 a6
+ECO: D15 | Opening: Slav Defense: Chebanenko Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 a6 5. e3 Bf5
+ECO: D15 | Opening: Slav Defense: Chebanenko Variation, Advance System | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 a6 5. c5
+ECO: D15 | Opening: Slav Defense: Geller Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. e4
+ECO: D15 | Opening: Slav Defense: Geller Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. e4 b5 6. e5
+ECO: D15 | Opening: Slav Defense: Schlechter Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 g6
+ECO: D15 | Opening: Slav Defense: Süchting Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 Qb6
+ECO: D15 | Opening: Slav Defense: Three Knights Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3
+ECO: D15 | Opening: Slav Defense: Two Knights Attack | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4
+ECO: D16 | Opening: Slav Defense: Alapin Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4
+ECO: D16 | Opening: Slav Defense: Smyslov Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Na6
+ECO: D16 | Opening: Slav Defense: Soultanbeieff Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 e6
+ECO: D16 | Opening: Slav Defense: Steiner Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bg4
+ECO: D17 | Opening: Slav Defense: Czech Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5
+ECO: D17 | Opening: Slav Defense: Czech Variation, Bled Attack | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Nh4
+ECO: D17 | Opening: Slav Defense: Czech Variation, Carlsbad Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 Nbd7 7. Nxc4 Qc7 8. g3 e5
+ECO: D17 | Opening: Slav Defense: Czech Variation, Carlsbad Variation, Morozevich Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 Nbd7 7. Nxc4 Qc7 8. g3 e5 9. dxe5 Nxe5 10. Bf4 Nfd7 11. Bg2 g5
+ECO: D17 | Opening: Slav Defense: Czech Variation, Krause Attack | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5
+ECO: D17 | Opening: Slav Defense: Czech Variation, Krause Attack, Fazekas Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 Na6 7. e4
+ECO: D17 | Opening: Slav Defense: Czech Variation, Wiesbaden Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 e6
+ECO: D17 | Opening: Slav Defense: Czech Variation, Wiesbaden Variation, Sharp Line | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 e6 7. f3 Bb4 8. e4
+ECO: D18 | Opening: Slav Defense: Czech Variation, Classical System | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3
+ECO: D18 | Opening: Slav Defense: Czech Variation, Lasker Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 Na6
+ECO: D19 | Opening: Slav Defense: Czech Variation, Classical System, Main Line | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O O-O 9. Qe2
+ECO: D19 | Opening: Slav Defense: Czech Variation, Dutch Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O
+ECO: D19 | Opening: Slav Defense: Czech Variation, Dutch Variation, Sämisch Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. e3 e6 7. Bxc4 Bb4 8. O-O O-O 9. Qe2 Ne4 10. g4
+ECO: D20 | Opening: Queen's Gambit Accepted | Moves: 1. d4 d5 2. c4 dxc4
+ECO: D20 | Opening: Queen's Gambit Accepted: Accelerated Mannheim Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Qa4+
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, Alekhine System | Moves: 1. d4 d5 2. c4 dxc4 3. e4 Nf6
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, Greco Variation | Moves: 1. d4 d5 2. c4 dxc4 3. e4 b5
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, McDonnell Defense | Moves: 1. d4 d5 2. c4 dxc4 3. e4 e5
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, McDonnell Defense, Somov Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e4 e5 4. Bxc4
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, Modern Defense | Moves: 1. d4 d5 2. c4 dxc4 3. e4 Nc6
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, Rubinstein Defense | Moves: 1. d4 d5 2. c4 dxc4 3. e4 c5
+ECO: D20 | Opening: Queen's Gambit Accepted: Central Variation, Rubinstein Defense, Yefimov Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e4 c5 4. d5 b5
+ECO: D20 | Opening: Queen's Gambit Accepted: Linares Variation | Moves: 1. d4 d5 2. c4 dxc4 3. e4 c5 4. d5 Nf6 5. Nc3 b5
+ECO: D20 | Opening: Queen's Gambit Accepted: Old Variation | Moves: 1. d4 d5 2. c4 dxc4 3. e3
+ECO: D20 | Opening: Queen's Gambit Accepted: Old Variation, Billinger Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e3 e5 4. Bxc4 exd4 5. Qb3 Qe7 6. a3
+ECO: D20 | Opening: Queen's Gambit Accepted: Old Variation, Christensen Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e3 e5 4. Bxc4 exd4 5. Qb3 Qe7 6. Nf3
+ECO: D20 | Opening: Queen's Gambit Accepted: Old Variation, Korchnoi Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e3 e5 4. Bxc4 exd4 5. Qb3 Qe7 6. Kf1
+ECO: D20 | Opening: Queen's Gambit Accepted: Old Variation, Novikov Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e3 e5 4. Bxc4 exd4 5. Qb3 Qe7 6. Nd2
+ECO: D20 | Opening: Queen's Gambit Accepted: Saduleto Variation | Moves: 1. d4 d5 2. c4 dxc4 3. e4
+ECO: D20 | Opening: Queen's Gambit Accepted: Schwartz Defense | Moves: 1. d4 d5 2. c4 dxc4 3. e4 f5
+ECO: D21 | Opening: Queen's Gambit Accepted: Alekhine Defense, Borisenko-Furman Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 a6 4. e4
+ECO: D21 | Opening: Queen's Gambit Accepted: Godes Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nd7
+ECO: D21 | Opening: Queen's Gambit Accepted: Gunsberg Defense | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 c5
+ECO: D21 | Opening: Queen's Gambit Accepted: Normal Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3
+ECO: D21 | Opening: Queen's Gambit Accepted: Rosenthal Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 e6
+ECO: D21 | Opening: Queen's Gambit Accepted: Slav Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 b5
+ECO: D22 | Opening: Queen's Gambit Accepted: Alekhine Defense | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 a6
+ECO: D22 | Opening: Queen's Gambit Accepted: Alekhine Defense, Alatortsev Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 a6 4. e3 Bg4 5. Bxc4 e6 6. d5
+ECO: D22 | Opening: Queen's Gambit Accepted: Alekhine Defense, Haberditz Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 a6 4. e3 b5
+ECO: D23 | Opening: Queen's Gambit Accepted | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6
+ECO: D23 | Opening: Queen's Gambit Accepted: Mannheim Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+
+ECO: D23 | Opening: Queen's Gambit Accepted: Mannheim Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+ c6 5. Qxc4
+ECO: D23 | Opening: Queen's Gambit Accepted: Mannheim Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Qa4+ c6 5. Qxc4 e6 6. Qc2
+ECO: D24 | Opening: Queen's Gambit Accepted | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 dxc4 5. e4
+ECO: D24 | Opening: Queen's Gambit Accepted | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 dxc4 5. Bg5
+ECO: D24 | Opening: Queen's Gambit Accepted: Bogoljubow Defense | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 a6 5. e4
+ECO: D24 | Opening: Queen's Gambit Accepted: Gunsberg Defense, Prianishenmo Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3 c5 5. d5 e6 6. e4 exd5 7. e5
+ECO: D24 | Opening: Queen's Gambit Accepted: Showalter Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. Nc3
+ECO: D25 | Opening: Queen's Gambit Accepted: Janowski-Larsen Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 Bg4
+ECO: D25 | Opening: Queen's Gambit Accepted: Normal Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3
+ECO: D25 | Opening: Queen's Gambit Accepted: Smyslov Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 g6
+ECO: D25 | Opening: Queen's Gambit Accepted: Winawer Defense | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 Be6
+ECO: D26 | Opening: Queen's Gambit Accepted: Classical Defense | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5
+ECO: D26 | Opening: Queen's Gambit Accepted: Classical Defense, Normal Line | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O
+ECO: D26 | Opening: Queen's Gambit Accepted: Classical Defense, Steinitz Variation, Development Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O Nc6
+ECO: D26 | Opening: Queen's Gambit Accepted: Classical Defense, Steinitz Variation, Exchange Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O cxd4
+ECO: D26 | Opening: Queen's Gambit Accepted: Classical, Furman Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. Qe2 a6 7. dxc5 Bxc5 8. O-O Nc6 9. e4 b5 10. e5
+ECO: D26 | Opening: Queen's Gambit Accepted: Normal Variation, .. a6 Sideline | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 a6 6. Nc3 b5
+ECO: D26 | Opening: Queen's Gambit Accepted: Normal Variation, .. a6 Sideline | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 a6 6. Nc3 b5 7. Bb3 Bb7 8. O-O
+ECO: D26 | Opening: Queen's Gambit Accepted: Normal Variation, Traditional System | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6
+ECO: D26 | Opening: Queen's Gambit Accepted: Normal Variation, Traditional System | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 Be7 6. O-O a6
+ECO: D26 | Opening: Queen's Gambit Accepted: Normal Variation, Traditional System | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 Be7 6. O-O O-O
+ECO: D26 | Opening: Queen's Gambit Accepted: Normal Variation, Traditional System | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 Be7 6. O-O O-O 7. Nc3
+ECO: D27 | Opening: Queen's Gambit Accepted: Classical Defense, Main Line | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6
+ECO: D27 | Opening: Queen's Gambit Accepted: Classical Defense, Main Line | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Nc3
+ECO: D27 | Opening: Queen's Gambit Accepted: Classical Defense, Main Line | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 a6 6. Nc3 b5 7. Bb3 Bb7 8. O-O c5
+ECO: D27 | Opening: Queen's Gambit Accepted: Classical Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. a4
+ECO: D27 | Opening: Queen's Gambit Accepted: Classical Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 e6 4. e3 Nf6 5. Bxc4 Be7 6. O-O O-O 7. Nc3 a6 8. a4 c5
+ECO: D27 | Opening: Queen's Gambit Accepted: Classical Defense, Russian Gambit | Moves: 1. d4 d5 2. c4 dxc4 3. e3 Nf6 4. Bxc4 e6 5. Nf3 c5 6. O-O a6 7. e4
+ECO: D27 | Opening: Queen's Gambit Accepted: Furman Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. dxc5 Bxc5
+ECO: D28 | Opening: Queen's Gambit Accepted: Classical Defense, Alekhine System | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2
+ECO: D28 | Opening: Queen's Gambit Accepted: Classical Defense, Alekhine System | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2 b5
+ECO: D28 | Opening: Queen's Gambit Accepted: Classical, Flohr Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2 b5 8. Bb3 Nc6 9. Rd1 c4 10. Bc2 Nb4 11. Nc3 Nxc2 12. Qxc2 Bb7 13. d5 Qc7
+ECO: D29 | Opening: Queen's Gambit Accepted: Classical Defense, Alekhine System, Main Line | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2 b5 8. Bb3 Bb7
+ECO: D29 | Opening: Queen's Gambit Accepted: Classical Defense, Alekhine System, Main Line | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2 b5 8. Bb3 Bb7 9. Nc3
+ECO: D29 | Opening: Queen's Gambit Accepted: Classical Defense, Alekhine System, Smyslov Variation | Moves: 1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Qe2 b5 8. Bb3 Bb7 9. Rd1 Nbd7 10. Nc3 Bd6
+ECO: D30 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6
+ECO: D30 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nf3 c6 4. Qc2 dxc4 5. Qxc4 Nf6 6. g3
+ECO: D30 | Opening: Queen's Gambit Declined: Capablanca Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Bg5 h6
+ECO: D30 | Opening: Queen's Gambit Declined: Capablanca Variation | Moves: 1. d4 Nf6 2. Nf3 e6 3. c4 d5 4. Bg5 c6 5. Nbd2 Nbd7 6. e3
+ECO: D30 | Opening: Queen's Gambit Declined: Semmering Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 e6 5. Nbd2 Nbd7 6. Bd3 c5
+ECO: D30 | Opening: Queen's Gambit Declined: Spielmann Variation | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. e3 c6 5. Nbd2 g6
+ECO: D30 | Opening: Queen's Gambit Declined: Stonewall Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 e6 5. Nbd2 Ne4 6. Bd3 f5
+ECO: D30 | Opening: Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch | Moves: 1. d4 d5 2. c4 e6 3. Nf3 c5
+ECO: D30 | Opening: Queen's Gambit Declined: Tarrasch Defense, Pseudo-Tarrasch Bishop Attack | Moves: 1. d4 d5 2. c4 e6 3. Nf3 c5 4. cxd5 exd5 5. Bg5
+ECO: D30 | Opening: Queen's Gambit Declined: Traditional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Bg5
+ECO: D30 | Opening: Queen's Gambit Declined: Traditional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Bg5 dxc4 5. Qa4+ c6 6. Qxc4
+ECO: D30 | Opening: Queen's Gambit Declined: Vienna Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Bg5 Bb4+
+ECO: D30 | Opening: Semi-Slav Defense: Quiet Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 e6 5. Nbd2
+ECO: D30 | Opening: Semi-Slav Defense: Quiet Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. e3 e6 5. Nbd2 Nbd7
+ECO: D31 | Opening: Queen's Gambit Declined: Alapin Variation | Moves: 1. d4 e6 2. c4 b6 3. Nc3 d5
+ECO: D31 | Opening: Queen's Gambit Declined: Charousek Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7
+ECO: D31 | Opening: Queen's Gambit Declined: Charousek Variation, Miladinovic Gambit | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. e4 dxe4 5. f3
+ECO: D31 | Opening: Queen's Gambit Declined: Janowski Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 a6
+ECO: D31 | Opening: Queen's Gambit Declined: Queen's Knight Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3
+ECO: D31 | Opening: Queen's Gambit Declined: Semi-Slav, Abrahams Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. a4 Bb4 6. e3 b5 7. Bd2 a5
+ECO: D31 | Opening: Queen's Gambit Declined: Semi-Slav, Junge Variation | Moves: 1. d4 d5 2. c4 e6 3. Nf3 c6 4. Nc3 dxc4 5. a4 Bb4 6. e3 b5 7. Bd2 Qb6
+ECO: D31 | Opening: Queen's Gambit Declined: Semi-Slav, Koomen Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. e3 b5 6. a4 Bb4 7. Bd2 Qe7
+ECO: D31 | Opening: Semi-Slav Defense: Accelerated Move Order | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6
+ECO: D31 | Opening: Semi-Slav Defense: Anti-Noteboom, Stonewall Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 f5
+ECO: D31 | Opening: Semi-Slav Defense: Anti-Noteboom, Stonewall Variation, Portisch Gambit | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 f5 5. g4
+ECO: D31 | Opening: Semi-Slav Defense: Gunderam Gambit | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. f3
+ECO: D31 | Opening: Semi-Slav Defense: Marshall Gambit | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4
+ECO: D31 | Opening: Semi-Slav Defense: Marshall Gambit, Forgotten Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Bb4+ 6. Nc3
+ECO: D31 | Opening: Semi-Slav Defense: Marshall Gambit, Main Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Bb4+ 6. Bd2
+ECO: D31 | Opening: Semi-Slav Defense: Marshall Gambit, Tolush Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e4 dxe4 5. Nxe4 Bb4+ 6. Bd2 Qxd4 7. Bxb4 Qxe4+ 8. Be2 c5 9. Bxc5 Qxg2
+ECO: D31 | Opening: Semi-Slav Defense: Noteboom Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4
+ECO: D31 | Opening: Semi-Slav Defense: Noteboom Variation, Abrahams Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. a4 Bb4 6. e3 Bxc3+ 7. bxc3 b5 8. axb5 cxb5
+ECO: D31 | Opening: Semi-Slav Defense: Noteboom Variation, Anti-Noteboom Gambit | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. g3
+ECO: D31 | Opening: Semi-Slav Defense: Noteboom Variation, Anti-Noteboom Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. Bg5
+ECO: D31 | Opening: Semi-Slav Defense: Noteboom Variation, Anti-Noteboom Variation, Belyavsky Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 dxc4 5. Bg5 f6
+ECO: D32 | Opening: Queen's Gambit Declined: Tarrasch Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5
+ECO: D32 | Opening: Queen's Gambit Declined: Tarrasch Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. Bg5 Be7
+ECO: D32 | Opening: Queen's Gambit Declined: Tarrasch Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c5 4. cxd5 exd5 5. Nf3 Nc6 6. Bg5 Be7 7. Bxe7 Ngxe7
+ECO: D32 | Opening: Queen's Gambit Declined: Tarrasch Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 c5 5. cxd5 exd5 6. Nc3 a6 7. Be2 Nc6
+ECO: D34 | Opening: Queen's Gambit Declined: Tarrasch Defense, Stoltz Variation | Moves: 1. d4 d5 2. c4 e6 3. Nf3 c5 4. cxd5 exd5 5. g3 Nc6 6. Bg2 Nf6 7. O-O Be7 8. Nc3 O-O 9. Bg5 Be6 10. Rc1 b6
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 b6 5. Nc3 Bd6 6. cxd5 exd5
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. e3 Be7 5. cxd5 exd5 6. Bd3 O-O 7. Nf3 c6
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nc6 5. cxd5 exd5 6. Bg5 Be7 7. e3
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Carlsen Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 Be7 6. e3 h6 7. Bh4 Bg4
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Chameleon Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 Be7 6. e3 O-O 7. Bd3 Nbd7 8. Qc2 Re8 9. Nge2 Nf8 10. O-O-O
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Positional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Positional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Positional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Positional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7 5. cxd5 exd5 6. Bg5 c6 7. e3 Be7
+ECO: D35 | Opening: Queen's Gambit Declined: Exchange Variation, Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7 5. cxd5 exd5 6. Bf4
+ECO: D35 | Opening: Queen's Gambit Declined: Harrwitz Attack | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bf4
+ECO: D35 | Opening: Queen's Gambit Declined: Normal Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. Qc2
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. Qc2 Be7 7. e3 Nbd7 8. Bd3
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. Qc2 Be7 7. e3 O-O 8. Bd3
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. Qc2 Be7 7. e3 O-O 8. Bd3 h6 9. Bh4
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7 5. cxd5 exd5 6. Bg5 c6 7. e3 Be7 8. Qc2
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7 5. cxd5 exd5 6. Bg5 c6 7. e3 Be7 8. Bd3 O-O 9. Qc2
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7 5. cxd5 exd5 6. Bg5 c6 7. e3 Be7 8. Bd3 Nf8 9. Qc2
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7 7. Bd3 Nbd7 8. Nge2 O-O 9. O-O Re8 10. Qc2
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7 7. Bd3 Nbd7 8. Nge2 O-O 9. O-O Re8 10. Qc2 Nf8
+ECO: D36 | Opening: Queen's Gambit Declined: Exchange Variation, Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. cxd5 exd5 5. Bg5 c6 6. e3 Be7 7. Bd3 Nbd7 8. Nge2 O-O 9. O-O h6 10. Bh4 Re8 11. Qc2
+ECO: D37 | Opening: Queen's Gambit Declined: Barmen Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bf4
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bf4 O-O 6. e3 c5 7. dxc5 Bxc5 8. Qc2 Nc6 9. Rd1 Qa5 10. a3
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bf4 O-O 6. e3 c5 7. dxc5 Bxc5 8. Qc2 Nc6 9. a3 Qa5 10. O-O-O
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack, Fianchetto Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bf4 O-O 6. e3 b6
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bf4 O-O 6. e3 c5 7. dxc5 Bxc5
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack, Orthodox Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 Be7 5. Bf4 O-O 6. e3 c6
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack, Two Knights Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bf4 O-O 6. e3 Nbd7
+ECO: D37 | Opening: Queen's Gambit Declined: Harrwitz Attack, Two Knights Defense, Blockade Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Nf3 Be7 5. Bf4 O-O 6. e3 Nbd7 7. c5
+ECO: D37 | Opening: Queen's Gambit Declined: Knight Defense, Alekhine Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Nbd7 5. Bg5 h6 6. Bh4 dxc4
+ECO: D37 | Opening: Queen's Gambit Declined: Miles Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. Qc2
+ECO: D37 | Opening: Queen's Gambit Declined: Three Knights Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3
+ECO: D37 | Opening: Queen's Gambit Declined: Three Knights Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 Be7 5. e3 O-O
+ECO: D37 | Opening: Queen's Gambit Declined: Three Knights, Vienna Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 dxc4
+ECO: D37 | Opening: Queen's Gambit Declined: Vienna Variation, Quiet Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 dxc4 5. e3
+ECO: D38 | Opening: Queen's Gambit Declined: Ragozin Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4
+ECO: D38 | Opening: Queen's Gambit Declined: Ragozin Defense, Alekhine Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. Qa4+
+ECO: D38 | Opening: Queen's Gambit Declined: Westphalian Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. Bg5 Nbd7 6. e3 c5
+ECO: D39 | Opening: Queen's Gambit Declined: Ragozin Defense, Vienna Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Bb4 5. Bg5 dxc4
+ECO: D40 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5
+ECO: D40 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. e3 Nc6 6. a3 cxd4 7. exd4 Bd6
+ECO: D40 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Levenfish Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. e3 Nc6 6. Bd3 Bd6 7. O-O O-O 8. Qe2 Qe7 9. dxc5 Bxc5 10. e4
+ECO: D40 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. Bg5
+ECO: D40 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Symmetrical Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. e3 Nc6 6. Bd3 Bd6 7. O-O O-O
+ECO: D40 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, with e3 | Moves: 1. d4 d5 2. c4 c5 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nc6 6. Bd3
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense | Moves: 1. c4 c5 2. Nf3 Nf6 3. Nc3 Nc6 4. g3 d5 5. d4 e6
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. g3
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. g3 Nc6 7. Bg2
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Endgame Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 cxd4 6. Qxd4 exd5 7. e4 dxe4 8. Qxd8+
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e4
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Exchange Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Kmoch Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Nf3 c5 5. cxd5 Nxd5 6. e4 Nxc3 7. bxc3 cxd4 8. cxd4 Bb4+ 9. Bd2 Bxd2+ 10. Qxd2 O-O 11. Bb5
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Pillsbury Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e3
+ECO: D41 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, San Sebastian Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. cxd5 Nxd5 5. e4 Nxc3 6. bxc3 c5 7. Nf3 cxd4 8. cxd4 Bb4+ 9. Bd2 Qa5
+ECO: D42 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c5 5. cxd5 Nxd5 6. e3 Nc6 7. Bd3
+ECO: D43 | Opening: Semi-Slav Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6
+ECO: D43 | Opening: Semi-Slav Defense: Anti-Moscow Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 6. Bh4
+ECO: D43 | Opening: Semi-Slav Defense: Hastings Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 6. Bxf6 Qxf6 7. Qb3
+ECO: D43 | Opening: Semi-Slav Defense: Moscow Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 h6 6. Bxf6 Qxf6
+ECO: D44 | Opening: Semi-Slav Defense Accepted | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4
+ECO: D44 | Opening: Semi-Slav Defense: Botvinnik Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 6. e4
+ECO: D44 | Opening: Semi-Slav Defense: Botvinnik Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5
+ECO: D44 | Opening: Semi-Slav Defense: Botvinnik Variation, Alatortsev System | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 Nd5
+ECO: D44 | Opening: Semi-Slav Defense: Botvinnik Variation, Ekstrom Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. exf6 gxh4 10. Ne5
+ECO: D44 | Opening: Semi-Slav Defense: Botvinnik Variation, Lilienthal Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 11. g3
+ECO: D44 | Opening: Semi-Slav Defense: Botvinnik Variation, Szabo Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 c6 5. Bg5 dxc4 6. e4 b5 7. e5 h6 8. Bh4 g5 9. Nxg5 hxg5 10. Bxg5 Nbd7 11. Qf3
+ECO: D45 | Opening: Semi-Slav Defense: Accelerated Meran Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 a6
+ECO: D45 | Opening: Semi-Slav Defense: Main Line | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3
+ECO: D45 | Opening: Semi-Slav Defense: Normal Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7
+ECO: D45 | Opening: Semi-Slav Defense: Normal Variation | Moves: 1. Nf3 d5 2. e3 Nf6 3. c4 c6 4. Nc3 e6 5. b3 Bd6 6. Bb2 O-O 7. d4 Nbd7
+ECO: D45 | Opening: Semi-Slav Defense: Normal Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 Nf6 5. e3 Nbd7 6. b3 Bd6 7. Bb2 O-O 8. Be2
+ECO: D45 | Opening: Semi-Slav Defense: Rubinstein System | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. Nf3 Nf6 5. e3 Nbd7 6. Ne5
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 b6 7. b3
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 b6 7. b3 Bb7
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 c6 4. e3 e6 5. Nc3 Nbd7 6. Qc2 Bd6 7. b3
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 c6 4. e3 e6 5. Nc3 Nbd7 6. Qc2 Bd6 7. b3 O-O 8. Bb2
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation, Center Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 Bd6 7. e4
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation, Center Variation, Mikhalchishin Line | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 Bd6 7. e4 dxe4 8. Nxe4 Nxe4 9. Qxe4 e5 10. dxe5
+ECO: D45 | Opening: Semi-Slav Defense: Stoltz Variation, Shabalov Attack | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Qc2 Bd6 7. g4
+ECO: D45 | Opening: Semi-Slav Defense: Stonewall Defense | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 c6 4. Nc3 e6 5. e3 Ne4 6. Bd3 f5
+ECO: D46 | Opening: Semi-Slav Defense: Bogoljubow Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 Be7
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 Bd6
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 Bd6 7. Qc2
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. b3 Bd6 7. Bb2 O-O 8. Bd3
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 b6 7. b3 Bb7 8. Bd3
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 Bd6 7. b3 O-O 8. Bb2 Re8 9. Bd3
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 Bd6 7. b3 O-O 8. Bb2 Qe7 9. Bd3
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 e6 4. e3 Nf6 5. Nc3 Bd6 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Nbd7 9. O-O O-O 10. Qc2
+ECO: D46 | Opening: Semi-Slav Defense: Chigorin Defense | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bd6 9. O-O Bb7 10. a3 O-O 11. Qc2
+ECO: D46 | Opening: Semi-Slav Defense: Main Line | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3
+ECO: D46 | Opening: Semi-Slav Defense: Main Line | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Qc2 b6 7. b3 Bb7 8. Bd3 Be7 9. O-O O-O 10. Bb2
+ECO: D46 | Opening: Semi-Slav Defense: Romih Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 Bb4
+ECO: D47 | Opening: Semi-Slav Defense: Meran Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5
+ECO: D47 | Opening: Semi-Slav Defense: Meran Variation, Lundin Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 b4
+ECO: D47 | Opening: Semi-Slav Defense: Meran Variation, Wade Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bb7
+ECO: D47 | Opening: Semi-Slav Defense: Meran Variation, Wade Variation, Kaidanov Gambit | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bb7 9. e4 b4 10. Na4 c5 11. e5 Nd5 12. O-O cxd4 13. Nxd4
+ECO: D47 | Opening: Semi-Slav Defense: Meran Variation, Wade Variation, Larsen Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 Bb7 9. e4 b4 10. Na4 c5 11. e5 Nd5
+ECO: D47 | Opening: Semi-Slav Defense: Semi-Meran Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 Nf6 5. Nf3 a6 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 c5 9. O-O Bb7 10. Qe2
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 Nf6 5. Nf3 a6 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 c5 9. O-O Bb7 10. Qe2 Nbd7
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 Nf6 5. Nf3 a6 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 c5 9. a4
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation, Old Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation, Pirc Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 c6 4. e3 Nf6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 b4
+ECO: D48 | Opening: Semi-Slav Defense: Meran Variation, Reynolds' Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. d5
+ECO: D49 | Opening: Semi-Slav Defense: Meran Variation, Blumenfeld Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5
+ECO: D49 | Opening: Semi-Slav Defense: Meran Variation, Rabinovich Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5 Ng4
+ECO: D49 | Opening: Semi-Slav Defense: Meran Variation, Rellstab Attack | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Nf3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5 Nxe5 12. Nxe5 axb5 13. O-O Qd5 14. Qe2 Ba6 15. Bg5
+ECO: D49 | Opening: Semi-Slav Defense: Meran Variation, Sozin Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5 Nxe5
+ECO: D49 | Opening: Semi-Slav Defense: Meran Variation, Sozin Variation | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 c6 4. Nc3 e6 5. e3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5 Nxe5 12. Nxe5 axb5 13. O-O
+ECO: D49 | Opening: Semi-Slav Defense: Meran Variation, Stahlberg Variation | Moves: 1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. e3 e6 5. Nf3 Nbd7 6. Bd3 dxc4 7. Bxc4 b5 8. Bd3 a6 9. e4 c5 10. e5 cxd4 11. Nxb5 Nxe5 12. Nxe5 axb5 13. Qf3
+ECO: D50 | Opening: Queen's Gambit Declined: Been-Koomen Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c5
+ECO: D50 | Opening: Queen's Gambit Declined: Modern Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5
+ECO: D50 | Opening: Queen's Gambit Declined: Pseudo-Tarrasch Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c5 5. cxd5
+ECO: D50 | Opening: Queen's Gambit Declined: Pseudo-Tarrasch Variation, Canal Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c5 5. cxd5 Qb6
+ECO: D50 | Opening: Queen's Gambit Declined: Pseudo-Tarrasch Variation, Primitive Pillsbury Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c5 5. Nf3 cxd4 6. Qxd4
+ECO: D50 | Opening: Queen's Gambit Declined: Semi-Tarrasch Defense, Krause Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c5 5. Nf3 cxd4 6. Nxd4 e5 7. Ndb5 a6 8. Qa4
+ECO: D51 | Opening: Queen's Gambit Declined: Alekhine Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. Nf3 c6 6. e4
+ECO: D51 | Opening: Queen's Gambit Declined: Capablanca Variation, Anti-Cambridge Springs Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3 c6 6. a3
+ECO: D51 | Opening: Queen's Gambit Declined: Manhattan Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3 Bb4
+ECO: D51 | Opening: Queen's Gambit Declined: Modern Variation, Knight Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7
+ECO: D51 | Opening: Queen's Gambit Declined: Modern Variation, Knight Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3
+ECO: D51 | Opening: Queen's Gambit Declined: Modern Variation, Knight Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3 c6
+ECO: D51 | Opening: Queen's Gambit Declined: Rochlin Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. Nf3 c6 6. Rc1 Qa5 7. Bd2
+ECO: D52 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5 7. cxd5
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense, Argentine Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3 c6 6. Nf3 Qa5 7. Nd2 Bb4 8. Qc2 O-O 9. Bh4
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense, Bogoljubow Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5 7. Nd2 Bb4 8. Qc2
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense, Capablanca Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Nbd7 5. e3 c6 6. Nf3 Qa5 7. Bxf6
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5 7. Nd2 dxc4
+ECO: D52 | Opening: Queen's Gambit Declined: Cambridge Springs Defense, Yugoslav Variation | Moves: 1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 e6 5. Bg5 Nbd7 6. e3 Qa5 7. cxd5 Nxd5
+ECO: D53 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7
+ECO: D53 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. Nf3
+ECO: D53 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. Nf3 c6 6. e3 dxc4 7. Bxc4
+ECO: D53 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 dxc4 5. Bg5 Be7
+ECO: D53 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 dxc4 5. Bg5 Be7 6. e4
+ECO: D53 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nc6 5. Bg5 Be7 6. e3 O-O
+ECO: D53 | Opening: Queen's Gambit Declined: Lasker Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Be7 5. e3 Ne4
+ECO: D53 | Opening: Queen's Gambit Declined: Modern Variation, Heral Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. Bxf6
+ECO: D53 | Opening: Queen's Gambit Declined: Uhlmann Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. Rc1 dxc4
+ECO: D54 | Opening: Queen's Gambit Declined: Neo-Orthodox Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Be7 5. e3 O-O 6. Rc1
+ECO: D55 | Opening: Queen's Gambit Declined: Anti-Tartakower Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6 7. Bxf6
+ECO: D55 | Opening: Queen's Gambit Declined: Anti-Tartakower Variation, Petrosian Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 h6 6. Bxf6 Bxf6 7. e3 O-O 8. Rc1 c6 9. Bd3 Nd7 10. O-O dxc4 11. Bxc4
+ECO: D55 | Opening: Queen's Gambit Declined: Modern Variation, Normal Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3
+ECO: D55 | Opening: Queen's Gambit Declined: Neo-Orthodox Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 h6
+ECO: D55 | Opening: Queen's Gambit Declined: Neo-Orthodox Variation, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 h6 6. Bh4 O-O 7. e3
+ECO: D55 | Opening: Queen's Gambit Declined: Pillsbury Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 d5 5. cxd5 exd5 6. Bg5 Be7 7. e3 O-O 8. Bd3 Bb7 9. Ne5
+ECO: D56 | Opening: Queen's Gambit Declined | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nc6 5. Bg5 Be7 6. e3 O-O 7. Rc1 h6 8. Bh4
+ECO: D56 | Opening: Queen's Gambit Declined: Lasker Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. e3 Ne4
+ECO: D56 | Opening: Queen's Gambit Declined: Lasker Defense | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Nc6 5. Bg5 Be7 6. e3 O-O 7. Rc1 h6 8. Bh4 Ne4
+ECO: D56 | Opening: Queen's Gambit Declined: Lasker Defense, Russian Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 h6 7. Bh4 Ne4 8. Bxe7 Qxe7 9. Qc2 Nf6 10. Bd3 dxc4 11. Bxc4 c5 12. O-O Nc6 13. Rfd1 Bd7
+ECO: D56 | Opening: Queen's Gambit Declined: Lasker Defense, Teichmann Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 h6 6. Bh4 O-O 7. e3 Ne4 8. Bxe7 Qxe7 9. Qc2
+ECO: D57 | Opening: Queen's Gambit Declined: Lasker Defense, Bernstein Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Be7 5. e3 h6 6. Bh4 O-O 7. Nf3 Ne4 8. Bxe7 Qxe7 9. cxd5 Nxc3 10. bxc3 exd5 11. Qb3 Qd6
+ECO: D57 | Opening: Queen's Gambit Declined: Lasker Defense, Bernstein Variation, Mar del Plata Gambit | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 h6 7. Bh4 Ne4 8. Bxe7 Qxe7 9. cxd5 Nxc3 10. bxc3 exd5 11. Qb3 Rd8 12. c4 Be6
+ECO: D57 | Opening: Queen's Gambit Declined: Lasker Defense, Main Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. e3 Ne4 8. Bxe7 Qxe7 9. cxd5 Nxc3 10. bxc3
+ECO: D58 | Opening: Queen's Gambit Declined: Tartakower Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 h6 6. Bh4 O-O 7. e3 b6
+ECO: D58 | Opening: Queen's Gambit Declined: Tartakower Defense, Exchange Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. e3 b6 8. cxd5 exd5
+ECO: D59 | Opening: Queen's Gambit Declined: Tartakower Defense | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. e3 b6 8. cxd5 Nxd5 9. Bxe7 Qxe7 10. Nxd5 exd5 11. Rc1 Be6
+ECO: D59 | Opening: Queen's Gambit Declined: Tartakower Defense, Makogonov Exchange Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Be7 4. Nf3 Nf6 5. Bg5 h6 6. Bh4 O-O 7. e3 b6 8. cxd5 Nxd5
+ECO: D60 | Opening: Queen's Gambit Declined: Orthodox Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7
+ECO: D60 | Opening: Queen's Gambit Declined: Orthodox Defense, Botvinnik Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Bd3
+ECO: D60 | Opening: Queen's Gambit Declined: Orthodox Defense, Botvinnik Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Bd3 c6
+ECO: D60 | Opening: Queen's Gambit Declined: Orthodox Defense, Rauzer Variation | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Qb3
+ECO: D61 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2
+ECO: D61 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 c5
+ECO: D61 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 c6
+ECO: D61 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 c6 8. a3
+ECO: D61 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 a6 8. cxd5 exd5 9. Bd3 Re8
+ECO: D61 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 c6 8. Rd1 a6
+ECO: D62 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation, Flohr Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Qc2 c5 8. cxd5
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Capablanca Variation | Moves: 1. Nf3 d5 2. d4 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 b6 8. cxd5 exd5 9. Bb5
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Henneberger Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 a6
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Henneberger Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 a6 8. c5
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Henneberger Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 a6 8. c5 c6
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Henneberger Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 a6 8. c5 c6 9. Bd3
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Main Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 Nbd7 6. Nf3 O-O 7. Rc1 h6 8. Bh4 c5
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Pillsbury Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 b6 8. cxd5 exd5 9. Bd3
+ECO: D63 | Opening: Queen's Gambit Declined: Orthodox Defense, Swiss, Carlsbad Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 a6 8. cxd5
+ECO: D64 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Nf3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. a3 a6 9. Qc2
+ECO: D64 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2
+ECO: D64 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2 a6
+ECO: D64 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack | Moves: 1. Nf3 d5 2. d4 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2 Ne4
+ECO: D65 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2 a6 9. cxd5
+ECO: D65 | Opening: Queen's Gambit Declined: Orthodox Defense, Rubinstein Attack | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Qc2 a6 9. cxd5 exd5 10. Bd3
+ECO: D66 | Opening: Queen's Gambit Declined: Orthodox Defense, Bd3 Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3
+ECO: D66 | Opening: Queen's Gambit Declined: Orthodox Defense, Bd3 Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 h6 9. Bh4
+ECO: D66 | Opening: Queen's Gambit Declined: Orthodox Defense, Fianchetto Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 c6 5. Nf3 Be7 6. e3 Nbd7 7. Rc1 O-O 8. Bd3 dxc4 9. Bxc4 b5
+ECO: D67 | Opening: Queen's Gambit Declined: Orthodox Defense, Alekhine Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. Ne4
+ECO: D67 | Opening: Queen's Gambit Declined: Orthodox Defense, Bd3 Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7
+ECO: D67 | Opening: Queen's Gambit Declined: Orthodox Defense, Capablanca System | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5
+ECO: D67 | Opening: Queen's Gambit Declined: Orthodox Defense, Janowski Variation | Moves: 1. d4 d5 2. Nf3 Nf6 3. c4 e6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. h4
+ECO: D67 | Opening: Queen's Gambit Declined: Orthodox Defense, Main Line | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O
+ECO: D68 | Opening: Queen's Gambit Declined: Orthodox Defense, Classical Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5
+ECO: D68 | Opening: Queen's Gambit Declined: Orthodox Defense, Classical Variation | Moves: 1. d4 d5 2. c4 e6 3. Nf3 Nf6 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 13. Qb1
+ECO: D68 | Opening: Queen's Gambit Declined: Orthodox Defense, Classical Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. Nc3 Be7 5. Bg5 O-O 6. e3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 13. Qc2
+ECO: D69 | Opening: Queen's Gambit Declined: Orthodox Defense, Classical Variation | Moves: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O Nxc3 12. Rxc3 e5 13. dxe5 Nxe5 14. Nxe5 Qxe5
+ECO: E10 | Opening: Indian Defense: Anti-Nimzo-Indian | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3
+ECO: E12 | Opening: Queen's Indian Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov Variation, Botvinnik Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb7 5. Bg5 h6 6. Bh4 g5 7. Bg3 Nh5
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Andersson Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 Ne4
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Classical Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 exd5
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Hedgehog Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 g6
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Kasparov Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 Nxd5 7. Qc2
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Marco Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 Be7
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Modern Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 Nxd5
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Petrosian Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 Nxd5 7. e3
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Polovodin Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb7 5. a3 d5 6. cxd5 Nxd5 7. e4
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Rashkovsky Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 Nxd5 7. Qa4+
+ECO: E12 | Opening: Queen's Indian Defense: Kasparov-Petrosian Variation, Romanishin Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Bb7 5. Nc3 d5 6. cxd5 Nxd5 7. Bd2
+ECO: E12 | Opening: Queen's Indian Defense: Miles Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Bf4
+ECO: E12 | Opening: Queen's Indian Defense: Petrosian Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3
+ECO: E12 | Opening: Queen's Indian Defense: Petrosian Variation, Farago Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. a3 Ba6 5. Qc2 Bb7
+ECO: E13 | Opening: Queen's Indian Defense: Kasparov Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. Nc3 Bb4 5. Bg5 h6 6. Bh4 Bb7
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O c5 6. c4
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O c5 6. c4 Be7
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O c5 6. c4 g6
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. O-O Be7 6. c4 O-O 7. Nc3
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. Nf3 e6 3. e3 b6 4. Bd3 Bb7 5. Nbd2 c5 6. b3 Be7 7. Bb2 d6 8. O-O O-O 9. c4
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 b6 5. Nc3 Bb7
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 b6 5. Nc3 Bd6 6. Bd3
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 b6 5. Nc3 Bd6 6. Bd3 O-O 7. O-O Bb7
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 Be7 5. Nc3 O-O 6. b3 b6
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 Be7 5. b3 O-O 6. Bd3 b6
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 d5 4. e3 Be7 5. b3 O-O 6. Bb2 b6 7. Nbd2 Bb7 8. Bd3
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nbd2 b6 5. a3 Bxd2+ 6. Qxd2 Bb7 7. e3
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. Nf3 d5 2. e3 Nf6 3. c4 e6 4. Nc3 Be7 5. d4 O-O 6. b3 b6 7. cxd5 exd5 8. Bb2 Bb7 9. Bd3
+ECO: E14 | Opening: Queen's Indian Defense, with e3 | Moves: 1. d4 Nf6 2. Nf3 d5 3. c4 e6 4. e3 b6 5. b3 Bb7 6. Bd3 Nbd7 7. O-O Bd6 8. Bb2 O-O 9. Nbd2
+ECO: E14 | Opening: Queen's Indian Defense, with e3, Bb4+ Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nbd2 b6 5. e3 Bb7
+ECO: E14 | Opening: Queen's Indian Defense: Averbakh Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 c5 6. O-O Be7 7. b3 O-O 8. Bb2 cxd4 9. Nxd4
+ECO: E14 | Opening: Queen's Indian Defense: Spassky System | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3
+ECO: E14 | Opening: Queen's Indian Defense: Spassky System | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7
+ECO: E14 | Opening: Queen's Indian Defense: Spassky System | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3
+ECO: E14 | Opening: Queen's Indian Defense: Spassky System | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 d5
+ECO: E14 | Opening: Queen's Indian Defense: Spassky System3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 c5
+ECO: E14 | Opening: Queen's Indian Defense: Spassky System3 | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. e3 Bb7 5. Bd3 c5 6. Nc3 cxd4 7. exd4 Be7 8. O-O d5 9. cxd5 Nxd5
+ECO: E15 | Opening: Queen's Indian Defense: Buerger Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 c5 6. d5 exd5 7. Ng5
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Check Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. b3 Bb4+
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Check Variation, Intermezzo Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. b3 Bb4+ 6. Bd2 Be7
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Check Variation, Modern Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. b3 Bb4+ 6. Bd2 Qe7
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Nimzowitsch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Nimzowitsch Variation, Nimzowitsch Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. Qa4
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Nimzowitsch Variation, Quiet Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. b3
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Nimzowitsch Variation, Timman's Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Ba6 5. Qb3
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Rubinstein Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 c5 6. d5 exd5 7. Nh4
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 c5
+ECO: E15 | Opening: Queen's Indian Defense: Fianchetto Variation, Traditional Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7
+ECO: E16 | Opening: Queen's Indian Defense: Capablanca Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+
+ECO: E16 | Opening: Queen's Indian Defense: Capablanca Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Nbd2 O-O 7. O-O
+ECO: E16 | Opening: Queen's Indian Defense: Capablanca Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Nbd2 O-O 7. O-O d5
+ECO: E16 | Opening: Queen's Indian Defense: Capablanca Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Nbd2 O-O 7. O-O a5
+ECO: E16 | Opening: Queen's Indian Defense: Riumin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Bd2 Be7
+ECO: E16 | Opening: Queen's Indian Defense: Riumin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Bd2 Be7 7. O-O O-O 8. Nc3
+ECO: E16 | Opening: Queen's Indian Defense: Riumin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Bb4+ 6. Bd2 Be7 7. O-O O-O 8. Nc3 d5
+ECO: E16 | Opening: Queen's Indian Defense: Yates Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Bd2 a5 5. g3 b6 6. Bg2 Bb7
+ECO: E17 | Opening: Queen's Indian Defense: Anti-Queen's Indian System | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. Nc3
+ECO: E17 | Opening: Queen's Indian Defense: Classical Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O
+ECO: E17 | Opening: Queen's Indian Defense: Classical Variation, Polugaevsky Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. d5 exd5 8. Nh4
+ECO: E17 | Opening: Queen's Indian Defense: Classical Variation, Taimanov Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. d5 exd5 8. Nd4
+ECO: E17 | Opening: Queen's Indian Defense: Euwe Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. b3
+ECO: E17 | Opening: Queen's Indian Defense: Fianchetto Variation, Kramnik Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Re1
+ECO: E17 | Opening: Queen's Indian Defense: Opocensky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. Nc3 Ne4 7. Bd2
+ECO: E17 | Opening: Queen's Indian Defense: Traditional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7
+ECO: E18 | Opening: Queen's Indian Defense: Classical Variation, Tiviakov Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Nc3 Na6
+ECO: E18 | Opening: Queen's Indian Defense: Classical Variation, Traditional Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Nc3
+ECO: E18 | Opening: Queen's Indian Defense: Classical Variation, Traditional Variation, Nimzowitsch Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Nc3 d5
+ECO: E19 | Opening: Queen's Indian Defense: Classical Variation, Traditional Variation, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 b6 4. g3 Bb7 5. Bg2 Be7 6. O-O O-O 7. Nc3 Ne4 8. Qc2 Nxc3 9. Qxc3
+ECO: E20 | Opening: Nimzo-Indian Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4
+ECO: E20 | Opening: Nimzo-Indian Defense: Dilworth Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e4
+ECO: E20 | Opening: Nimzo-Indian Defense: Kmoch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3
+ECO: E20 | Opening: Nimzo-Indian Defense: Mikenas Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qd3
+ECO: E20 | Opening: Nimzo-Indian Defense: Romanishin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. g3
+ECO: E20 | Opening: Nimzo-Indian Defense: Romanishin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 O-O 6. Bg2
+ECO: E20 | Opening: Nimzo-Indian Defense: Romanishin Variation, English Hybrid | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. g3 cxd4 6. Nxd4 O-O 7. Bg2 d5 8. cxd5 Nxd5
+ECO: E21 | Opening: Nimzo-Indian Defense: Three Knights Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3
+ECO: E21 | Opening: Nimzo-Indian Defense: Three Knights Variation, Euwe Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. d5 Ne4
+ECO: E21 | Opening: Nimzo-Indian Defense: Three Knights Variation, Korchnoi Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 c5 5. d5
+ECO: E21 | Opening: Nimzo-Indian Defense: Three Knights Variation, Shocron Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nf3 Bb4+ 4. Nc3 c5 5. d5 b5
+ECO: E22 | Opening: Nimzo-Indian Defense: Spielmann Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3
+ECO: E23 | Opening: Nimzo-Indian Defense: Spielmann Variation, Carlsbad Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3 c5 5. dxc5 Nc6 6. Nf3 Ne4 7. Bd2 Nxd2
+ECO: E23 | Opening: Nimzo-Indian Defense: Spielmann Variation, Romanovsky Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3 c5 5. dxc5 Nc6
+ECO: E23 | Opening: Nimzo-Indian Defense: Spielmann Variation, Stahlberg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3 c5 5. dxc5 Nc6 6. Nf3 Ne4 7. Bd2 Nxc5
+ECO: E23 | Opening: Nimzo-Indian Defense: Spielmann Variation, Stahlberg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qb3 c5 5. dxc5 Nc6 6. Nf3 Ne4 7. Bd2 Nxc5 8. Qc2 f5 9. g3
+ECO: E24 | Opening: Nimzo-Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3
+ECO: E24 | Opening: Nimzo-Indian Defense: Sämisch Variation, Botvinnik Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. e3 O-O 8. cxd5 Nxd5
+ECO: E25 | Opening: Nimzo-Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5
+ECO: E25 | Opening: Nimzo-Indian Defense: Sämisch Variation, Keres Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 Nxd5 8. dxc5
+ECO: E25 | Opening: Nimzo-Indian Defense: Sämisch Variation, Romanovsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. f3 d5 5. a3 Bxc3+ 6. bxc3 c5 7. cxd5 Nxd5 8. dxc5 f5
+ECO: E26 | Opening: Nimzo-Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 Bxc3+ 5. bxc3 c5 6. e3
+ECO: E26 | Opening: Nimzo-Indian Defense: Sämisch Variation, O'Kelly Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 Bxc3+ 5. bxc3 c5 6. e3 b6
+ECO: E27 | Opening: Nimzo-Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. a3 Bxc3+ 5. bxc3 O-O
+ECO: E28 | Opening: Nimzo-Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. a3 Bxc3+ 6. bxc3
+ECO: E29 | Opening: Nimzo-Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. a3 Bxc3+ 7. bxc3 O-O
+ECO: E29 | Opening: Nimzo-Indian Defense: Sämisch Variation, Capablanca Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. a3 Bxc3+ 7. bxc3 O-O 8. Ne2 b6 9. e4 Ne8
+ECO: E30 | Opening: Nimzo-Indian Defense: Leningrad Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5
+ECO: E30 | Opening: Nimzo-Indian Defense: Leningrad Variation, Averbakh Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 h6 5. Bh4 c5 6. d5 b5
+ECO: E31 | Opening: Nimzo-Indian Defense: Leningrad Variation, Benoni Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Bg5 h6 5. Bh4 c5 6. d5 d6
+ECO: E32 | Opening: Nimzo-Indian Defense: Classical Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2
+ECO: E32 | Opening: Nimzo-Indian Defense: Classical Variation, Keres Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 O-O 5. a3 Bxc3+ 6. Qxc3 b6
+ECO: E32 | Opening: Nimzo-Indian Defense: Classical Variation, Vitolins-Adorjan Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 O-O 5. a3 Bxc3+ 6. Qxc3 b5
+ECO: E33 | Opening: Nimzo-Indian Defense: Classical Variation, Milner-Barry Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 Nc6 5. Nf3 d6
+ECO: E33 | Opening: Nimzo-Indian Defense: Classical Variation, Zurich Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 Nc6
+ECO: E33 | Opening: Nimzo-Indian Defense: Classical Variation, Zurich Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 Nc6 5. Nf3
+ECO: E33 | Opening: Nimzo-Indian Defense: Classical Variation, Zurich Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 Nc6 5. Nf3 O-O 6. e3
+ECO: E33 | Opening: Nimzo-Indian Defense: Classical Variation, Zurich Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 Nc6 5. Nf3 d6 6. Bd2
+ECO: E34 | Opening: Nimzo-Indian Defense: Classical Variation, Belyavsky Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. cxd5 Qxd5 6. Nf3 Qf5 7. Qd1 e5
+ECO: E34 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5
+ECO: E35 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. cxd5 exd5
+ECO: E36 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3
+ECO: E36 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation, Botvinnik Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Nc6
+ECO: E36 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4
+ECO: E36 | Opening: Nimzo-Indian Defense: Classical Variation, Romanishin Gambit | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 c5
+ECO: E37 | Opening: Nimzo-Indian Defense: Classical Variation, Modern Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4 7. Qc2 c5
+ECO: E37 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4 7. Qc2
+ECO: E37 | Opening: Nimzo-Indian Defense: Classical Variation, Noa Variation, San Remo Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 d5 5. a3 Bxc3+ 6. Qxc3 Ne4 7. Qc2 Nc6 8. e3 e5
+ECO: E38 | Opening: Nimzo-Indian Defense: Classical Variation, Berlin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5
+ECO: E38 | Opening: Nimzo-Indian Defense: Classical Variation, Berlin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 O-O 5. e3 d5 6. Nf3 c5
+ECO: E38 | Opening: Nimzo-Indian Defense: Classical Variation, Berlin Variation, Steiner Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 Bxc3+
+ECO: E39 | Opening: Nimzo-Indian Defense: Classical Variation, Berlin Variation, Macieja System | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 O-O 6. a3 Bxc5 7. Nf3 b6
+ECO: E39 | Opening: Nimzo-Indian Defense: Classical Variation, Berlin Variation, Pirc Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 O-O
+ECO: E40 | Opening: Nimzo-Indian Defense: Rubinstein System | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3
+ECO: E40 | Opening: Nimzo-Indian Defense: Rubinstein System, Taimanov Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 Nc6
+ECO: E41 | Opening: Nimzo-Indian Defense: Rubinstein System | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5
+ECO: E41 | Opening: Nimzo-Indian Defense: Rubinstein System, Hübner Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. Nf3 Bxc3+ 7. bxc3 d6
+ECO: E41 | Opening: Nimzo-Indian Defense: Rubinstein System, Hübner Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Bd3 Nc6 6. Nf3 Bxc3+ 7. bxc3 d6 8. O-O O-O
+ECO: E42 | Opening: Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Ne2
+ECO: E42 | Opening: Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Main Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Ne2 cxd4 6. exd4 O-O 7. a3
+ECO: E42 | Opening: Nimzo-Indian Defense: Rubinstein System, Rubinstein Variation, Sherbakov Attack | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Ne2 cxd4 6. exd4 O-O 7. c5
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3 O-O
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3 O-O 7. O-O
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3 O-O 7. O-O c5
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3 O-O 7. O-O c5 8. Na4 cxd4 9. a3 Be7
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 Ne4 5. Qc2 f5 6. Nf3 b6 7. Bd3 Bb7
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 c5 6. Nf3 b6 7. O-O Bb7 8. Na4 Qe7
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 Bxc3+ 5. bxc3 b6 6. e3 Bb7 7. Bd3 O-O 8. O-O
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 b6 5. e3 Ne4 6. Qc2
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Nf3 b6 5. e3 Ne4 6. Qc2 Bb7 7. Bd3 Bxc3+ 8. bxc3 f5 9. O-O
+ECO: E43 | Opening: Nimzo-Indian Defense: St. Petersburg Variation, with Ne4 | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3 Ne4
+ECO: E44 | Opening: Nimzo-Indian Defense: St. Petersburg Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Ne2
+ECO: E44 | Opening: Nimzo-Indian Defense: St. Petersburg Variation, American Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Ne2 Ne4
+ECO: E44 | Opening: Nimzo-Indian Defense: St. Petersburg Variation, Romanishin-Psakhis Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Ne2 c5 6. a3 Ba5
+ECO: E45 | Opening: Nimzo-Indian Defense: St. Petersburg Variation, Fischer Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Ne2 Ba6
+ECO: E46 | Opening: Nimzo-Indian Defense: Normal Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O
+ECO: E46 | Opening: Nimzo-Indian Defense: Reshevsky Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Ne2
+ECO: E46 | Opening: Nimzo-Indian Defense: Simagin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Ne2 d5 6. a3 Bd6
+ECO: E47 | Opening: Nimzo-Indian Defense: Normal Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3
+ECO: E48 | Opening: Nimzo-Indian Defense: Normal Variation, Classical Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5
+ECO: E48 | Opening: Nimzo-Indian Defense: Ragozin Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 Nc6 7. O-O
+ECO: E49 | Opening: Nimzo-Indian Defense: Normal Variation, Botvinnik System | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. a3 Bxc3+ 7. bxc3
+ECO: E50 | Opening: Nimzo-Indian Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Nf3
+ECO: E51 | Opening: Nimzo-Indian Defense: Normal Variation, Ragozin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Nf3 d5
+ECO: E51 | Opening: Nimzo-Indian Defense: Normal Variation, Ragozin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Nf3 d5 6. Bd2 Nc6
+ECO: E51 | Opening: Nimzo-Indian Defense: Normal Variation, Ragozin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Nf3 d5 6. Bd2 Nc6 7. a3
+ECO: E51 | Opening: Nimzo-Indian Defense: Normal Variation, Sämisch Deferred | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Nf3 d5 6. a3
+ECO: E51 | Opening: Nimzo-Indian Defense: Ragozin Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 Nc6 7. O-O dxc4
+ECO: E52 | Opening: Nimzo-Indian Defense: Normal Variation, Schlechter Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 b6
+ECO: E52 | Opening: Nimzo-Indian Defense: Normal Variation, Schlechter Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 b6 5. Bd3 Bb7 6. Nf3 O-O 7. O-O d5
+ECO: E53 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5
+ECO: E53 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O Nbd7
+ECO: E53 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Keres Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O b6
+ECO: E54 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4
+ECO: E54 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Exchange Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 cxd4 9. exd4
+ECO: E54 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Smyslov Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 Qe7
+ECO: E55 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Bronstein Variation | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O dxc4 8. Bxc4 Nbd7
+ECO: E56 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Bernstein Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O Nc6
+ECO: E57 | Opening: Nimzo-Indian Defense: Normal Variation, Gligoric System, Bernstein Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O Nc6 8. a3 dxc4 9. Bxc4 cxd4
+ECO: E58 | Opening: Nimzo-Indian Defense: Normal Variation, Bernstein Defense, Exchange Line | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O Nc6 8. a3 Bxc3 9. bxc3
+ECO: E59 | Opening: Nimzo-Indian Defense: Normal Variation, Bernstein Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. Nf3 c5 7. O-O Nc6 8. a3 Bxc3 9. bxc3 dxc4 10. Bxc4
+ECO: E59 | Opening: Nimzo-Indian Defense: Normal Variation, Bernstein Defense | Moves: 1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. Bd3 d5 6. a3 Bxc3+ 7. bxc3 dxc4 8. Bxc4 c5 9. Nf3 Nc6 10. O-O Qc7 11. Qc2
+ECO: E60 | Opening: King's Indian Defense: Fianchetto Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3
+ECO: E60 | Opening: King's Indian Defense: Fianchetto Variation, Immediate Fianchetto | Moves: 1. d4 Nf6 2. c4 g6 3. g3
+ECO: E60 | Opening: King's Indian Defense: Normal Variation, King's Knight Variation | Moves: 1. d4 Nf6 2. Nf3 g6 3. c4
+ECO: E60 | Opening: King's Indian Defense: Santasiere Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. b4
+ECO: E60 | Opening: King's Indian Defense: Semi-Classical Variation, Benoni Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 O-O 5. e3 d6 6. Be2 c6
+ECO: E60 | Opening: King's Indian Defense: Semi-Classical Variation, Hollywood Variation | Moves: 1. d4 Nf6 2. Nf3 g6 3. c4 Bg7 4. Nc3 O-O 5. e3 d6 6. Be2 Nc6
+ECO: E61 | Opening: King's Indian Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3
+ECO: E61 | Opening: King's Indian Defense: Fianchetto Variation, Benjamin Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 d6 5. g3 O-O 6. Bg2 c6 7. O-O Qb6
+ECO: E61 | Opening: King's Indian Defense: Semi-Classical Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 O-O 5. e3 d6 6. Be2
+ECO: E61 | Opening: King's Indian Defense: Semi-Classical Variation, Exchange Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 O-O 5. e3 d6 6. Be2 Nbd7 7. O-O e5 8. dxe5 dxe5
+ECO: E61 | Opening: King's Indian Defense: Semi-Classical Variation, Queenside Storm Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 O-O 5. e3 d6 6. Be2 Nbd7 7. O-O e5 8. b4
+ECO: E61 | Opening: King's Indian Defense: Smyslov Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 d6 5. Bg5
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Carlsbad Variation | Moves: 1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nc3 d6 6. Nf3 Nc6
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Delayed Fianchetto | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 d6 5. g3
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Kavalek Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O c6 7. Nc3 Qa5
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Larsen Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 d6 5. g3 O-O 6. Bg2 c6 7. O-O Bf5
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Lesser Simagin (Spassky) | Moves: 1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nc3 d6 6. Nf3 Nc6 7. O-O Bf5
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Simagin Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 d6 5. g3 O-O 6. Bg2 Nc6 7. O-O Bg4
+ECO: E62 | Opening: King's Indian Defense: Fianchetto Variation, Uhlmann-Szabo System | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nc6 7. Nc3 e5
+ECO: E63 | Opening: King's Indian Defense: Fianchetto Variation, Panno Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nc6 7. Nc3 a6
+ECO: E63 | Opening: King's Indian Defense: Fianchetto Variation, Panno Variation, Blockade Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nc6 7. Nc3 a6 8. d5 Na5 9. Nd2 c5 10. Qc2 e5
+ECO: E63 | Opening: King's Indian Defense: Fianchetto Variation, Panno Variation, Donner Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nc6 7. Nc3 a6 8. d5 Na5 9. Nd2 c5 10. Qc2 Rb8 11. b3 b5 12. Bb2 bxc4 13. bxc4 Bh6
+ECO: E63 | Opening: King's Indian Defense: Fianchetto Variation, Panno Variation, Korchnoi Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nc6 7. Nc3 a6 8. h3 Rb8 9. Be3 b5 10. Nd2
+ECO: E64 | Opening: King's Indian Defense: Fianchetto Variation, Double Fianchetto Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 d6 5. Bg2 O-O 6. O-O Nbd7 7. Nc3 e5 8. b3
+ECO: E64 | Opening: King's Indian Defense: Fianchetto Variation, Hungarian Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 d6 5. Bg2 O-O 6. O-O Nbd7 7. Nc3 a6
+ECO: E64 | Opening: King's Indian Defense: Fianchetto Variation, Pterodactyl Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 c5 5. Bg2 Qa5+
+ECO: E64 | Opening: King's Indian Defense: Fianchetto Variation, Yugoslav System | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 d6 5. Bg2 O-O 6. O-O c5
+ECO: E64 | Opening: King's Indian Defense: Fianchetto Variation, Yugoslav Variation, Rare Line | Moves: 1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nc3 d6 6. Nf3 c5
+ECO: E65 | Opening: King's Indian Defense: Fianchetto Variation, Yugoslav Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O c5 7. Nc3
+ECO: E65 | Opening: King's Indian Defense: Fianchetto Variation, Yugoslav Variation, Exchange Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O c5 7. Nc3 Nc6 8. dxc5 dxc5
+ECO: E66 | Opening: King's Indian Defense: Fianchetto Variation, Yugoslav Variation, Advance Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O c5 7. Nc3 Nc6 8. d5
+ECO: E67 | Opening: King's Indian Defense: Fianchetto Variation, Classical Fianchetto | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5
+ECO: E67 | Opening: King's Indian Defense: Fianchetto Variation, Debrecen Defense | Moves: 1. d4 Nf6 2. c4 g6 3. g3 Bg7 4. Bg2 O-O 5. Nc3 d6 6. Nf3 Nbd7
+ECO: E68 | Opening: King's Indian Defense: Fianchetto Variation, Classical Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5 8. e4
+ECO: E68 | Opening: King's Indian Defense: Fianchetto Variation, Long Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. Nf3 d6 5. g3 O-O 6. Bg2 Nbd7 7. O-O e5 8. e4 Re8 9. h3 exd4 10. Nxd4 Nc5 11. Re1 a5
+ECO: E69 | Opening: King's Indian Defense: Fianchetto Variation, Classical Main Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nf3 Bg7 4. g3 O-O 5. Bg2 d6 6. O-O Nbd7 7. Nc3 e5 8. e4 c6 9. h3
+ECO: E70 | Opening: King's Indian Defense: Accelerated Averbakh Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Bg5
+ECO: E70 | Opening: King's Indian Defense: Kramer Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nge2
+ECO: E70 | Opening: King's Indian Defense: Normal Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4
+ECO: E70 | Opening: King's Indian Defense: Normal Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6
+ECO: E71 | Opening: King's Indian Defense: Karpov System | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. h3 O-O 6. Be3
+ECO: E71 | Opening: King's Indian Defense: Makogonov Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. h3
+ECO: E72 | Opening: King's Indian Defense: Normal Variation, Deferred Fianchetto | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. g3
+ECO: E72 | Opening: King's Indian Defense: Pomar System | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. g3 O-O 6. Bg2 e5 7. Nge2
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation, Flexible Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 h6
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation, Geller Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 Nbd7
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation, Modern Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 Na6
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation, Modern Defense, Burgess Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 Na6 7. Qd2 c6
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation, Nc6 Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 Nc6
+ECO: E73 | Opening: King's Indian Defense: Averbakh Variation, Spanish Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 a6
+ECO: E73 | Opening: King's Indian Defense: Normal Variation, Standard Development | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2
+ECO: E73 | Opening: King's Indian Defense: Semi-Averbakh System | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Be3
+ECO: E74 | Opening: King's Indian Defense: Averbakh Variation, Benoni Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5
+ECO: E74 | Opening: King's Indian Defense: Averbakh Variation, Benoni Defense, Advance Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5 7. d5
+ECO: E74 | Opening: King's Indian Defense: Averbakh Variation, Benoni Defense, Exchange Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5 7. dxc5
+ECO: E75 | Opening: King's Indian Defense: Averbakh Variation, Main Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. Bg5 c5 7. d5 e6
+ECO: E76 | Opening: King's Indian Defense: Four Pawns Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4
+ECO: E76 | Opening: King's Indian Defense: Four Pawns Attack, Dynamic Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. d5
+ECO: E76 | Opening: King's Indian Defense: Four Pawns Attack, Modern Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 Na6
+ECO: E77 | Opening: King's Indian Defense: Four Pawns Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Be2 O-O 6. f4
+ECO: E77 | Opening: King's Indian Defense: Four Pawns Attack, Florentine Gambit | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. d5 e6 8. Be2 exd5 9. e5
+ECO: E77 | Opening: King's Indian Defense: Four Pawns Attack, Normal Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. d5 e6 8. Be2
+ECO: E77 | Opening: King's Indian Defense: Six Pawns Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Be2 c5 7. d5 e6 8. dxe6 fxe6 9. g4 Nc6 10. h4
+ECO: E78 | Opening: King's Indian Defense: Four Pawns Attack, Fluid Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. Be2
+ECO: E79 | Opening: King's Indian Defense: Four Pawns Attack, Exchange Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f4 O-O 6. Nf3 c5 7. Be2 cxd4 8. Nxd4 Nc6 9. Be3
+ECO: E80 | Opening: King's Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3
+ECO: E81 | Opening: King's Indian Defense: Steiner Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Bg5
+ECO: E81 | Opening: King's Indian Defense: Steiner Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 c5 7. d5 h6 8. Bf4
+ECO: E81 | Opening: King's Indian Defense: Steiner Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 c5 7. d5 e6 8. Qd2 exd5 9. Nxd5
+ECO: E81 | Opening: King's Indian Defense: Steiner Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Bg5 c5 7. d5 e6 8. Qd2 h6 9. Bxh6
+ECO: E81 | Opening: King's Indian Defense: Sämisch Variation, Bobotsov-Korchnoi-Petrosian Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Nge2
+ECO: E81 | Opening: King's Indian Defense: Sämisch Variation, Byrne Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 c6 7. Bd3 a6
+ECO: E81 | Opening: King's Indian Defense: Sämisch Variation, Normal Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O
+ECO: E81 | Opening: King's Indian Defense: Sämisch Variation, Sämisch Gambit | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 c5
+ECO: E81 | Opening: King's Indian Defense: Sämisch Variation, Sämisch Gambit Accepted | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 c5 7. dxc5 dxc5 8. Qxd8 Rxd8 9. Bxc5
+ECO: E82 | Opening: King's Indian Defense: Sämisch Variation, Double Fianchetto | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 b6
+ECO: E83 | Opening: King's Indian Defense: Sämisch Variation, Panno Formation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 Nc6 7. Nge2 a6
+ECO: E83 | Opening: King's Indian Defense: Sämisch Variation, Ruban Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 Nc6 7. Nge2 Rb8
+ECO: E83 | Opening: King's Indian Defense: Sämisch Variation, Yates Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 Nc6
+ECO: E84 | Opening: King's Indian Defense: Sämisch Variation, Panno Main Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 Nc6 7. Nge2 a6 8. Qd2 Rb8
+ECO: E85 | Opening: King's Indian Defense: Sämisch Variation, Orthodox Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5
+ECO: E86 | Opening: King's Indian Defense: Sämisch Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. Nge2 c6
+ECO: E87 | Opening: King's Indian Defense: Sämisch Variation, Bronstein Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 Nh5 8. Qd2 Qh4+ 9. g3 Nxg3 10. Qf2 Nxf1 11. Qxh4 Nxe3 12. Ke2
+ECO: E87 | Opening: King's Indian Defense: Sämisch Variation, Closed Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5
+ECO: E87 | Opening: King's Indian Defense: Sämisch Variation, Orthodox Variation, Bronstein Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 Nh5 8. Qd2 Qh4+ 9. g3 Nxg3 10. Qf2 Nxf1 11. Qxh4 Nxe3 12. Ke2 Nxc4
+ECO: E88 | Opening: King's Indian Defense: Sämisch Variation, Closed Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. d5 c6
+ECO: E89 | Opening: King's Indian Defense: Sämisch Variation, Closed Variation, Main Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. f3 O-O 6. Be3 e5 7. Nge2 c6 8. d5 cxd5
+ECO: E90 | Opening: King's Indian Defense: Larsen Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be3
+ECO: E90 | Opening: King's Indian Defense: Normal Variation, Rare Defenses | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3
+ECO: E90 | Opening: King's Indian Defense: Zinnowitz Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Bg5
+ECO: E91 | Opening: King's Indian Defense: Kazakh Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 Na6
+ECO: E91 | Opening: King's Indian Defense: Orthodox Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2
+ECO: E92 | Opening: King's Indian Defense: Exchange Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. dxe5
+ECO: E92 | Opening: King's Indian Defense: Orthodox Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5
+ECO: E92 | Opening: King's Indian Defense: Orthodox Variation, Gligoric-Taimanov System | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. Be3
+ECO: E92 | Opening: King's Indian Defense: Petrosian Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5
+ECO: E92 | Opening: King's Indian Defense: Petrosian Variation, Stein Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 a5
+ECO: E93 | Opening: King's Indian Defense: Petrosian Variation, Keres Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 Nbd7 8. Bg5 h6 9. Bh4 g5 10. Bg3 Nh5 11. h4
+ECO: E93 | Opening: King's Indian Defense: Petrosian Variation, Normal Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. d5 Nbd7
+ECO: E94 | Opening: King's Indian Defense: Orthodox Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O
+ECO: E94 | Opening: King's Indian Defense: Orthodox Variation, Donner Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O c6
+ECO: E94 | Opening: King's Indian Defense: Orthodox Variation, Glek Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Na6
+ECO: E94 | Opening: King's Indian Defense: Orthodox Variation, Positional Defense | Moves: 1. d4 Nf6 2. c4 d6 3. Nc3 Nbd7 4. e4 e5 5. Nf3 g6 6. Be2 Bg7 7. O-O O-O
+ECO: E94 | Opening: King's Indian Defense: Orthodox Variation, Positional Defense, Closed Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 Nbd7 7. O-O e5 8. d5
+ECO: E94 | Opening: King's Indian Defense: Orthodox Variation, Ukrainian Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O a5
+ECO: E95 | Opening: King's Indian Defense: Orthodox Variation | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nbd7 8. Re1
+ECO: E96 | Opening: King's Indian Defense: Orthodox Variation, Positional Defense, Main Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nbd7 8. Re1 c6 9. Bf1 a5
+ECO: E97 | Opening: King's Indian Defense: Orthodox Variation, Aronin-Taimanov Defense | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6
+ECO: E97 | Opening: King's Indian Defense: Orthodox Variation, Bayonet Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. b4
+ECO: E97 | Opening: King's Indian Defense: Orthodox Variation, Bayonet Attack, Sokolov's Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. b4 Nh5 10. Re1
+ECO: E97 | Opening: King's Indian Defense: Orthodox Variation, Bayonet Attack, Yepishin's Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. b4 Nh5 10. Qc2
+ECO: E97 | Opening: King's Indian Defense: Orthodox Variation, Korchnoi Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Bd2
+ECO: E97 | Opening: King's Indian Defense: Orthodox Variation, Modern System | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Nd2
+ECO: E98 | Opening: King's Indian Defense: Orthodox Variation, Classical System | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1
+ECO: E98 | Opening: King's Indian Defense: Orthodox Variation, Classical System, Kozul Gambit | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Be3 f5 11. f3 f4 12. Bf2 g5 13. Rc1 Ng6 14. c5
+ECO: E98 | Opening: King's Indian Defense: Orthodox Variation, Classical System, Neo-Classical Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. Be3
+ECO: E99 | Opening: King's Indian Defense: Orthodox Variation, Classical System, Benko Attack | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. f3 f5 11. g4
+ECO: E99 | Opening: King's Indian Defense: Orthodox Variation, Classical System, Traditional Line | Moves: 1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O Nc6 8. d5 Ne7 9. Ne1 Nd7 10. f3 f5

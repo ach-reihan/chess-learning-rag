@@ -1,0 +1,1030 @@
+# Chess Endgame: Basic Checkmates, Pawn Endings, and Rook Endings
+# Source 1: Jose R. Capablanca, Chess Fundamentals (Project Gutenberg #33870, Chapters I, II, V)
+#           https://www.gutenberg.org/ebooks/33870
+#           Note: Classical book examples use descriptive notation.
+# Source 2: Wikipedia - Lucena position & Philidor position (Algebraic notation)
+#           https://en.wikipedia.org/wiki/Lucena_position
+#           https://en.wikipedia.org/wiki/Philidor_position
+# Accessed: 2026-12-16
+
+========================================
+PART 1: ESSENTIAL ROOK ENDGAMES (WIKIPEDIA)
+========================================
+
+### Lucena Position
+Source: https://en.wikipedia.org/wiki/Lucena_position
+
+The Lucena position is a position in chess endgame theory where one side has a rook and a pawn and the defender has a rook. Karsten Müller said that it may be the most important position in endgame theory.  It is fundamental in the rook and pawn versus rook endgame. If the side with the pawn can reach this type of position, they can forcibly win the game. Most rook and pawn versus rook endgames reach either the Lucena position (with the king of the stronger side in front of the pawn) or the Philidor position (with the defending king in front of the pawn) if played accurately. The side with the pawn will try to reach the Lucena position to win; the other side will try to reach the Philidor position to draw.
+Endgames with rooks and any number of pawns, which occur in 8–10% of all games, may simplify to the Lucena position. As it is a known win, the player with the pawn will often try to reach the Lucena position, while their opponent will try to prevent it. There is an alternate method for winning this type of position that works only for pawns on the c-file through the f-file (see Rook and pawn versus rook endgame § Simple method for bishop pawns and central pawns).
+
+== Introduction ==
+The Lucena position is incorrectly named after the Castilian Luis Ramírez de Lucena: the position does not appear in his book on chess, Repetición de Amores e Arte de Axedrez (1497).  The earliest preserved discussion of the position is in Alessandro Salvio's Il Puttino (1634), a romance on the career of the chess player Leonardo da Cutro, and it is in that form that it is given here. Salvio attributes it to Scipione Genovino. It is likely that the error arose from the sixth edition of the Handbuch des Schachspiels (1880), in which editor Constantin Schwede incorrectly attributed the position to "Lucena 96", possibly as a result of confusion over the references in Antonius van der Linde's 1874 work Das Schachspiel des XVI. Jahrhunderts.
+The position is shown above and below (the position can be moved as a whole or mirrored so that the pawn is on any of the files b through g). White's aim is to either promote his pawn or else compel Black to give up his rook for it – either result will leave White with an overwhelming material advantage and a straightforward win. White has managed to advance his pawn to the seventh rank, but it is prevented from queening because his own king is in the way. White would like to move his king and then promote his pawn, but is prevented from moving to the a-file by the black rook, and prevented from moving to the c-file by the black king.
+The essential characteristics of the position are:
+
+the pawn is any pawn except a rook pawn
+the pawn has advanced to the seventh rank
+the attacking king (the one with the pawn) is on the queening square of its pawn
+the attacking rook cuts off the opposing king from the pawn by at least one file
+the defending rook is on the file on the other side of the pawn
+A straightforward approach by White (in the position above) such as 
+
+1. Rd1+ Ke7
+2. Kc7
+gets nowhere. Black can simply harass the white king with checks, and White makes no progress: 
+
+2... Rc2+
+3. Kb6 Rb2+
+4. Ka7 Ra2+
+5. Kb8 
+
+== The winning method: building a bridge ==
+
+In the Lucena position, the side with the pawn has a winning method that always works for any pawn except a rook pawn (i.e. on the a- or h-file). In some circumstances, it also works for a rook pawn.
+In the Lucena position, White can win with 
+
+1. Rd1+ Ke7
+2. Rd4!
+Now, if Black plays a waiting move, such as 
+
+2... Ra1
+hoping to harass the white king with checks again as in the above variation, White continues 
+
+3. Kc7 Rc1+
+4. Kb6 Rb1+
+5. Kc6 Rc1+
+Or 5.Ka6 Ra1+.
+
+6. Kb5 Rb1+
+7. Rb4!
+The black rook can no longer check the white king without exchanging rooks, and Black cannot prevent the pawn from queening. Aron Nimzowitsch described this way for White to shield their king and pawn with their rook as "building a bridge".
+It is important that the white rook go initially to the fourth rank if Black uses his most active defense: repeatedly checking the white king. If Black abandons this defense, the white rook can build a bridge on the fifth rank. In the line above, after 
+
+5. Kc6
+if Black moves 
+
+5... Ke6
+there is a trap for White: if 6.Rd5?? (to build a bridge on the fifth rank) then 6...Rxb7! draws. However, if 
+
+6. Rd6+
+6.Re4+ followed by either 7.Re8 or (if 7...Kf7) 8.Re5 works as well. 
+
+6... Ke7
+7. Rd5!
+and White can build a bridge on the fifth rank by getting the rook to b5, the king to b6, and then the pawn can promote (position reflected):
+
+7... Rc1+
+8. Kb6 Rb1+
+9. Rb5
+and White wins.
+If the defending rook is on the rank that would prevent moving the rook to the crucial rank (i.e. 2.Rd4), the win is straightforward (see Rook and pawn versus rook endgame § Defending rook prevents the bridge).
+
+=== Black to move ===
+
+If Black is to move in the diagrammed position, he can prevent the white rook from going to the fourth rank, but then White still wins:
+
+1... Ra4
+2. Rd1+ Ke7
+3. Kc7 Rc4+
+4. Kb6 Rb4+
+5. Ka6 Rb2
+The black rook is not sufficiently far away to keep checking: if 5...Ra4+ then 6.Kb5 wins. Now White wins by blocking the checks with
+
+6. Rd5
+followed by
+
+7. Rb5
+
+=== Bridge on the fifth rank ===
+
+A bridge can also be built on the fifth rank (but it is better to build one on the fourth rank). The main line goes:
+
+1. Rf5
+Instead of 1.Rf4!
+
+1... Rc1
+2. Ke7
+Threatening to promote the pawn, Black can just delay it with checks.
+
+2... Re1+
+3. Kd6 Rd1+
+4. Rd5
+and the pawn will promote. Or
+
+1... Kg6
+2. Ke7?!
+Better is 2.Rf8 Kg7 3.Rf4!, back to a bridge on the fourth rank.
+
+2... Kxf5!
+3. d8=Q
+and White has a winning (but difficult) queen versus rook endgame.
+
+== Alternate plan for the defense ==
+Alternative approaches are no better for Black. After 1.Rd1+ Ke7 2.Rd4 above, after
+
+2... Rb2
+for example, White can still carry out his plan as above, or he can win with the simple 
+
+3. Ra4 Kd7
+4. Ka8 (or 4.Ka7) Kc7
+5. Rc4+
+which chases the black king away and allows the pawn to promote. (Or, 5.b8=Q+ Rxb8 6.Rc4+ wins the rook.)
+
+== Rook pawn ==
+
+The Lucena method also works with a rook pawn if the white rook is already on the fourth rank, the black rook is not on the file adjacent to the pawn, and White is to move. Otherwise, the defending king must be cut off four files from the pawn, as in the diagram. This is not a true Lucena position since the king is cut off by more than one file. White wins:
+
+1. Rc1 Ke7
+2. Rc8 Kd6!
+3. Rb8 Ra2
+4. Kb7 Rb2+
+5. Kc8 Rc2+
+6. Kd8 Rh2!
+7. Rb6+ Kc5
+8. Rc6+! Kxc6
+9. a8=Q+
+and White has a won queen versus rook endgame – one that is easier to win than one where the rook is close to its king.
+
+== Some exceptions ==
+
+Not all similar positions are wins. In this position, Black draws because he can safely check from the side. For this defense to work, there must be at least three files between the defending rook and the attacking king, and the defending king must be positioned such that it does not block the checks; that is, the defending king is on the "short side" of the pawn (the one with fewer files between the pawn and the edge of the board). (See Rook and pawn versus rook endgame § "Short-side" defense for more details.)
+
+== Examples from praxis ==
+Rice versus Snape
+
+In this 2000 game between Rice and Ian Snape, Black uses the above procedure:
+
+81... Re7+
+82. Kd2 Re5!
+83. Rg8 Kf2
+84. Rf8+ Kg3
+85. Rg8+ Kf3
+Here White deviates from the above:
+
+86. Kd1 Re4
+White resigns, but the alternative is:
+
+86. Rf8+ Kg4
+87. Rg8+ Rg5
+and Black wins.
+
+Andersson versus Åkesson
+
+In this position from a 1999 game between Ulf Andersson and Ralf Åkesson, White exchanges pawns in order to get to the Lucena position.
+
+79. e4! dxe4
+80. Rxe4 Kd7
+81. Kg6
+and Black resigned. White will reach a Lucena position: 81...Rg1+ 82.Kf7 Rf1 83.f6 Rf2 84.Kg7 Rg2+ 85.Kf8 Rf2 86.f7 Rg2 (a Lucena position) 87.Rd4+ Kc7 (if 87...Ke6 then 88.Ke8 wins) 88.Ke7 Re2+ 89. Kf6 Rf2+ 90.Ke6 Re2+ 91.Kf5 Rf2+ 92.Rf4 and White wins.
+
+---
+
+### Philidor Position
+Source: https://en.wikipedia.org/wiki/Philidor_position
+
+The Philidor position (or Philidor's position) is a chess endgame involving a drawing technique for the defending side in the rook and pawn versus rook endgame. This technique is known as the third-rank defense due to the positioning of the defending rook. It was analyzed by François-André Danican Philidor in 1777. Many rook and pawn versus rook endgames reach either the drawn Philidor position or the winning Lucena position. The defending side should try to reach the Philidor position; the attacking side should try to reach the Lucena position. Grandmaster Jesús de la Villa said, "[The Lucena and Philidor positions] are the most important positions in this type of endgame [...] and in endgame theory."
+
+== Description ==
+
+The diagram shows an example of Philidor's position. The important characteristics of the position are (from the point of view of the defender):
+
+The defending king (white king in the diagram) is on the queening square of the pawn (or adjacent to it). The pawn can be on any file.
+The opposing pawn has not yet reached the defender's third rank (its sixth rank).
+The opposing king is beyond the defender's third rank.
+The defender's rook is on the third rank, keeping the opposing king off that rank.
+Black would like to get his king to the e3-square and threaten checkmate to force the white king away from the queening square of the pawn, e1.  The white rook on the third rank prevents that. If Black checks with the rook from the side, White simply keeps the king in front of the pawn by alternating between squares e1 and e2.  If Black offers an exchange of rooks White should take it, since the resulting king and pawn endgame is drawn.
+So Black's only winning chance is to advance the pawn.  The basic idea for the defender is to keep his rook on his third rank until the pawn advances to that rank, then check the opposing king from behind.  Here is a possible continuation:
+
+1... Rb2
+If 1...e3, advancing the pawn immediately, then 2.Ra8 draws since Black's king cannot escape checks without losing the e-pawn, when the resulting position in which each side is playing with a king and a rook, is a draw.
+
+2. Rc3 Ra2 3. Rb3 e3
+There is little else for Black to try. If Black retreats the rook, the white king can advance, drawing easily. If Black shuffles (...Rc2–Ra2–Rc2), White can do the same (Ra3–Rh3–Ra3). With 3...e3, Black threatens to advance with Kf3, and if he is unopposed, checkmate with the rook or advance the pawn. (A passive defense does not work.)
+
+4. Rb8!
+Since now Black's king cannot move to e3, it is safe to move the rook away to the far end of the board (the defender's seventh or eighth rank). Note that 4.Rb4+?? loses immediately to 4...Kf3 when Black will checkmate or force the exchange of rooks followed by ...Kf2 and promotion of the pawn.
+
+4... Kf3 5. Rf8+ Ke4 6. Re8+
+The black king cannot hide from the checks without giving up the pawn; nor can he approach the rook:
+
+6... Kf4 7. Rf8+ Ke5
+7...Kg5 is also answered by 8.Re8.
+
+8. Re8+
+Black is forced to play ...Kd4 or ...Kf4, making no progress. The defender's rook must be on his seventh or eighth rank to employ the Philidor defense.  (Positions can be drawn with the rook in other positions, using different defenses.)
+To sum up the defense: the defender should keep his king in front of the opposing pawn and keep his rook on the third rank until the pawn advances to that rank, then go to the far end of the board (the seventh or eighth rank) and check the king from behind. If the attacker tries to get his king to his sixth rank by moving his rook to that rank first to block the checks, the defender simply exchanges rooks and has a drawn king and pawn versus king endgame.
+
+Philidor actually studied a position that leads to the type of position above.  In the diagrammed position, if it is Black's turn to move, he moves
+
+1... Rb4
+and then his rook will reach his third rank, and the position is basically the same as the diagram above, with colors reversed, e.g. 2. Ke6 Rb6+ 3. Kf5 Rc6 establishes the standard defensive setup.
+If White is to move, he wins with accurate play by
+
+1. Ke6 Kf8
+2.Ra8# was threatened. Moving the king to the "short side" of the pawn is relatively better than to the other side.
+
+2. Ra8+ Kg7 3. Kd6 Rd4+ 4. Ke7 Rb4 5. e6
+etc., and wins. Note that Black reaches a draw after 1.Kd6? Re4!, for example 2.Ke6 Kf8 3.Ra8+ Kg7 4.Kd6 Kf7 and White cannot break through.
+
+Philidor's defense can also be used if the pawn is less advanced. In that case, the defending rook can occupy its fourth rank instead of its third rank and the defending king should be on at least its second rank. When the pawn reaches the rank of the defending rook, the rook moves to its eighth rank to check the opposing king from behind (assuming that the opposing rook is not on that rank).
+Philidor thought that the only way to draw was to keep the defending rook on its third rank until the pawn reached that rank and then attack from behind. In 1897, Max A.K.S. Karstedt (1868–1945) showed that this is not strictly true, and Johann Berger (1845–1933) expanded on that. There are other ways to draw; however, the alternate defenses are more complicated.
+
+========================================
+PART 2: ENDGAME FUNDAMENTALS (CAPABLANCA)
+========================================
+
+## CHAPTER I
+
+First Principles: Endings, Middle-Game and Openings
+
+The first thing a student should do, is to familiarise himself with the power of the pieces. This can best be done by learning how to accomplish quickly some of the simple mates.
+
+1. SOME SIMPLE MATES
+
+Example 1. —The ending Rook and King against King.
+
+The principle is to drive the opposing King to the last line on any side of the board .
+
+In this position the power of the Rook is demonstrated by the first move, R - R 7, which immediately confines the Black King to the last rank, and the mate is quickly accomplished by: 1 R - R 7, K - Kt 1; 2 K - Kt 2.
+
+The combined action of King and Rook is needed to arrive at a position in which mate can be forced. The general principle for a beginner to follow is to
+
+keep his King as much as possible on the same rank, or, as in this case, file, as the opposing King.
+
+When, in this case, the King has been brought to the sixth rank, it is better to place it, not on the same file, but on the one next to it towards the centre.
+
+2...K - B 1; 3 K - B 3, K - K 1; 4 K - K 4, K - Q 1; 5 K - Q 5, K - B 1; 6 K - Q 6.
+
+Not K - B 6, because then the Black King will go back to Q 1 and it will take much longer to mate. If now the King moves back to Q 1, R - R 8 mates at once.
+
+6...K - Kt 1; 7 R - Q B 7, K - R 1; 8 K - B 6, K - Kt 1; 9 K - Kt 6, K - R 1; 10 R - B 8 mate.
+
+It has taken exactly ten moves to mate from the original position. On move 5 Black could have played K - K 1, and, according to principle, White would have continued 6 K - Q 6, K - B 1 (the Black King will ultimately be forced to move in front of the White King and be mated by R - R 8); 7 K - K 6, K - Kt 1; 8 K - B 6, K - R 1; 9 K - Kt 6, K - Kt 1; 10 R - R 8 mate.
+
+Example 2.
+
+Since the Black King is in the centre of the board, the best way to proceed is to advance your own King thus: 1 K - K 2, K - Q 4; 2 K - K 3. As the Rook has not yet come into play, it is better to advance the King straight into the centre of the board, not in front, but to one side of the other King. Should now the Black King move to K 4, the Rook drives it back by R - R 5 ch. On the other hand, if 2... K - B 5 instead, then also 3 R - R 5. If now 3... K - Kt 5, there follows 4 K - Q 3; but if instead 3... K - B 6; then 4 R - R 4, keeping the King confined to as few squares as possible.
+
+Now the ending may continue: 4...K - B 7; 5 R - B 4 ch, K - Kt 6; 6 K - Q 3, K - Kt 7; 7 R - Kt 4 ch, K - R 6; 8 K - B 3, K - R 7. It should be noticed how often the White King has moved next to the Rook, not only to defend it, but also to reduce the mobility of the opposing King. Now White mates in three moves thus: 9 R - R 4 ch, K - Kt 8; 10 R - any square on the Rook's file, forcing the Black King in front of the White, K - B 8; 11 R - R 1 mate. It has taken eleven moves to mate, and, under any conditions, I believe it should be done in under twenty. While it may be monotonous, it is worth while for the beginner to practice such things, as it will teach him the proper handling of his pieces.
+
+Example 3. —Now we come to two Bishops and King against King.
+
+Since the Black King is in the corner, White can play 1 B - Q 3, K - Kt 2; 2 B - K Kt 5, K - B 2; 3 B - B 5, and already the Black King is confined to a few squares. If the Black King, in the original position, had been in the centre of the board, or away from the last row, White should have advanced his King, and then, with the aid of his Bishops, restricted the Black King's movements to as few squares as possible.
+
+We might now continue: 3...K - Kt 2; 4 K - B 2. In this ending the Black King must not only be driven to the edge of the board, but he must also be forced into a corner, and, before a mate can be given, the White King must be brought to the sixth rank and, at the same time, in one of the last two files; in this case either K R 6, K Kt 6, K B 7, K B 8, and as K R 6 and K Kt 6 are the nearest squares, it is to either of these squares that the King ought to go. 4...K - B 2; 5 K - Kt 3, K - Kt 2; 6 K - R 4, K - B 2; 7 K - R 5, K - Kt 2; 8 B - Kt 6, K - Kt 1; 9 K - R 6, K - B 1. White must now mark time and move one of the Bishops, so as to force the Black King to go back; 10 B - R 5, K - Kt 1; 11 B - K 7, K - R 1. Now the White Bishop must take up a position from which it can give check next move along the White diagonal, when the Black King moves back to Kt 1. 12 B - K Kt 4, K - Kt 1; 13 B - K 6 ch, K - R 1; 14 B - B 6 mate.
+
+It has taken fourteen moves to force the mate and, in any position, it should be done in under thirty.
+
+In all endings of this kind, care must be taken not to drift into a stale mate.
+
+In this particular ending one should remember that the King must not only be driven to the edge of the board, but also into a corner. In all such endings, however, it is immaterial whether the King is forced on to the last rank, or to an outside file, e.g. K R 5 or Q R 4, K 1 or Q 8.
+
+Example 4. —We now come to Queen and King against King. As the Queen combines the power of the Rook and the Bishop, it is the easiest mate of all and should always be accomplished in under ten moves. Take the following position:
+
+A good way to begin is to make the first move with the Queen, trying to limit the Black King's mobility as much as possible. Thus: 1 Q - B 6, K - Q 5; 2 K - Q 2. Already the Black King has only one available square 2...K - K 4; 3 K - K 3, K - B 4; 4 Q - Q 6, K - Kt 4. (Should Black play K - Kt 5, then Q - Kt 6 ch); 5 Q - K 6, K - R 5 (if K - R 4, K - B 4 and mate next move); 6 Q - K Kt 6, K - R 6; 7 K - B 3, K moves; 8 Q mates.
+
+In this ending, as in the case of the Rook, the Black King must be forced to the edge of the board; only the Queen being so much more powerful than the Rook, the process is far easier and shorter. These are the three elementary endings and in all of these the principle is the same. In each case the co-operation of the King is needed. In order to force a mate without the aid of the King, at least two Rooks are required.
+
+2. PAWN PROMOTION
+
+The gain of a Pawn is the smallest material advantage that can be obtained in a game; and it often is sufficient to win, even when the Pawn is the only remaining unit, apart from the Kings. It is essential, speaking generally, that
+
+the King should be in front of his Pawn, with at least one intervening square .
+
+If the opposing King is directly in front of the Pawn, then the game cannot be won. This can best be explained by the following examples.
+
+Example 5.
+
+The position is drawn, and the way to proceed is for Black to keep the King always directly in front of the Pawn, and when it cannot be done, as for instance in this position because of the White King, then the Black King must be kept in front of the White King. The play would proceed thus: 1 P - K 3, K - K 4; 2 K - Q 3, K - Q 4. This is a very important move. Any other move would lose, as will be shown later. As the Black King cannot be kept close up to the Pawn, it must be brought as far forward as possible and, at the same time, in front of the White King.
+
+3 P - K 4 ch, K - K 4; 4 K - K 3, K - K 3; 5 K - B 4, K - B 3. Again the same case. As the White King comes up, the Black King must be kept in front of it, since it cannot be brought up to the Pawn.
+
+6 P - K 5 ch, K - K 3; 7 K - K 4, K - K 2; 8 K - Q 5, K - Q 2; 9 P - K 6 ch, K - K 2; 10 K - K 5, K - K 1; 11 K - Q 6, K - Q 1. If now White advances the Pawn, the Black King gets in front of it and White must either give up the Pawn or play K - K 6, and a stale mate results. If instead of advancing the Pawn White withdraws his King, Black brings his King up to the Pawn and, when forced to go back, he moves to K in front of the Pawn ready to come up again or to move in front of the White King, as before, should the latter advance.
+
+The whole mode of procedure is very important and the student should become thoroughly conversant with its details; for it involves principles to be taken up later on, and because many a beginner has lost identical positions from lack of proper knowledge. At this stage of the book I cannot lay too much stress on its importance.
+
+Example 6. —In this position White wins, as the King is in front of his Pawn and there is one intervening square.
+
+The method to follow is to
+
+advance the King as far as is compatible with the safety of the Pawn and never to advance the Pawn until it is essential to its own safety .
+
+Thus:
+
+1. K - K 4, K - K 3.
+
+Black does not allow the White King to advance, therefore White is now compelled to advance his Pawn so as to force Black to move away. He is then able to advance his own King.
+
+2. P - K3, K - B 3; 3. K - Q 5, K - K 2.
+
+If Black had played 3...K - B 4, then White would be forced to advance the Pawn to K 4, since he could not advance his King without leaving Black the opportunity to play K - K 5, winning the Pawn. Since he has not done so, it is better for White not to advance the Pawn yet, since its own safety does not require it, but to try to bring the King still further forward. Thus:
+
+4. K - K 5, K - Q 2; 5. K - B 6, K - K 1.
+
+Now the White Pawn is too far back and it may be brought up within protection of the King.
+
+6. P - K 4, K - Q 2.
+
+Now it would not do to play K - B 7, because Black would play K - Q 3, and White would have to bring back his King to protect the Pawn. Therefore he must continue.
+
+7. P - K 5, K - K 1.
+
+Had he moved anywhere else, White could have played K - B 7, followed by the advance of the Pawn to K 6, K 7, K 8; all these squares being protected by the King. As Black tries to prevent that, White must now force him to move away, at the same time always keeping the King in front of the Pawn. Thus:
+
+8. K - K 6.
+
+P - K 6 would make it a draw, as Black would then play K - B, and we would have a position similar to the one explained in connection with Example 5.
+
+8...K - B 1; 9. K - Q 7.
+
+King moves and the White Pawn advances to K 8, becomes a Queen, and it is all over.
+
+This ending is like the previous one, and for the same reasons should be thoroughly understood before proceeding any further.
+
+3. PAWN ENDINGS
+
+I shall now give a couple of simple endings of two Pawns against one, or three against two, that the reader may see how they can be won. Fewer explanations will be given, as it is up to the student to work things out for himself. Furthermore, nobody can learn how to play well merely from the study of a book; it can only serve as a guide and the rest must be done by the teacher, if the student has one; if not, the student must realise by long and bitter experience the practical application of the many things explained in the book.
+
+Example 7.
+
+In this position White cannot win by playing 1 P - B 6, because Black plays, not P × P, which would lose, but 1...K - Kt 1, and if then 2 P × P, K × P, and draws, as shown in a previous case. If 2 P - B 7 ch, K - B 1, and White will never be able to Queen his Pawn without losing it. If 2 K - K 7, P × P; 3 K × P, K - B 1, and draws. White, however, can win the position given in the diagram by playing:
+
+1 K - Q 7, K - Kt 1; 2 K - K 7, K - R 1; 3 P - B 6, P × P. If 3...K - Kt 1; 4 P - B 7 ch, K - R 1; 5 P - B 8 (Q) mate.
+
+4 K - B 7, P - B 4; 5 P - Kt 7 ch, K - R 2; 6 P - Kt 8 (Q) ch, K - R 3; 7 Q - Kt 6 mate.
+
+Example 8. —In the above position White can't win by 1 P - B 5. Black's best answer would be P - Kt 3 draws. (The student should work this out.) He cannot win by 1 P - Kt 5, because P - Kt 3 draws. (This, because of the principle of the " opposition " which governs this ending as well as all the Pawn-endings already given, and which will be explained more fully later on.)
+
+White can win, however, by playing: 1 K - K 4, K - K 3. (If 1...P - Kt 3; 2 K - Q 4, K - K 3; 3 K - B 5, K - B 3; 4 K - Q 6, K - B 2; 5 P - Kt 5, K - Kt 2; 6 K - K 7, K - Kt 1; 7 K - B 6, K - R 2; 8 K - B 7 and White wins the Pawn.)
+
+2 P - B 5 ch, K - B 3; 3 K - B 4, P - Kt 3. (If this Pawn is kept back we arrive at the ending shown in Example 7.) 4 P - Kt 5 ch, K - B 2; 5 P - B 6, K - K 3; 6 K - K 4, K - B 2; 7 K - K 5, K - B 1. White cannot force his Bishop's Pawn into Q (find out why), but by giving his Pawn up he can win the other Pawn and the game. Thus:
+
+8 P - B 7, K × P; 9 K - Q 6, K - B 1; 10 K - K 6, K - Kt 2; 11 K - K 7, K - Kt 1; 12 K - B 6, K - R 2; 13 K - B 7, K - R 1; 14 K × P , K - Kt 1.
+
+There is still some resistance in Black's position. In fact, the only way to win is the one given here, as will easily be seen by experiment.
+
+15 K - R 6 (if K - B 6, K - R 2; and in order to win White must get back to the actual position, as against 16 P - Kt 6 ch, K - R 1 draws), K - R 1; 16 P - Kt 6, K - Kt 1; 17 P - Kt 7, K - B 2; 18 K - R 7, and White queens the Pawn and wins.
+
+This ending, apparently so simple, should show the student the enormous difficulties to be surmounted, even when there are hardly any pieces left, when playing against an adversary who knows how to use the resources at his disposal, and it should show the student, also, the necessity of paying strict attention to these elementary things which form the basis of true mastership in Chess.
+
+Example 9. —In this ending
+
+White can win by advancing any of the three Pawns on the first move, but it is convenient to follow the general rule, whenever there is no good reason against it, of advancing the Pawn that has no Pawn opposing it . Thus we begin by—
+
+1. P - B 5, K - K 2.
+
+If P - Kt 3, P - B 6; and we have a similar ending to one of those shown above. If 1...P - R 3; 2 P - Kt 5.
+
+2. K - K 5, K - B 2; 3. P - Kt 5, K - K 2.
+
+If 3...P - Kt 3; 4 P - B 6, and if 3...P - R 3; 4 P - Kt 6 ch, and in either case we have a similar ending to one of those already shown.
+
+4. P - R 5,
+
+and by following it up with P - Kt 6 we have the same ending previously shown. Should Black play 4...P - Kt 3, then R P × P, P × P; P - B 6 ch with the same result.
+
+Having now seen the cases when the Pawns are all on one side of the board we shall now examine a case when there are Pawns on both sides of the board.
+
+Example 10. —In these cases the general rule is to act immediately on the side where you have the superior forces . Thus we have:
+
+1. P - K Kt 4.
+
+It is generally advisable to advance the Pawn that is free from opposition.
+
+Black makes an advance on the other side, and now White considers whether or not he should stop the advance. In this case either way wins, but generally the advance should be stopped when the opposing King is far away.
+
+2. P - Q R 4, K - B 3; 3. P - R 4, K - K 3.
+
+If 3...K - Kt 3, then simple counting will show that White goes to the other side with his King, wins the P at Q R 4, and then Queens his single Pawn long before Black can do the same.
+
+4. P - Kt 5, K - B 2; 5. K - B 5, K - Kt 2; 6. P - R 5, K - B 2.
+
+If 6...P - R 3; 7 P - Kt 6, and then the two Pawns defend themselves and White can go to the other side with his King, to win the other Pawn.
+
+7. K - K 5.
+
+Now it is time to go to the other side with the King, win the Black Pawn and Queen the single Pawn. This is typical of all such endings and should be worked out by the student in this case and in similar cases which he can put up.
+
+4. SOME WINNING POSITIONS IN THE MIDDLE-GAME
+
+By the time the student has digested all that has been previously explained, he, no doubt, is anxious to get to the actual game and play with all the pieces. However, before considering the openings, we shall devote a little time to some combinations that often arise during the game, and which will give the reader some idea of the beauty of the game, once he becomes better acquainted with it.
+
+Example 11.
+
+It is Black's move, and thinking that White merely threatens to play Q - R 6 and to mate at K Kt 7, Black plays 1 ... R - K 1, threatening mate by way of R - K 8. White now uncovers his real and most effective threat, viz.:
+
+1 ... R - K 1; 2 Q × P ch, K × Q; 3 R - R 3 ch, K - Kt 1; 4 R - R 8 mate.
+
+This same type of combination may come as the result of a somewhat more complicated position.
+
+Example 12.
+
+White is a piece behind, and unless he can win it back quickly he will lose; he therefore plays:
+
+He cannot take the Kt because White threatens mate by Q × P ch followed by R - R 3 ch.
+
+Again if B × Kt; Q × P ch, K × Q; R - R 3 ch, King moves; R - R 8 mate.
+
+and White wins one of the two Bishops, remains with a Q and a B against a R and B, and should therefore win easily. These two examples show the danger of advancing the K Kt P one square, after having Castled on that side.
+
+Example 13.
+
+This is another very interesting type of combination. Black has a R for a Kt and should therefore win, unless White is able to obtain some compensation immediately. White, in fact, mates in a few moves thus:
+
+Forced, otherwise Q X P mates.
+
+Example 14. —The same type of combination occurs in a more complicated form in the following position.
+
+If ...B × Kt; Q - B 3 threatens mate, and therefore wins the Q, which is already attacked.
+
+Example 15. —A very frequent type of combination is shown in the following position.
+
+Here White is the exchange and a Pawn behind, but he can win quickly thus: 1 B × P ch, K × B. (If 1...K - R 1; 2 Q - K R 5, P - K Kt 3; 3 Q - R 6, and wins.)
+
+2 Q - R 5 ch, K - Kt 1; 3 Kt - Kt 5, and Black cannot stop mate at K R 7 except by sacrificing the Queen by Q - K 5, which would leave White with a Q for a R.
+
+Example 16. —This same type of combination is seen in a more complicated form in the following position.
+
+White proceeds as follows: 1 Kt × Kt ch (this clears the line for the B); B × Kt (to stop the Kt from moving to Kt 5 after the sacrifice of the B); 2 R × B, Kt × R best; 3 B × P ch, K × B. (If 3..K - R 1; 4 Q - R 5, P - K Kt 3; 5 B × P ch, K - Kt 2; 6 Q - R 7 ch, K - B 3; 7 P - Kt 5 ch, K - K 3; 8 B × P ch, R × B; 9 Q - K 4 mate.) 4 Q - R 5 ch, K - Kt 1; 5 Kt - Kt 5, R - B 1; 6 Q - R 7 ch, K - B 1; 7 Q - R 8 ch, Kt - Kt 1; 8 Kt - R 7 ch, K - K 2; 9 R - K 1 ch, K - Q 1; 10 Q × Kt mate.
+
+This combination is rather long and has many variations, therefore a beginner will hardly be able to fathom it; but, knowing the type of combination, he might under similar circumstances undertake and carry out a brilliant attack which he would otherwise never think of. It will be seen that all the combinations shown have for a foundation the proper co-ordination of the pieces, which have all been brought to bear against a weak point.
+
+5. RELATIVE VALUE OF THE PIECES
+
+Before going on to the general principles of the openings, it is advisable to give the student an idea of the proper relative value of the pieces. There is no complete and accurate table for all of them, and the only thing to do is to compare the pieces separately.
+
+For all general theoretical purposes the Bishop and the Knight have to be considered as of the same value, though it is my opinion that the Bishop will prove the more valuable piece in most cases; and it is well known that two Bishops are almost always better than two Knights.
+
+The Bishop will be stronger against Pawns than the Knight, and in combination with Pawns will also be stronger against the Rook than the Knight will be.
+
+A Bishop and a Rook are also stronger than a Knight and a Rook, but a Queen and a Knight may be stronger than a Queen and a Bishop.
+
+A Bishop will often be worth more than three Pawns, but a Knight very seldom so, and may even not be worth so much.
+
+A Rook will be worth a Knight and two Pawns, or a Bishop and two Pawns, but, as said before, the Bishop will be a better piece against the Rook.
+
+Two Rooks are slightly stronger than a Queen. They are slightly weaker than two Knights and a Bishop, and a little more so than two Bishops and a Knight. The power of the Knight decreases as the pieces are changed off. The power of the Rook, on the contrary, increases.
+
+The King, a purely defensive piece throughout the middle-game, becomes an offensive piece once all the pieces are off the board, and sometimes even when there are one or two minor pieces left. The handling of the King becomes of paramount importance once the end-game stage is reached.
+
+6. GENERAL STRATEGY OF THE OPENING
+
+The main thing is to develop the pieces quickly . Get them into play as fast as you can.
+
+From the outset two moves, 1 P - K 4 or 1 P - Q 4, open up lines for the Queen and a Bishop. Therefore, theoretically one of these two moves must be the best, as no other first move accomplishes so much.
+
+Example 17. —Suppose we begin:
+
+This is both an attacking and a developing move. Black can now either reply with the identical move or play
+
+This developing move at the same time defends the King's Pawn.
+
+These moves are of a purely developing nature.
+
+It is generally advisable not to bring this Bishop out until one Knight is out , preferably the King's Knight. The Bishop could also have been played to B 4, but it is advisable whenever possible to combine development and attack.
+
+Black replies in the same manner, threatening a possible exchange of Bishop for Knight with Kt × P to follow.
+
+an indirect way of preventing 5...B × Kt, which more experience or study will show to be bad. At the same time the Rook is brought into action in the centre, a very important point .
+
+Black follows the same line of reasoning.
+
+These moves have a two-fold object, viz.: to protect the King's Pawn and to open the diagonal for the development of the Queen's Bishop.
+
+A very powerful move, which brings us to the middle-game stage, as there is already in view a combination to win quickly by Kt - Q 5. This threat makes it impossible for Black to continue the same course. (There is a long analysis showing that Black should lose if he also plays B - Kt 5.) He is now forced to play 7...B × Kt, as experience has shown, thus bringing up to notice three things.
+
+First, the complete development of the opening has taken only seven moves. (This varies up to ten or twelve moves in some very exceptional cases. As a rule, eight should be enough.) Second, Black has been compelled to exchange a Bishop for a Knight, but as a compensation he has isolated White's Q R P and doubled a Pawn. (This, at such an early stage of the game, is rather an advantage for White, as the Pawn is doubled towards the centre of the board.) Third, White by the exchange brings up a Pawn to control the square Q 4, puts Black on the defensive, as experience will show, and thus keeps the initiative , an unquestionable advantage. [1]
+
+The strategical principles expounded above are the same for all the openings, only their tactical application varies according to the circumstances.
+
+Before proceeding further I wish to lay stress on the following point which the student should bear in mind.
+
+Before development has been completed no piece should be moved more than once, unless it is essential in order to obtain either material advantage or to secure freedom of action.
+
+The beginner would do well to remember this, as well as what has already been stated: viz., bring out the Knights before bringing out the Bishops .
+
+7. CONTROL OF THE CENTRE
+
+The four squares, K 4 and Q 4 on each side respectively, are the centre squares, and control of these squares is called control of the centre. The control of the centre is of great importance. No violent attack can succeed without controlling at least two of these squares, and possibly three. Many a manœuvre in the opening has for its sole object the control of the centre, which invariably ensures the initiative. It is well always to bear this in mind, since it will often be the reason of a series of moves which could not otherwise be properly understood. As this book progresses I shall dwell more fully on these different points. At present I shall devote some time to openings taken at random and explain the moves according to general principles. The student will in that way train his mind in the proper direction, and will thus have less trouble in finding a way out when confronted with a new and difficult situation.
+
+Example 18.
+
+A timid move. Black assumes a defensive attitude at once. On principle the move is wrong. In the openings, whenever possible, pieces should be moved in preference to Pawns .
+
+White takes the offensive immediately and strives to control the centre so as to have ample room to deploy his forces.
+
+Black does not wish to relinquish the centre and also prefers the text move to Kt - Q B 3, which would be the more natural square for the Kt. But on principle the move is wrong, because it blocks the action of the Queen's Bishop, and instead of facilitating the action of Black's pieces, tends, on the contrary, to cramp them.
+
+Black is forced to pay the penalty of his previous move. Such a move on Black's part condemns by itself any form of opening that makes it necessary. White threatened Kt - Kt 5 and Black could not stop it with 4...B - K 2, because of 5 P × P, Kt × P (if 5...P × P, 6 Q - Q 5); 6 Kt × Kt, P × Kt; 7 Q - R 5, and White wins a Pawn and has besides a perfectly safe position.
+
+It should be noticed that White does not Castle yet. The reason is that he wants to deploy his forces first, and through the last move force Black to play P - Q B 3 to make room for the Queen as White threatens R - Q 1, to be followed by P × P. Black's other alternatives would finally force him to play P × P, thus abandoning the centre to White.
+
+With this last move White completes his development, while Black is evidently somewhat hampered. A simple examination will suffice to show that White's position is unassailable. There are no weak spots in his armour, and his pieces are ready for any manœuvre that he may wish to carry out in order to begin the attack on the enemy's position. The student should carefully study this example. It will show him that it is sometimes convenient to delay Castling. I have given the moves as they come to my mind without following any standard book on openings. Whether the moves given by me agree or not with the standard works, I do not know, but at the present stage of this book it is not convenient to enter into discussions of mere technicalities which the student will be able to understand when he has become more proficient.
+
+Example 19.
+
+A bad move, which violates one of the principles set down, according to which at least one Knight should be developed before the Bishops are brought out, and also because it exchanges a Bishop for a Knight, which in the opening is generally bad, unless there is some compensation.
+
+4...P × P loses a Pawn.
+
+If Kt - B 3; Q - Q Kt 3 wins a Pawn.
+
+To prevent Kt - Q 5.
+
+Black, however, has no pieces out except his Queen, and White, with a Bishop and a Knight already developed, has a chance of obtaining an advantage quickly by playing Kt - Q 5 anyway. The student is left to work out the many variations arising from this position.
+
+These examples will show the practical application of the principles previously enunciated. The student is warned against playing Pawns in preference to pieces at the beginning of the game, especially P - K R 3 and P - Q R 3, which are moves very commonly indulged in by beginners.
+
+8. TRAPS
+
+I shall now give a few positions or traps to be avoided in the openings, and in which (practice has shown) beginners are often caught.
+
+Example 20.
+
+White plays:
+
+Black should have recaptured with the Pawn.
+
+Example 21.
+
+Black, having the move, should play P - K 3. But suppose he plays Kt - K B 3 instead, then comes—
+
+Kt - K 5 would also give White the advantage, the threat being of course if B × Q; 2 B × P mate. Nor does B - R 5 help matters, because of 2 Q × B, 1... B - K 3 leaves Black with the inferior position. But White's move in the text secures an immediate material advantage, and the beginner at any rate should never miss such an opportunity for the sake of a speculative advantage in position.
+
+and White has won a Pawn besides having the better position.
+
+There are a good many other traps—in fact, there is a book written on traps on the chess board; but the type given above is the most common of all.
+
+## CHAPTER II
+
+Further Principles in End-Game Play
+
+We shall now go back to the endings in search of a few more principles, then again to the middle-game, and finally to the openings once more, so that the advance may not only be gradual but homogeneous. In this way the foundation on which we expect to build the structure will be firm and solid.
+
+9. A CARDINAL PRINCIPLE
+
+In the position shown above, White can draw by playing P - Kt 4 according to the general rule that governs such cases, i.e. to advance the Pawn that is free from opposition . But suppose that White, either because he does not know this principle or because he does not, in this case, sufficiently appreciate the value of its application; suppose, we say, that he plays 1 P - Q R 4. Then Black can win by playing 1... P - Q R 4, applying one of the cardinal principles of the high strategy of chess—
+
+A unit that holds two.
+
+In this case one Pawn would hold two of the opponent's Pawns. The student cannot lay too much stress on this principle. It can be applied in many ways, and it constitutes one of the principal weapons in the hands of a master.
+
+Example 22. —The example given should be sufficient proof. We give a few moves of the main variation:—
+
+This brings the game to a position which is won by Black, and which constitutes one of the classical endings of King and Pawns. I shall try to explain the guiding idea of it to those not familiar with it.
+
+10. A CLASSICAL ENDING
+
+Example 23. —In this position White's best line of defence consists in keeping his Pawn where it stands at R 2. As soon as the Pawn is advanced it becomes easier for Black to win. On the other hand, Black's plan to win (supposing that White does not advance his Pawn) may be divided into three parts. The first part will be to get his King to K R 6, at the same time keeping intact the position of his Pawns. (This is all important, since, in order to win the game, it is essential at the end that Black may be able to advance his rearmost Pawn one or two squares according to the position of the White King.)
+
+If 2 K - Kt 4, K - B 7; 3 P - R 4, P - Kt 3 will win.
+
+The first part has been completed.
+
+The second part will be short and will consist in advancing the R P up the K.
+
+This ends the second part.
+
+The third part will consist in timing the advance of the Kt P so as to play P - Kt 6 when the White King is at R 1. It now becomes evident how necessary it is to be able to move the Kt P either one or two squares according to the position of the White King, as indicated previously. [2] In this case, as it is White's move, the Pawn will be advanced two squares since the White King will be in the corner, but if it were now Black's move the Kt P should only be advanced one square since the White King is at Kt 1.
+
+If K - Kt 1, P - Kt 7.
+
+and wins.
+
+It is in this analytical way that the student should try to learn. He will thus train his mind to follow a logical sequence in reasoning out any position. This example is excellent training, since it is easy to divide it into three stages and to explain the main point of each part.
+
+The next subject we shall study is the simple opposition, but before we devote our time to it I wish to call attention to two things.
+
+11. OBTAINING A PASSED PAWN
+
+When three or more Pawns are opposed to each other in some such position as the one in Example 24, there is always a chance for one side or the other of obtaining a passed Pawn.
+
+Example 24. —In the above position the way of obtaining a passed Pawn is to advance the centre Pawn.
+
+and as in this case the White Pawn is nearer to Queen than any of the Black Pawns, White will win. Now if it had been Black's move Black could play
+
+It would not be advisable to try to obtain a passed Pawn because the White Pawns would be nearer to Queen than the single Black Pawn.
+
+and the game properly played would be a draw. The student should work this out for himself.
+
+12. HOW TO FIND OUT WHICH PAWN WILL BE FIRST TO QUEEN
+
+When two Pawns are free, or will be free, to advance to Queen, you can find out, by counting, which Pawn will be the first to succeed.
+
+Example 25. —In this position whoever moves first wins.
+
+The first thing is to find out, by counting, whether the opposing King can be in time to stop the passed Pawn from Queening. When, as in this case, it cannot be done, the point is to count which Pawn comes in first. In this case the time is the same, but the Pawn that reaches the eighth square first and becomes a Queen is in a position to capture the adversary's Queen when he makes one. Thus:
+
+Now comes a little calculation. White can capture the Pawn, but if he does so, he will not, when Queening, command the square where Black will also Queen his Pawn. Therefore, instead of taking, he plays:
+
+The student would do well to acquaint himself with various simple endings of this sort, so as to acquire the habit of counting, and thus be able to know with ease when he can or cannot get there first. Once again I must call attention to the fact that a book cannot by itself teach how to play. It can only serve as a guide, and the rest must be learned by experience, and if a teacher can be had at the same time, so much the faster will the student be able to learn.
+
+13. THE OPPOSITION
+
+When Kings have to be moved, and one player can, by force, bring his King into a position similar to the one shown in the following diagram, so that his adversary is forced to move and make way for him, the player obtaining that advantage is said to have the opposition .
+
+Example 26. —Suppose in the above position White plays
+
+Now Black has the option of either opposing the passage of the White King by playing K - Q 3 or, if he prefers, he can pass with his own King by replying K - B 4. Notice that the Kings are directly opposed to each other, and the number of intervening squares between them is odd—one in this case.
+
+The opposition can take the form shown above, which can be called actual or close frontal opposition; or this form:
+
+which can be called actual or close diagonal opposition, or, again, this form:
+
+which can be called actual or close lateral opposition.
+
+In practice they are all one and the same. The Kings are always on squares of the same colour, there is only one intervening square between the Kings, and the player who has moved last " has the opposition ."
+
+Now, if the student will take the trouble of moving each King backwards as in a game in the same frontal, diagonal or lateral line respectively shown in the diagrams, we shall have what may be called distant frontal, diagonal and lateral opposition respectively.
+
+The matter of the opposition is highly important, and takes at times somewhat complicated forms, all of which can be solved mathematically; but, for the present, the student should only consider the most simple forms. (An examination of some of the examples of King and Pawns endings already given will show several cases of close opposition.)
+
+In all simple forms of opposition,
+
+when the Kings are on the same line and the number of intervening squares between them is even, the player who has the move has the opposition .
+
+Example 27. —The above position shows to advantage the enormous value of the opposition. The position is very simple. Very little is left on the board, and the position, to a beginner, probably looks absolutely even. It is not the case, however. Whoever has the move wins. Notice that the Kings are directly in front of one another, and that the number of intervening squares is even .
+
+Now as to the procedure to win such a position. The proper way to begin is to move straight up. Thus:
+
+Now White can exercise the option of either playing K - Q 5 and thus passing with his King, or of playing K - B 4 and prevent the Black King from passing, thereby keeping the opposition. Mere counting will show that the former course will only lead to a draw, therefore White takes the latter course and plays:
+
+If 4...K - K 3; 5 K - Kt 5 will win.
+
+Now by counting it will be seen that White wins by capturing Black's Knight Pawn.
+
+The process has been comparatively simple in the variation given above, but Black has other lines of defence more difficult to overcome. Let us begin anew.
+
+Now if 2 K - Q 3, K - Q 2, or if 2 K - K 3, K - K 2, and Black obtains the opposition in both cases. (When the Kings are directly in front of one another, and the number of intervening squares between the Kings is odd , the player who has moved last has the opposition.)
+
+Now in order to win, the White King must advance. There is only one other square where he can go, B 3, and that is the right place. Therefore it is seen that in such cases when the opponent makes a so-called waiting move, you must advance, leaving a rank or file free between the Kings. Therefore we have—
+
+Now, it would be bad to advance, because then Black, by bringing up his King in front of your King, would obtain the opposition. It is White's turn to play a similar move to Black's first move, viz.:
+
+which brings the position back to the first variation shown. The student would do well to familiarise himself with the handling of the King in all examples of opposition. It often means the winning or losing of a game.
+
+Example 28. —The following position is an excellent proof of the value of the opposition as a means of defence.
+
+White is a Pawn behind and apparently lost, yet he can manage to draw as follows:
+
+The position of the Pawns does not permit White to draw by means of the actual or close opposition, hence he takes the distant opposition: in effect if 1 K - B 1 (actual or close opposition), K - Q 7; 2 K - B 2, K - Q 6 and White cannot continue to keep the lateral opposition essential to his safety, because of his own Pawn at B 3. On the other hand, after the text move, if
+
+attacking the Pawn and forcing Black to play 6... K - K 6 when he can go back to Kt 3 as already shown, and always keep the opposition.
+
+Going back to the original position, if
+
+White does not play P × P, because P - K 5 will win, but plays:
+
+If 2...P × P ch; 3 K × P, followed by K - K 4, will draw.
+
+and mere counting will show that both sides Queen, drawing the game.
+
+If the student will now take the trouble to go back to the examples of King and Pawns which I have given in this book, [3] he will realise that in all of them the matter of the opposition is of paramount importance; as, in fact, it is in nearly all endings of King and Pawns, except in such cases where the Pawn-position in itself ensures the win.
+
+14. THE RELATIVE VALUE OF KNIGHT AND BISHOP
+
+Before turning our attention to this matter it is well to state now that two Knights alone cannot mate , but, under certain conditions of course, they can do so if the opponent has one or more Pawns.
+
+Example 29. —In the above position White cannot win, although the Black King is cornered, but in the following position, in which Black has a Pawn,
+
+White wins with or without the move. Thus:
+
+White cannot take the Pawn because the game will be drawn, as explained before.
+
+The reason for this peculiarity in chess is evident.
+
+White with the two Knights can only stalemate the King, unless Black has a Pawn which can be moved.
+
+Example 30. —Although he is a Bishop and a Pawn ahead the following position cannot be won by White.
+
+It is the greatest weakness of the Bishop, that when the Rook's Pawn Queens on a square of opposite colour and the opposing King is in front of the Pawn, the Bishop is absolutely worthless. All that Black has to do is to keep moving his King close to the corner square.
+
+Example 31. —In the above position White with or without the move can win. Take the most difficult variation.
+
+Now that we have seen these exceptional cases, we can analyse the different merits and the relative value of the Knight and the Bishop.
+
+It is generally thought by amateurs that the Knight is the more valuable piece of the two, the chief reason being that, unlike the Bishop, the Knight can command both Black and White squares. However, the fact is generally overlooked that the Knight, at any one time, has the choice of one colour only. It takes much longer to bring a Knight from one wing to the other. Also, as shown in the following Example, a Bishop can stalemate a Knight; a compliment which the Knight is unable to return.
+
+Example 32.
+
+The weaker the player the more terrible the Knight is to him, but as a player increases in strength the value of the Bishop becomes more evident to him, and of course there is, or should be, a corresponding decrease in his estimation of the value of the Knight as compared to the Bishop. In this respect, as in many others, the masters of to-day are far ahead of the masters of former generations. While not so long ago some of the very best amongst them, like Pillsbury and Tchigorin, preferred Knights to Bishops, there is hardly a master of to-day who would not completely agree with the statements made above.
+
+Example 33. —This is about the only case when the Knight is more valuable than the Bishop.
+
+It is what is called a " block position ," and all the Pawns are on one side of the board. (If there were Pawns on both sides of the board there would be no advantage in having a Knight.) In such a position Black has excellent chances of winning. Of course, there is an extra source of weakness for White in having his Pawns on the same colour-squares as his Bishop. This is a mistake often made by players. The proper way, generally, in an ending, is to have your Pawns on squares of opposite colour to that of your own Bishop. When you have your Pawns on squares of the same colour the action of your own Bishop is limited by them, and consequently the value of the Bishop is diminished, since the value of a piece can often be measured by the number of squares it commands. While on this subject, I shall also call attention to the fact that it is generally preferable to keep your Pawns on squares of the same colour as that of the opposing Bishop, particularly if they are passed Pawns supported by the King. The principles might be stated thus:
+
+When the opponent has a Bishop, keep your Pawns on squares of the same colour as your opponent's Bishop.
+
+Whenever you have a Bishop, whether the opponent has also one or not, keep your Pawns on squares of the opposite colour to that of your own Bishop.
+
+Naturally, these principles have sometimes to be modified to suit the exigencies of the position.
+
+Example 34. —In the following position the Pawns are on one side of the board, and there is no advantage in having either a Knight or a Bishop. The game should surely end in a draw.
+
+Example 35. —Now let us add three Pawns on each side to the above position, so that there are Pawns on both sides of the board.
+
+It is now preferable to have the Bishop, though the position, if properly played out, should end in a draw. The advantage of having the Bishop lies as much in its ability to command, at long range, both sides of the board from a central position as in its ability to move quickly from one side of the board to the other.
+
+Example 36. —In the above position it is unquestionably an advantage to have the Bishop, because, although each player has the same number of Pawns, they are not balanced on each side of the board. Thus, on the King's side, White has three to two, while on the Queen's side it is Black that has three to two. Still, with proper play, the game should end in a draw, though White has somewhat better chances.
+
+Example 37. —Here is a position in which to have the Bishop is a decided advantage, since not only are there Pawns on both sides of the board, but there is a passed Pawn (K R P for White, Q R P for Black). Black should have extreme difficulty in drawing this position, if he can do it at all.
+
+Example 38. —Again Black would have great difficulty in drawing this position.
+
+The student should carefully consider these positions. I hope that the many examples will help him to understand, in their true value, the relative merits of the Knight and Bishop. As to the general method of procedure, a teacher, or practical experience, will be best. I might say generally, however, that the proper course in these endings, as in all similar endings, is: Advance of the King to the centre of the board or towards the passed Pawns, or Pawns that are susceptible of being attacked, and rapid advance of the passed Pawn or Pawns as far as is consistent with their safety.
+
+To give a fixed line of play would be folly. Each ending is different, and requires different handling, according to what the adversary proposes to do. Calculation by visualising the future positions is what will count.
+
+15. HOW TO MATE WITH A KNIGHT AND A BISHOP
+
+Now, before going back again to the middle-game and the openings, let us see how to mate with Knight and Bishop, and, then, how to win with a Queen against a Rook.
+
+With a Knight and a Bishop the mate can only be given in the corners of the same colour as the Bishop .
+
+Example 39. —In this example we must mate either at Q R 1 or K R 8. The ending can be divided into two parts. Part one consists in driving the Black King to the last line. We might begin, as is generally done in all such cases, by advancing the King to the centre of the board:
+
+Black, in order to make it more difficult, goes towards the white-squared corner:
+
+The first part is now over; the Black King is in the white-squared corner.
+
+The second and last part will consist in driving the Black King now from Q R 8 to Q R 1 or K R 8 in order to mate him. Q R 1 will be the quickest in this position.
+
+Black tries to make for K R 1 with his King. White has two ways to prevent that, one by 14 B - K 5, K - Kt 6; 15 Kt - K 3, and the other which I give as the text, and which I consider better for the student to learn, because it is more methodical and more in accord with the spirit of all these endings, by using the King as much as possible .
+
+It will be seen that the ending is rather laborious. There are two outstanding features: the close following by the King, and the controlling of the squares of opposite colour to the Bishop by the combined action of the Knight and King. The student would do well to exercise himself methodically in this ending, as it gives a very good idea of the actual power of the pieces, and it requires foresight in order to accomplish the mate within the fifty moves which are granted by the rules.
+
+16. QUEEN AGAINST ROOK
+
+This is one of the most difficult endings without Pawns. The resources of the defence are many, and when used skilfully only a very good player will prevail within the limit of fifty moves allowed by the rules. (The rule is that at any moment you may demand that your opponent mate you within fifty moves. However, every time a piece is exchanged or a Pawn advanced the counting must begin afresh.)
+
+Example 40. —This is one of the standard positions which Black can often bring about. Now, it is White's move. If it were Black's move it would be simple, as he would have to move his Rook away from the King (find out why), and then the Rook would be comparatively easy to win. We deduce from the above that the main object is to force the Black Rook away from the defending King, and that, in order to compel Black to do so, we must bring about the position in the diagram with Black to move. Once we know what is required, the way to proceed becomes easier to find. Thus:
+
+Not 1 Q - R 6, because R - B 2 ch; 2 K - Kt 6, R - B 3 ch; 3 K × R. Stalemate. (The beginner will invariably fall into this trap.)
+
+In a few moves we have accomplished our object. The first part is concluded. Now we come to the second part. The Rook can only go to a White square, otherwise the first check with the Queen will win it. Therefore
+
+(The student should find out by himself how to win when 3...R - Kt 8; 4 Q - K 5 ch, K - R 2.)
+
+Example 41. —The procedure here is very similar. The things to bear in mind are that the Rook must be prevented from interposing at Kt 1 because of an immediate mate, and in the same way the King must be prevented from going either to R 3 or B 1.
+
+Example 42. —We shall now examine a more difficult position.
+
+Many players would be deceived by this position. The most likely looking move is not the best. Thus suppose we begin
+
+The only defence, but, unfortunately, a very effective one, which makes it very difficult for White, since he cannot play 3 Q - K 6 because of 3...R - Kt 2 ch; 4 K - B 6, R - Kt 3 ch draws. Nor can he win quickly by 3 Q - Q B 5 ch because 3...K - K 1, 4 K - B 6, R - Q 3 ch ! driving back the White King.
+
+Now that we have seen the difficulties of the situation let us go back. The best move is
+
+If K - R 2; 2 Q - Kt 6 ch, K - R 1; 3 K - R 6 !
+
+If 3...R - Kt 2 ch; 4 K - B 6 leads to a position similar to those in Examples 40 and 41.
+
+and we have the position of Example 40 with Black to move.
+
+Let us go back again.
+
+The best place for the Rook away from the King. 3...K - R 2; 4 Q - Q 4, R - Kt 2 ch; 5 K - B 6 would lead to positions similar to those already seen.
+
+5 Q - Q 6 ch, K - Kt 2; 6 Q - K 5 ch, K - B 1; 7 K - Kt 6 would also win the Rook. The text move, however, is given to show the finesse of such endings. White now threatens mate at Q 8.
+
+White threatened mate at K R 8.
+
+and the Rook is lost.
+
+Note, in these examples, that the checks at long range along the diagonals have often been the key to all the winning manœuvres. Also that the Queen and King are often kept on different lines. The student should carefully go over these positions and consider all the possibilities not given in the text.
+
+He should once more go through everything already written before proceeding further with the book.
+
+## CHAPTER V
+
+End-Game Strategy
+
+We must now revert once more to the endings. Their importance will have become evident to the student who has taken the trouble to study my game with Janowski (Example 53). After an uneventful opening—a Ruy Lopez—in one of its normal variations, my opponent suddenly made things interesting by offering the exchange; an offer which, of course, I accepted. Then followed a very hard, arduous struggle, in which I had to defend myself against a very dangerous attack made possible by the excellent manœuvring of my adversary. Finally, there came the time when I could give back the material and change off most of the pieces, and come to an ending in which I clearly had the advantage. But yet the ending itself was not as simple as it at first appeared, and finally—perhaps through one weak move on my part—it became a very difficult matter to find a win. Had I been a weak end-game player the game would probably have ended in a draw, and all my previous efforts would have been in vain. Unfortunately, that is very often the case among the large majority of players; they are weak in the endings; a failing from which masters of the first rank are at times not free. Incidentally, I might call attention to the fact that all the world's champions of the last sixty years have been exceedingly strong in the endings: Morphy, Steinitz, and Dr. Lasker had no superiors in this department of the game while they held their titles.
+
+26. THE SUDDEN ATTACK FROM A DIFFERENT SIDE
+
+I have previously stated, when speaking about general theory, that at times the way to win consists in attacking first on one side, then, granted greater mobility of the pieces, to transfer the attack quickly from one side to the other, breaking through before your opponent has been able to bring up sufficient forces to withstand the attack. This principle of the middle-game can sometimes be applied in the endings in somewhat similar manner.
+
+Example 56.
+
+In the above position I, with the Black pieces, played:
+
+The idea, as will be seen very soon, is to play P - R 5 in order to fix White's King's side Pawns with a view to the future. It is evident to Black that White wants to bring his King to Q Kt 3 to support his two weak isolated Pawns, and thus to free his Rooks. Black, therefore, makes a plan to shift the attack to the King's side at the proper time, in order to obtain some advantage from the greater mobility of his Rooks.
+
+in order to force the Rook to Rook's square, keeping both Rooks tied up.
+
+Black begins to transfer his attack to the King's side.
+
+A serious mistake, which loses quickly. White should have played 8 K - Kt 3, when Black would have answered 8...R (R 5) - R 4; 9 P - B 3, and Black would have obtained an opening at K Kt 6 for his King, which in the end might give him the victory.
+
+Now the King cannot go to Kt 3, because of R - Kt 4 ch.
+
+If P × R, R × R; followed by R - K R 8 winning,
+
+and Black won after a few moves.
+
+Example 57. —Another good example, in which is shown the advantage of the greater mobility of the pieces in an ending, is the following from a game Capablanca-Kupchick played at the Havana Masters Tournament, 1913. The full score and notes of the game can be found in the book of the tournament.
+
+White's only advantage in the above position is that he possesses the open file and has the move, which will secure him the initiative. There is also the slight advantage of having his Pawns on the Queen's side united, while Black has an isolated Q R P. The proper course, as in the previous ending, is to bring the Rooks forward, so that at least one of them may be able to shift from one side of the board to the other, and thus keep Black's Rooks from moving freely. What this means in general theory has been stated already; it really means: keep harassing the enemy; force him to use his big pieces to defend Pawns. If he has a weak point, try to make it weaker, or create another weakness somewhere else and his position will collapse sooner or later. If he has a weakness, and he can get rid of it, make sure that you create another weakness somewhere else .
+
+From the position in question the game continued thus:
+
+with the object of repeating White's manœuvre, and also not to allow White the control of the open file.
+
+Black wants to bring his King to the centre of the board in order to be nearer to whatever point White decides to attack. The move is justified at least on the general rule that in such endings the King should be in the middle of the board. He does nothing after all but follow White's footsteps. Besides, it is hard to point out anything better. If 4...P - Q 4; 5 R - Kt 4 ch, followed by K - K 2, would leave Black in a very disagreeable position. If 4...P - K B 4; 5 R - Q 4! R × R? 6 P × R, R × P; 7 K - B 2, R - K 2; 8 R - Q R 4, winning the Q R P, which would practically leave White with a passed Pawn ahead on the Queen's side, as the three Pawns of Black on the King's side would be held by the two of White.
+
+The student should note that through the same manœuvre Black is forced into a position similar to the one shown in the previous ending.
+
+This move has a manifold object. It practically fixes all of Black's Pawns except the Q P, which is the only one that can advance two squares. It specially prevents the advance of Black's K B Pawns, and at the same time threatens the advance of White's K B Pawns to B 4 and B 5. By this threat it practically forces Black to play P - Q 4, which is all White desires, for reasons that will soon become evident.
+
+Evidently forced, as the only other move to save a Pawn would have been P × P, which would have left all Black's Pawns isolated and weak. If 8...P - Q 5; 9 R - K 4, K - Q 3; 10 P - Q Kt 4! R - K 4; 11 R - R 6, and Black's game is hopeless.
+
+Apparently very strong, since it forces the exchange of Rooks because of the threat R - R 3; but in reality it leads to nothing. The best chance was to play R - K K 1.
+
+Up to now White had played with finesse, but this last move is weak. R - R 6 was the proper way to continue, so as to force Black to give up his Q R P or Q B P.
+
+Again a bad move. 13 R - R 3 was the proper continuation, and if then 13...R - Kt 1; 14 P - Kt 3, K - Kt 2; 15 P - Kt 4, K - R 1; 16 R - Q Kt 3, with excellent winning chances; in fact, I believe, a won game.
+
+Black misses his only chance. R - Kt 1 would have drawn.
+
+He goes back with the King to support his K P, and thus be able to utilise his Rook. It is, however, useless, and only White's weak play later on gives him further chances of a draw.
+
+To prevent the Black Rook from controlling the open file
+
+He must keep his King on that side because White threatens to march with his King to R 6 via Kt 4.
+
+He can do nothing but wait for White. The text move stops White from moving his Rook, but only for one move.
+
+The only other move was K - R 2; when White could play R - Kt 7, or even P - Kt 5.
+
+A weak move, which gives Black a fighting chance. In this ending, as is often the case with most players, White plays the best moves whenever the situation is difficult and requires careful handling, but once his position seems to be overwhelming he relaxes his efforts and the result is nothing to be proud of. The right move was 28 R - Kt 7.
+
+Black misses his last chance: R - Kt 7 ch, forcing the King to B 3, in order to avoid the perpetual, would probably draw. The reader must bear in mind that my opponent was then a very young and inexperienced player, and consequently deserves a great deal of credit for the fight he put up.
+
+R - Kt 7 ch; followed by R - K R 7, offered better chances.
+
+This ending shows how easy it is to make weak moves, and how often, even in master-play, mistakes are made and opportunities are lost. It shows that, so long as there is no great advantage of material, even with a good position, a player, no matter how strong, cannot afford to relax his attention even for one move.
+
+27. THE DANGER OF A SAFE POSITION
+
+Example 58. —A good proof of the previous statement is shown in the following ending between Marshall and Kupchick in one of their two games in the same Tournament (Havana, 1913).
+
+It is evident that Marshall (White) is under great difficulties in the above position. Not only is he bound to lose a Pawn, but his position is rather poor. The best he could hope for was a draw unless something altogether unexpected happened, as it did. No reason can be given for Black's loss of the game except that he felt so certain of having the best of it with a Pawn more and what he considered a safe position, that he became exceedingly careless and did not consider the danger that actually existed. Let us see how it happened.
+
+The mistakes begin. This is the first. Black sees that he can take a Pawn without any danger, and does not stop to think whether there is anything better. R - B 7 ch was the right move. If then K - Kt 3, R × P. If instead White played K - K 4, then R - K 4 ch followed by R × R P.
+
+Mistake number two, and this time such a serious one as to almost lose the game. The proper move was to play P - B 4 in order to break up White's Pawns and at the same time make room for the Black King, which is actually in danger, as will soon be seen.
+
+Mistake number three and this time fatal. His best move was R (Kt 4) - R 4. After the text move there is no defence. Black's game is lost. This shows that even an apparently simple ending has to be played with care. From a practically won position Black finds himself with a lost game, and it has only taken three moves.
+
+If 4...P - B 4; 5 R - R 8 ch, K - Kt 3; 6 R (B 8) - Kt 8 ch, K - B 3; 7 R × P ch, R - Kt 3; 8 P - Kt 5 ch, K - K 2; 9 R (R 6) × R, P × R; 10 R - Kt 7 ch, K - K 1; 11 R × Kt P, and wins easily.
+
+The reason is evident. If 6...K - Kt 3; 7 P × P ch, R × P; 8 R × R, K × R; 9 R - R 8 ch, K - Kt 3; 10 P - R 5 mate.
+
+28. ENDINGS WITH ONE ROOK AND PAWNS
+
+The reader has probably realised by this time that endings of two Rooks and Pawns are very difficult, and that the same holds true for endings of one Rook and Pawns. Endings of two Rooks and Pawns are not very common in actual play; but endings of one Rook and Pawns are about the most common sort of endings arising on the chess board. Yet though they do occur so often, few have mastered them thoroughly. They are often of a very difficult nature, and sometimes while apparently very simple they are in reality extremely intricate. Here is an example from a game between Marshall and Rosenthal in the Manhattan Chess Club Championship Tournament of 1909-1910.
+
+Example 59.
+
+In this position Marshall had a simple win by R - B 7 ch, but played P - B 6, and thereby gave Black a chance to draw. Luckily for him Black did not see the drawing move, played poorly, and lost. Had Black been up to the situation he would have drawn by playing R - Q 3.
+
+Now White has two continuations, either ( a ) P - B 7, or ( b ) R - B 7 ch. We have therefore:
+
+and White will finally have to sacrifice the Rook for Black's Pawn. Or—
+
+a very important move, as against R - K B 3, R - K 7 wins.
+
+and White will finally have to sacrifice the Rook for the Pawn, or draw by perpetual check.
+
+If there were nothing more in the ending it would not be of any great value, but there are other very interesting features. Now suppose that after 1 P - B 6, R - Q 3; 2 P - B 7, Black did not realise that R - Q 1 was the only move to draw. We would then have the following position:
+
+Now there would be two other moves to try: either ( a ) R - Kt 3 ch, or ( b ) R - K B 3. Let us examine them.
+
+If P - Kt 6; R - R 5 ch wins, because if the King goes back, then R - R 6, and if the King goes up, then R - R 4 ch, followed by R - K B 4 wins.
+
+If R - Q 3 ch; K - K 4 wins.
+
+If P - Kt 6; R - Kt 3, and White will either capture the Pawn or go to K B 3, and come out with a winning ending.
+
+and White will either capture the Pawn or play R - K B 3, according to the circumstances, and come out with a winning ending.
+
+Now, going back to the position shown on page 122, suppose that after 1 P - B 6, R - Q 3; 2 R - B 7 ch, Black did not realise that K - Q 5 was the only move to draw, and consequently played K - Kt 3 instead, we would then have the following position:
+
+Now the best continuation would be:
+
+White threatened to check with the Rook at K 6.
+
+Best. If K - B 5; both P - R 4 and K - K 3 will win; the last-named move particularly would win with ease.
+
+This position we have arrived at is won by White, because there are two files between the opposing King and the Pawn from which the King is cut off by the Rook, and besides, the Pawn can advance to the fourth rank before the opponent's Rook can begin to check on the file. This last condition is very important, because if, instead of the position on the diagram, the Black Rook were at K R 1, and Black had the move, he could draw by preventing the advance of the Pawn, either through constant checks or by playing R - K B 1 at the proper time.
+
+Now that we have explained the reasons why this position is won, we leave it to the student to work out the correct solution.
+
+The fact that out of one apparently simple ending we have been able to work out several most unusual and difficult endings should be sufficient to impress upon the student's mind the necessity of becoming well acquainted with all kinds of endings, and especially with endings of Rook and Pawns.
+
+29. A DIFFICULT ENDING: TWO ROOKS AND PAWNS
+
+Following our idea that the best way to learn endings as well as openings is to study the games of the masters, we give two more endings of two Rooks and Pawns. These endings, as already stated, are not very common, and the author is fortunate in having himself played more of these endings than is generally the case. By carefully comparing and studying the endings already given (Examples 56 and 57) with the following, the student no doubt can obtain an idea of the proper method to be followed in such cases. The way of procedure is somewhat similar in all of them.
+
+Example 60. —From a game, Capablanca-Kreymborg, in the New York State Championship Tournament of 1910.
+
+It is Black's move, and no doubt thinking that drawing such a position (that was all Black played for) would be easy, he contented himself with a waiting policy. Such conduct must always be criticised. It often leads to disaster. The best way to defend such positions is to assume the initiative and keep the opponent on the defensive.
+
+The first move is already wrong. There is nothing to gain by this move. Black should play P - Q R 4; to be followed by P - Q R 5; unless White plays P - Q Kt 3. That would fix the Queen's side. After that he could decide what demonstration he could make with his Rooks to keep the opponent's Rooks at bay.
+
+This move not only prevents P - B 5 which Black intended, but threatens P - Kt 3, followed, after P × P ch, by the attack with one or both Rooks against Black's Q R P.
+
+probably with the idea of a demonstration on the King's side by R - Kt 3 and Kt 7.
+
+R - Q R 1 should have been played now, in order to force Black to defend with R - K 2. White, however, does not want to disclose his plan at once, and thus awaken Black to the danger of his position, hence this move, which seems to aim at the disruption of Black's Queen's side Pawns.
+
+This is a mistake. Black is unaware of the danger of his position. He should have played P - Kt 4; threatening R - R 3, and, by making this demonstration against White's K R P, stop the attack against his Queen's side Pawns, which will now develop.
+
+He could not play K - Q 3, because P - Q B 4 would win at least a Pawn. This in itself condemns his last move K - K 3, which has done nothing but make his situation practically hopeless.
+
+Now forced, but it is a little too late. He could not play 8...K R - B 2, because P - K B 4 would have left his game completely paralysed. Black now finally awakens to the danger, and tries to save the day by the counter-demonstration on the King's side, which he should have started before. Of course, White cannot play R × R P, because of R × R, followed by R - R 3, recovering the Pawn with advantage.
+
+Black is now in a very disagreeable position. If he played 9...P × P; 10 R × P would leave him in a very awkward situation, as he could not go back with the King, nor could he do much with either Rook. He practically would have to play 10...P - K R 3, when White would answer 11 P - Kt 4, threatening to win a Pawn by P - Kt 5, or, if that were not enough, he might play K - Q 4, to be followed finally by the entry of the King at B 5 or K 5.
+
+Again he cannot play P - K R 4, because P - K B 4 would leave him paralysed. The advance of his K R P would make White's K R P safe, and consequently his K R would have to retire to K B 2 to defend the Q R P. That would make it impossible for his King to go to Q 2, because of the Q R P, nor could he advance a single one of his Pawns. On the other hand, White would play P - Kt 4, threatening to win a Pawn by P - Kt 5, or he might first play K - Q 4, and then at the proper time P - Kt 5, if there was nothing better. Black meanwhile could really do nothing but mark time with one of his Rooks. Compare this bottling-up system with the ending in Example 57, and it will be seen that it is very similar.
+
+Probably wrong. P - Kt 4 at once was the right move. The text move gives Black good chances of drawing.
+
+This could never have happened had White played 12 P - Kt 4, as he could have followed it up by P - Kt 5 after Black's K - Q 3.
+
+Not good. P - K B 4 offered the best chances of winning by force. If then 14...R - Kt 2; 15 P - R 5, R - Kt 7 ch; 16 K - Q 3, R - K R 7; 17 R × P, R × R; 18 R × R, R × P; 19 R - R 6, with winning chances.
+
+Black misses his last chance. P - B 5 would draw. If then 15 P × P, R (Kt 2) - K 2 ch !; 16 K - B 1, R × P; 17 R × P, R - K 6 !
+
+R (Kt 7) - Kt 2 would have offered greater resistance, but the position is lost in any case. (I leave the student to work this out.)
+
+Nothing would avail. If 21...R - Kt 8; 22 R - R 6 ! R - Q 8 ch; 23 K - B 2, R - K R 8; 24 P - Kt 5, R × P; 25 R × P ch, K - Q 2; 26 R - Q R 6, and White will win easily.
+
+Black is desperate. He sees he can no longer defend his Pawns.
+
+Example 61. —From the game Capablanca-Janowski, New York National Tournament of 1913.
+
+Black's game has the disadvantage of his double Q B P, which, to make matters worse, he cannot advance, because as soon as Black plays P - Q Kt 3, White replies P - Q Kt 4. It is on this fact that White builds his plans. He will stop Black's Queen's side Pawns from advancing, and will then bring his own King to K 3. Then in due time he will play P - Q 4, and finally P - K 5, or P - K Kt 5, thus forcing an exchange of Pawns and obtaining in that way a clear passed Pawn on the King's file. It will be seen that this plan was carried out during the course of the game, and that White obtained his winning advantage in that way. The play was based throughout on the chance of obtaining a passed Pawn on the King's file, with which White expected to win.
+
+already preparing to play P - K Kt 5 when the time comes.
+
+Black wants to play P - Q B 4, but White, of course, prevents it.
+
+This King should come to the King's side, where the danger lurks.
+
+With the object of playing K - Kt 3 and P - Q R 4, followed by P × P, and thus have an open file for his Rook and be able to make a counter-demonstration on the Queen's side in order to stop White's advance on the right. White, however, also prevents this.
+
+Of course if P × P; Black will have all his Pawns on the Queen's side disrupted and isolated, and White can easily regain the lost Pawn by playing either Rook on the Q R file.
+
+He still wants to play P - Q B 4, but as it is easy to foresee that White will again prevent it, the text move is really a serious loss of time. Black should bring his King over to the other side immediately.
+
+The first part of White's strategic plan is now accomplished. Black's Pawns on the Queen's side are fixed for all practical purposes.
+
+If R × R; Kt P × R would have given White a very powerful centre. Yet it might have been the best chance for Black.
+
+The second part of White's strategical plan is now accomplished. It remains to find out if the advantage obtained is sufficient to win. White not only has a passed Pawn, but his King is in a commanding position in the centre of the board ready to support the advance of White's Pawns, or, if necessary, to go to Q B 5, or to move to the right wing in case of danger. Besides, White holds the open file with one of his Rooks. Altogether White's position is superior and his chances of winning are excellent.
+
+to prevent P - Q 4. Also Black fears to keep his Rook in front of his two King's side Pawns which he may want to utilise later.
+
+White threatens P - R 5, which would finally force Black to take, and then White would double his Rooks against the isolated Pawn and win it, or tie up Black's Rooks completely. The text move, however, only helps White; therefore Black had nothing better than to hold tight and wait. R - K 4 would not help much, as White would simply answer R - B 8, R - K 1; R (Kt 5) × R, and whichever Rook Black took, White would have an easy game. (The student should carefully study these variations.)
+
+K - Q 2 would not help much, but since he made the previous move he should now be consistent and play it.
+
+The winning tactics in all these endings have merely consisted in keeping the opponent's Rooks tied to the defence of one or more Pawns, leaving my own Rooks free for action. This is a general principle which can be equally applied to any part of the game. It means in general terms—
+
+Keep freedom of manœuvre while hampering your opponent.
+
+There is one more thing of great importance, and that is that the winning side has always had a general strategical plan capable of being carried out with the means at his disposal, while often the losing side had no plan at all, but simply moved according to the needs of the moment.
+
+30. ROOK, BISHOP AND PAWNS v. ROOK, KNIGHT AND PAWNS
+
+We shall now examine an ending of Rook, Bishop and Pawns against Rook, Knight and Pawns, where it will be seen that the Rook at times is used in the same way as in the endings already given.
+
+Example 62. —From the first game of the Lasker-Marshall Championship Match in 1907.
+
+In this position it is Black's move. To a beginner the position may look like a draw, but the advanced player will realise immediately that there are great possibilities for Black to win, not only because he has the initiative, but because of White's undeveloped Queen's side and the fact that a Bishop in such a position is better than a Knight (see Section 14). It will take some time for White to bring his Rook and Knight into the fray, and Black can utilise it to obtain an advantage. There are two courses open to him. The most evident, and the one that most players would take, is to advance the Pawn to Q B 4 and Q B 5 immediately in conjunction with the Bishop check at R 3 and any other move that might be necessary with the Black Rook. The other, and more subtle, course was taken by Black. It consists in utilising his Rook in the same way as shown in the previous endings, forcing White to defend something all the time, restricting the action of White's Knight and White's Rook, while at the same time keeping freedom of action for his own Rook and Bishop.
+
+This forces P - Q Kt 3, which blocks that square for the White Knight.
+
+bringing the Rook to attack the King's side Pawns so as to force the King to that side to defend them, and thus indirectly making more secure the position of Black's Queen's side Pawns.
+
+Note that the White Knight's sphere of action is very limited, and that after Kt - Q 2 White's own Pawns are in his way.
+
+This check accomplishes nothing. It merely drives Black's King where it wants to go. Consequently it is a very bad move. P - Q R 3 at once was the best move.
+
+Getting ready to shift the attack to the Queen's side, where he has the advantage in material and position.
+
+Notice how similar are the manœuvres with this Rook to those seen in the previous endings.
+
+Paralysing the action of the Knight and fixing the whole King's side.
+
+White cannot answer Kt - B 3, because B × Kt followed by K - K 4 will win a Pawn, on account of the check at K B 3 which cannot be stopped.
+
+Now the King attacks White's Pawns and all will soon be over.
+
+Merely to exhaust White's move, which will finally force him to move either the King or the Knight.
+
+The quickest way to win. White should resign.
+
+A very good example on Black's part of how to conduct such an ending.
