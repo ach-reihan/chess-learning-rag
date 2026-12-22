@@ -1,0 +1,4 @@
+subset,n,faithfulness,answer_relevancy,context_relevance,ragas_avg
+core_20,20,0.9167,0.7578,0.8875,0.854
+extended_5,5,0.9273,0.9394,1.0,0.9556
+all_25,25,0.9188,0.7941,0.91,0.8743

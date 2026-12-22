@@ -1,0 +1,26 @@
+id,subset,category,top1_score,top1_source,expected_source
+Q01,core_20,Rules,0.9479,rules_fide.txt,rules_fide.txt
+Q02,core_20,Rules,0.9675,rules_fide.txt,rules_fide.txt
+Q03,core_20,Rules,0.9333,rules_fide.txt,rules_fide.txt
+Q04,core_20,Rules,0.9619,rules_fide.txt,rules_fide.txt
+Q05,core_20,Rules,0.9504,glossary_terms.txt,rules_fide.txt
+Q06,core_20,Rules,0.9902,glossary_terms.txt,rules_fide.txt
+Q07,core_20,Repertoire,0.9714,repertoire_personal.txt,repertoire_personal.txt
+Q08,core_20,Repertoire,0.9351,repertoire_personal.txt,repertoire_personal.txt
+Q09,core_20,Repertoire,0.949,repertoire_personal.txt,repertoire_personal.txt
+Q10,core_20,Repertoire,0.9816,repertoire_personal.txt,repertoire_personal.txt
+Q11,core_20,Repertoire,0.9888,repertoire_personal.txt,repertoire_personal.txt
+Q12,core_20,Openings,0.994,openings_names.txt,openings_ideas.txt
+Q13,core_20,Openings,0.9286,repertoire_general.txt,repertoire_general.txt
+Q14,core_20,Endgame,0.9404,endgame.txt,endgame.txt
+Q15,core_20,Endgame,0.8596,endgame.txt,endgame.txt
+Q16,core_20,Middlegame,0.9977,middlegame.txt,middlegame.txt
+Q17,core_20,Champions,0.9998,champions.txt,champions.txt
+Q18,core_20,Champions,0.9961,champions_matches_2023_2026.txt,champions.txt
+Q19,core_20,Champions,0.9982,champions.txt,champions.txt
+Q20,core_20,Out of scope,0.0014,openings_names.txt,(Out of scope)
+Q21,extended_5,Champions,0.9998,champions.txt,champions_matches_2023_2026.txt
+Q22,extended_5,Middlegame,0.9999,tactics_strategy_extended.txt,tactics_strategy_extended.txt
+Q23,extended_5,Endgame,0.9855,endgame_extended.txt,endgame_extended.txt
+Q24,extended_5,Openings,0.9987,openings_names.txt,openings_extended.txt
+Q25,extended_5,Rules,0.9784,glossary_terms.txt,glossary_terms.txt|rules_fide.txt

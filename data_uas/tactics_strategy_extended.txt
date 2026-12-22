@@ -1,0 +1,625 @@
+# Extended Chess Tactics and Positional Strategy
+# Accessed: 2026-12-22
+# Source count: 12
+
+## Battery (chess)
+Source: https://en.wikipedia.org/wiki/Battery_(chess)
+
+A battery in chess is a formation that consists of two or more pieces on the same rank, file, or diagonal. It is a tactic involved in planning a series of captures to remove the protection of the opponent's king, or to simply gain a material advantage in the exchanges.
+Other chess authors limit battery to "an arrangement of two pieces in line with the enemy king on a rank, file, or diagonal so that if the middle piece moves a discovered check will be delivered." However, in Chessgames.com blogs and game annotations of other chess websites, the term is also used in cases where moving the middle piece will uncover a threat other than a check along the opened line.
+
+== Discussion and examples ==
+It is particularly effective to form a battery using rooks because they may be combined to occupy the same rank or file. In theory, bishops may also form a battery in a case of underpromotion of a pawn to a bishop occupying the same diagonal as the other bishop. In actual games, however, the queen and rooks are usually employed.
+Batteries are often used as part of a combination which may involve other types of chess tactics as well. In some chess openings, the queen is often involved in the set up, and becomes part of a battery but is reserved for the final capture in the series of exchange of pieces. For example, in the main line of the Closed Sicilian characterized by 1.e4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.d3 d6, where White's main options are 6.Be3 followed by Qd2 and 0-0-0; and 6.f4 followed by Nf3 and 0-0, White's intention is to form a battery with the rooks.
+
+---
+
+## Deflection (chess)
+Source: https://en.wikipedia.org/wiki/Deflection_(chess)
+
+Deflection in chess is a tactic that forces an opposing piece to leave the square, rank or file it occupies, thus exposing the king or a valuable piece. It is typically used in the context of a combination or attack, where the deflected piece is critical to the defence. Deflection may be used as a gambit to cause an opponent's piece to move to a less suitable square.
+Deflections are often used as part of a combination which may involve other types of chess tactics as well.
+If the deflected piece happens to be an overworked piece then the opponent's defence instantly crumbles, making victory imminent to the one who employed the deflection.
+
+---
+
+## Decoy (chess)
+Source: https://en.wikipedia.org/wiki/Decoy_(chess)
+
+In chess, a decoy is a tactic that lures an enemy man off its square and away from its defensive role. Typically this means away from a square on which it defends another piece or threat. The tactic is also called a deflection. Usually the piece is decoyed to a particular square via the sacrifice of a piece on that square. A piece so sacrificed is called a decoy. When the piece decoyed or deflected is the king, the tactic is known as attraction.  In general in the middlegame, the sacrifice of a decoy piece is called a diversionary sacrifice. 
+
+== Examples ==
+
+The game Honfi–Barczay, Kecskemet 1977, with Black to play, illustrates two separate decoys. First, the white queen is set up on c4 for a knight fork: 
+
+1... Rxc4! 2. Qxc4
+Next, the fork is executed by removing the sole defender of the a3-square: 
+
+2... Qxb2!+ 3. Rxb2 Na3+ 4. Kc1
+Finally, a zwischenzug decoys (attracts) the king to b2: 
+
+4... Bxb2+
+After either 5.Kxb2 Nxc4+ 6.Kc3 Rxe4, or 5.Kd1 Nxc4, Black is two pawns ahead and should win comfortably.
+
+In this position, after the moves 1.Rf8+ Kxf8 (forced) 2.Nd7+ Ke7 3.Nxb6, White wins the queen and the game. A similar, but more complex position is described by Huczek. 
+
+In the diagrammed position from Vidmar–Euwe, Carlsbad 1929, Black had just played 33...Qf4, threatening mate on h2. White now uncorks the elegant combination 34.Re8+ Bf8 (forced) 35.Rxf8+ (attraction) Kxf8 (forced) 36.Nf5+ (discovered check) Kg8 (36...Ke8 37.Qe7#) 37.Qf8+ (attraction) 1–0 Black resigns. (If 37...Kxf8 then 38.Rd8#. If 37...Kh7 then 38.Qg7#.) The combination after 33...Qf4 features two separate examples of the attraction motif.
+
+This example shows a position from the game Dementiev–Dzindzichashvili, URS 1972. White had just played 61.g6 (with the threat 62.Qh7+ Kf8 63.Qh8+ (63.Rxf5+ =) Ke7 64.Bh4+ and mate in one). However, Black continued with the crushing 61...Rh1+ (attraction) 62. Kxh1 (best) Nxg3+ (the white rook is pinned) 63.Kh2 Nxh5 and White has dropped his queen to the knight fork. In the game, White resigned after 61...Rh1+.
+
+Perhaps the most celebrated game featuring a decoy theme is Petrosian–Pachman, Bled 1961, which also involved a queen sacrifice. Pachman resigned after 19.Qxf6+ (attraction) Kxf6 20.Be5+ Kg5 21.Bg7! setting a mating net.  
+
+In the game Menchik–Graf, Semmering 1937, Graf resigned after 21.Rd7, deflecting Black's queen. (If 21...Qxd7, then 22.Qxh5 with mate to follow; 21.Qxh5 immediately wins only a pawn after 21...Qxh2+.)    
+
+Often a wing pawn serves as a decoy in endgames. In the game Ivkov–Taimanov, Belgrade 1956, Black resigned in the position shown because White has an easy win by using his passed a2-pawn as a decoy to lure Black's king away from the center and to the queenside, allowing easy promotion of the h6-pawn.
+
+---
+
+## Overloading (chess)
+Source: https://en.wikipedia.org/wiki/Overloading_(chess)
+
+Overloading (also overworking) is a chess tactic in which a defensive piece is given an additional defensive assignment which it cannot complete without abandoning its original defensive assignment.
+
+== Examples ==
+
+Krasenkow–Karpov, in the first round of the 2003 Corus chess tournament, reached the diagrammed position with Black to play. As the white rook on f1 is preventing the black queen from giving checkmate by capturing the pawn on f3, Black won immediately with 
+
+ 29... Re1!
+further pinning the white rook against the king and overloading the rook. White now cannot prevent the black queen from taking the f-pawn: if White tries to protect the rook with 30.Rxe1 or 30.Qc4, then 30...Qxf3#. If White sacrifices the rook by playing 30.Kg2, then 30...Rxf1 31.Kxf1 Qxf3+ and loses the other rook with 32...Qxd5.
+
+In Liviu-Dieter Nisipeanu–Anish Giri (see diagram), Giri (Black) played 
+
+ 30... Bxh3!
+overloading the g2-pawn, as 31.gxh3 is met with 31...f3 32.Re3 Qg5+. After 31.Qc3? Bg4, Nisipeanu resigned.
+
+An overload was also used in Rotlewi versus Rubinstein.
+
+---
+
+## Interference (chess)
+Source: https://en.wikipedia.org/wiki/Interference_(chess)
+
+In the game of chess, interference occurs when the line between an attacked piece and its defender is interrupted by sacrificially interposing a piece. It is a chess tactic which rarely arises and is therefore often overlooked. Opportunities for interference are rare because the defended object must be more valuable than the sacrificed piece, and the interposition must itself present a threat. Huczek defines interference as a tactic involving blocking moves that obstruct lines of attack. This definition may be  expanded by including blocking moves that disrupt lines of defense.
+
+== Examples ==
+
+In diagram A, White to play will apparently be obliged to retreat the knight from f5, because the squares to which it could advance are all guarded. The interference move 1.Nd6+, however, interrupts the black rook's defense of the black queen. If Black plays either 1...cxd6 or 1...Bxd6, White will capture Black's queen. Therefore, Black has no better play than 1...Rxd6 2.exd6 Qxe2 3.Rxe2 Bxd6, conceding the exchange for a pawn.
+A more subtle example of interference occurs when the interposing piece interrupts two lines simultaneously. In this case, the moving piece does not have to pose a threat by itself. Instead, it makes the opponent "trip over their own feet" because capturing the offending piece will necessarily break one line of defense or the other.
+
+In diagram B, White is at a material disadvantage and cannot promote the a-pawn because the black bishop guards the promotion square. The move 1.Nd5!, however, interferes with the bishop and with the black rooks' defense of each other. If 1...Bxd5, 2.Rxd8 is crushing. If 1...R8xd5, then 2.Rh8 mate. The best Black can do is 1...R2xd5, interfering with the bishop's guard of a8 and permitting 2.a8=Q.
+Although interferences are quite rare in actual play, they are a common theme in chess problems. The device in the diagram B example, in which a sacrifice occurs on the intersection of the defensive lines of two differently moving pieces, is known to problemists as a Novotny. Various other types of interference are given specific names in problem terminology, including the Grimshaw, Plachutta (where the two pieces both move orthogonally; see a good example by Tarrasch), anti-Bristol, Holzhausen and Wurzburg–Plachutta.
+
+---
+
+## Zwischenzug
+Source: https://en.wikipedia.org/wiki/Zwischenzug
+
+The zwischenzug (German: pronounced [ˈtsvɪʃənˌtsuːk], "intermediate move"; also called an in-between move or intermezzo) is a chess tactic in which a player, instead of playing the expected move (commonly a recapture), first interposes another move posing an immediate threat that the opponent must answer, and only then plays the expected move. It is a move that has a high degree of "initiative". Ideally, the zwischenzug changes the situation to the player's advantage, such as by gaining material or avoiding what would otherwise be a strong continuation for the opponent. When the intermediate move is a check, it is sometimes called an in-between check, zwischenschach, or zwischen-check.
+As with any fairly common chess tactic, it is impossible to pinpoint when the first zwischenzug was played. Three early examples are Lichtenhein–Morphy, New York 1857; Rosenthal–De Vere, Paris 1867; and Tartakower–José Raúl Capablanca, New York 1924. The first known use of the term zwischenzug, however, did not occur until 1933, when the prolific American chess authors Fred Reinfeld and Irving Chernev used it in their book Chess Strategy and Tactics.
+
+== History ==
+
+No one knows when the first zwischenzug was played, but the tactic existed long before the term itself was created. One early example was Lichtenhein–Morphy, New York 1857. In the diagram, White has just captured Black's knight on e4 and surely expected the recapture 10...dxe4 11.0-0, when White's king is safe and he has the better pawn structure. Morphy, the strongest player of the day, instead played the zwischenzug 10...Qh4! with the threat 11...Qxf2#, so White cannot save the bishop (11.Bf3?? Qxf2#). Moreover, 11.0-0 would be met by 11...Qxe4 12.Nc3 Qg6 (not 12...Qh4? 13.Nxd5!), when "Black has the two bishops and a compact position without serious weakness". Instead, White correctly played 11.Qe2 (forcing Black to weaken his pawns), but then erred with 11...dxe4 12.Be3? (after 12.0-0!, Black has only a slight advantage) Bg4! 13.Qc4? Bxe3!! and Morphy went on to win a brilliancy.
+
+Rosenthal–De Vere, Paris 1867, is another 19th-century example of a zwischenzug. De Vere had earlier sacrificed a piece for two pawns. White has just played 16.Bxb4. Instead of recapturing with 16...Qxb4+, De Vere first played the zwischenzug (specifically, a zwischenschach) 16...Rc1+! After 17.Kd2 Rxf1 18.Qxf1 Qxb4+ 19.Ke2 Qxf4 20.Qg1 Nxe5, De Vere's zwischenzug had netted him two more pawns, leaving him with the material advantage of four pawns for a knight. White resigned after twelve more moves.
+
+Another prominent example that brought the concept of zwischenzug, albeit not the term itself, to public attention was Tartakower–Capablanca, New York 1924. This was a game won by the reigning World Champion at one of the strongest tournaments of the early 20th century. In the position in the diagram, Tartakower (White) has just played 9.Bxb8, thinking he has caught Capablanca in a trap: if 9...Rxb8, 10.Qa4+ and 11.Qxb4 wins a bishop. However, Capablanca sprang the zwischenzug 9...Nd5!, protecting his bishop and also threatening 10...Ne3+, forking White's king and queen. After Tartakower's 10.Kf2 Rxb8, Capablanca had regained his piece and went on to win in 20 more moves. Note that after 10.Bf4 (instead of 10.Kf2), Black would not play 10...Nxf4??, which would still allow 11.Qa4+, winning a piece. Instead, after 10.Bf4 Black would play a second zwischenzug, 10...Qf6!, attacking the bishop again, and also renewing the threat of 11...Ne3+. After a move like 11.Qc1, Black could either take the bishop or consider yet a third zwischenzug with 11...Bd6.
+Alekhine, Reinfeld, and Tartakower and du Mont do not call 9...Nd5! a "zwischenzug" in their books (originally published in 1925, 1942, and 1952, respectively). Instead, they refer to it as, respectively, "a bit of finesse", a "sly interpolation", and an "intermediary manoeuvre".
+
+ 
+The earliest known use of the term zwischenzug did not occur until after all of these games. According to chess historian Edward Winter, the first known use was in 1933. Fred Reinfeld and Irving Chernev, annotating the game Max Euwe–Gyula Breyer, Vienna 1921, called Breyer's 27th move, 27...Nge3!, "an important Zwischenzug". The game can be played over here.
+
+== Additional examples ==
+
+The diagram shows another example.  Black, on move, plays
+
+ 1... Rxh4?
+expecting White to play 2.Qxh4, when Black retains a material advantage. However, White has a zwischenzug: 
+
+ 2. Qd8+!
+which is followed by 
+
+ 2... Kh7
+ 3. Qxh4+ Kg8
+ 4. Qxg3
+and White has won a rook, leaving him with a winning position.
+
+=== Mieses vs. Reshevsky ===
+
+A zwischenzug occurred in Mieses–Reshevsky, Margate 1935. From the position in the diagram, play continued:
+
+ 29. Nd4 Bxd4
+ 30. cxd4
+White must have expected 30...Qxd4 31.Qxc4 Re1+ and then 32.Kg2 gets him out of trouble, but Black has a zwischenzug:
+
+ 30... Re4!
+Making a double attack on the d-pawn and preventing the capture of his own pawn.  Now if 31.Qxc4, 31...Re1+ forces 32.Rxe1 and White loses his queen.
+
+=== L. Steiner vs. Helling ===
+
+L. Steiner–Helling, Berlin 1928, provides another example of the zwischenschach (in-between check). Black has just captured White's pawn on f2 with his knight (diagram). White responded with 
+
+ 16. Qxf2
+expecting the skewer 16...Bg3??, which he would refute with 17.Qxf7+! Rxf7 18.Re8#. Instead, Black first played the zwischenschach 
+
+ 16... Bh2+!
+Now 17.Kxh2 Qxf2 loses White's queen. The game continued 
+
+ 17.Kf1 Bg3!
+Not seeing the point, White blithely continued with his plan: 
+
+ 18. Qxf7+?? Rxf7+
+Now White realized that he is in check (that was the point of 16...Bh2+!), so his intended 19.Re8# is illegal. The forced 19.Bxf7+ Kxf7 would leave Black with queen for rook, an easily winning material advantage, so White resigned.
+
+=== Kerchev vs. Karastoichev ===
+
+In the game Zlatozar Kerchev–Emil Stefanov Karastoichev, 1965 (diagram), Black moved 
+
+ 1... Ng5
+discovering an attack on White's queen.  
+
+ 2. Qxg6
+If White moves the queen to another square, Black's knight captures White's rook on f3, winning the exchange. Instead of immediately recapturing the queen, Black played
+
+ 2... Nxf3+
+and White must get out of check.  After
+
+ 3. Bxf3 hxg6
+Black had won the exchange.
+
+=== Carlsen vs. Anand ===
+
+In game 5 of the 2013 World Chess Championship match, Carlsen had captured a bishop with 20.cxb6, and Anand maintained material balance by capturing a knight with 20...fxe4, also attacking White's bishop (diagram). Instead of immediately taking the pawn with 21.Bxe4, which would have given Anand the opportunity to fix his queenside pawn weaknesses with 21...axb6, Carlsen played the zwischenzug 
+
+ 21. b7
+After the necessary 
+
+ 21... Rab8
+ 22. Bxe4 Rxb7
+Anand's a- and c-pawns remained isolated. Black's weaker pawn structure was an important factor to Carlsen's initiative in this first decisive game of the match.
+
+---
+
+## Zugzwang
+Source: https://en.wikipedia.org/wiki/Zugzwang
+
+Zugzwang (from German 'compulsion to move'; pronounced [ˈtsuːktsvaŋ]) is a situation found in chess and other turn-based games wherein one player is put at a disadvantage because of their obligation to make a move; a player is said to be "in zugzwang" when any legal move will worsen their position.
+Although the term is used less precisely in games such as chess, it is used specifically in combinatorial game theory to denote a move that directly changes the outcome of the game from a win to a loss. Putting the opponent in zugzwang is a common way to help the superior side win a game, and in some cases it is necessary in order to make the win possible. More generally, the term can also be used to describe a situation where passing the turn, if this were allowed, would be the best move.
+The term zugzwang was used in German chess literature in 1858 or earlier, and the first known use of the term in English was by World Champion Emanuel Lasker in 1905. The concept of zugzwang was known to chess players many centuries before the term was coined, appearing in an endgame study published in 1604 by Alessandro Salvio, one of the first writers on the game, and in shatranj studies dating back to the early 9th century, over 1000 years before the first known use of the term. International chess notation uses the symbol "⊙" to indicate a zugzwang position.
+Positions with zugzwang occur fairly often in chess endgames, especially in king and pawn endgames and elementary checkmates (such as a rook and king against a lone king). According to John Nunn, positions of reciprocal zugzwang are surprisingly important in the analysis of endgames.
+
+== Etymology ==
+The word comes from German Zug 'move' + Zwang 'compulsion', so that Zugzwang means 'being forced to make a move'. Originally the term was used interchangeably with the term Zugpflicht 'obligation to make a move' as a general game rule. Games like chess and checkers have "zugzwang" (or "zugpflicht"): a player must always make a move on their turn even if this is to their disadvantage. Over time, the term became especially associated with chess.
+According to chess historian Edward Winter, the term had been in use in German chess circles in the 19th century.
+
+Pages 353–358 of the September 1858 Deutsche Schachzeitung had an unsigned article "Zugzwang, Zugwahl und Privilegien". Friedrich Amelung employed the terms Zugzwang, Tempozwang and Tempozugzwang on pages 257–259 of the September 1896 issue of the same magazine. When a perceived example of zugzwang occurred in the third game of the 1896–97 world championship match between Steinitz and Lasker, after 34...Rg8, the Deutsche Schachzeitung (December 1896, page 368) reported that "White has died of zugzwang".
+The earliest known use of the term zugzwang in English was on page 166 of the February 1905 issue of Lasker's Chess Magazine. The term did not become common in English-language chess sources until the 1930s, after the publication of the English translation of Nimzowitsch's My System in 1929.
+
+== History ==
+
+The concept of zugzwang, if not the term, must have been known to players for many centuries. Zugzwang is required to win the elementary (and common) king and rook versus king endgame, and the king and rook (or differently named pieces with the same abilities) have been chess pieces since the earliest versions of the game.
+Other than basic checkmates, the earliest published use of zugzwang may be in this study by Zairab Katai, which was published sometime between 813 and 833, discussing shatranj. After
+
+1. Re3 Ng1
+2. Kf5 Kd4
+3. Kf4
+puts Black in zugzwang, since the black king must abandon its attack on the white rook and thus allow the white king to trap the knight: 3...Kc4 4.Kg3 (or Kg4) Kd4 5.Re1 and White wins.
+
+The concept of zugzwang is also seen in the 1585 endgame study by Giulio Cesare Polerio, published in 1604 by Alessandro Salvio, one of the earliest writers on the game. The only way for White to win is 1.Ra1 Kxa1 2.Kc2, placing Black in zugzwang. The only legal move is 2...g5, whereupon White promotes a pawn first and then checkmates with 3.hxg5 h4 4.g6 h3 5.g7 h2 6.g8=Q h1=Q 7.Qg7#.
+Joseph Bertin refers to zugzwang in The Noble Game of Chess (1735), wherein he documents 19 rules about chess play. His 18th rule is: "To play well the latter end of a game, you must calculate who has the move, on which the game always depends."
+François-André Danican Philidor wrote in 1777 of the position illustrated that after White plays 36.Kc3, Black "is obliged to move his rook from his king, which gives you an opportunity of taking his rook by a double check  [sic], or making him mate". Lasker explicitly cited a mirror image of this position (White: king on f3, queen on h4; Black: king on g1, rook on g2) as an example of zugzwang in Lasker's Manual of Chess. The British master George Walker analyzed a similar position in the same endgame, giving a maneuver (triangulation) that resulted in the superior side reaching the initial position, but now with the inferior side on move and in zugzwang. Walker wrote of the superior side's decisive move: "throwing the move upon Black, in the initial position, and thereby winning".
+
+Paul Morphy is credited with composing the position illustrated "while still a young boy". After 1.Ra6, Black is in zugzwang and must allow mate on the next move with 1...bxa6 2.b7# or 1...B (moves) 2.Rxa7#.
+
+== Zugzwang in chess ==
+There are three types of chess positions: either none, one, or both of the players would be at a disadvantage if it were their turn to move. The great majority of positions are of the first type.  In chess literature, most writers call positions of the second type zugzwang, and the third type reciprocal zugzwang or mutual zugzwang.  Some writers call the second type a squeeze and the third type zugzwang.
+Normally in chess, having tempo is desirable because the player who is to move has the advantage of being able to choose a move that improves their situation. Zugzwang typically occurs when "the player to move cannot do anything without making an important concession".
+
+Zugzwang most often occurs in the endgame when the number of pieces, and so the number of possible moves, is reduced, and the exact move chosen is often critical. The first diagram shows the simplest possible example of zugzwang. If it is White's move, they must either stalemate Black with 1.Kc6 or abandon the pawn, allowing 1...Kxc7 with a draw. If it is Black's move, the only legal move is 1...Kb7, which allows White to win with 2.Kd7 followed by queening the pawn on the next move.
+The second diagram is another simple example. Black, on move, must allow White to play Kc5 or Ke5, when White wins one or more pawns and can advance their own pawn toward promotion. White, on move, must retreat their king, when Black is out of danger. The squares d4 and d6 are corresponding squares. Whenever the white king is on d4 with White to move, the black king must be on d6 to prevent the advance of the white king.
+In many cases, the player having the move can put the other player in zugzwang by using triangulation. This often occurs in king and pawn endgames. Pieces other than the king can also triangulate to achieve zugzwang, such as in the KQ vs. KR Philidor position. Zugzwang is a mainstay of chess compositions and occurs frequently in endgame studies.
+
+== Examples from games ==
+
+=== Fischer vs. Taimanov, second match game ===
+
+Some zugzwang positions occurred in the second game of the 1971 candidates match between Bobby Fischer and Mark Taimanov. In the position in the diagram, Black is in zugzwang because he would rather not move, but he must: a king move would lose the knight, while a knight move would allow the passed pawn to advance.  The game continued:
+
+85... Nf3
+86. h6 Ng5
+87. Kg6
+and Black is again in zugzwang.  The game ended shortly (because the pawn will slip through and promote):
+
+87... Nf3
+88. h7 Ne5+
+89. Kf6 1–0
+
+=== Fischer vs. Taimanov, fourth match game ===
+
+In the position shown, White has just gotten his king to a6, where it attacks the black pawn on b6, tying down the black king to defend it.  White now needs to get his bishop to f7 or e8 to attack the pawn on g6.  Play continued:
+
+57... Nc8
+58. Bd5 Ne7
+Now the bishop is able to make a waiting move. It is able to do so while maintaining access to f7, so that it can reach e8 safely, where it attacks the pawn on g6 and restricts the black king from c6.
+
+59. Bc4! Nc6
+60. Bf7 Ne7
+61. Be8
+and Black is in zugzwang.  Knights are unable to lose a tempo, so moving the knight would allow the bishop to capture the kingside pawns.  The black king must give way.
+
+61... Kd8
+62. Bxg6! Nxg6
+63. Kxb6 Kd7
+64. Kxc5
+and White has a winning position.  Either one of White's queenside pawns will promote or the white king will attack and win the black kingside pawns and a kingside pawn will promote.  Black resigned seven moves later.  Andy Soltis says that this is "perhaps Fischer's most famous endgame".
+
+=== Tseshkovsky vs. Flear, 1988 ===
+
+This position from a 1988 game between Vitaly Tseshkovsky and Glenn Flear at Wijk aan Zee shows an instance of "zugzwang" where the obligation to move makes the defense more difficult, but it does not mean the loss of the game.  A draw by agreement was reached eleven moves later.
+
+== Reciprocal zugzwang ==
+
+A special case of zugzwang is reciprocal zugzwang (also known as mutual zugzwang): a position that is in zugzwang regardless of which player's turn it is to move. The study of reciprocal zugzwang positions is considered part of endgame theory. In combinatorial game theory, a mutual zugzwang position is closely related to John Conway's concept of a zero game – one in which the player to move automatically loses.
+In practice, a reciprocal zugzwang position must have been reached by a previous move by one of the players, so only the player to move is actually in zugzwang. However, the other player must play carefully because one inaccurate move can often result in zugzwang themselves, for example by returning to the same position but on the other player's turn. That is unlike regular zugzwang, in which the superior side usually has a waiting move or can triangulate to put the opponent in zugzwang.
+The diagram shows a position of reciprocal zugzwang. If Black is to move, 1...Kd7 is forced, which loses because White will move 2.Kb7, promote the pawn, and win. If White is to move, the result is a draw because White must either stalemate Black with 1.Kc6 or allow Black to capture the pawn. Because each side would be in zugzwang if it were their move, it is a reciprocal zugzwang.
+
+=== Trébuchet ===
+
+An extreme type of reciprocal zugzwang, called trébuchet, is shown in the diagram. It is also called a full-point mutual zugzwang because it will result in a loss for the player in zugzwang, resulting in a full point for the opponent. Whoever is to move in this position must abandon their own pawn, thus allowing the opponent to capture it and proceed to promote their own pawn, resulting in an easily winnable position.
+
+== Mined squares ==
+
+Corresponding squares are squares of mutual zugzwang.  When there is only one pair of corresponding squares, they are called mined squares.  A player will fall into zugzwang if they move their king onto the square and their opponent is able to move onto the corresponding square.  In the diagram here, if either king moves onto the square marked with the dot of the same color, it falls into zugzwang if the other king moves into the mined square near them.
+
+== Zugzwang helps the defense ==
+
+Zugzwang usually works in favor of the stronger side, but sometimes it aids the defense.  In this position based on a game between Zoltán Varga and Péter Ács, it saves the game for the defense:
+
+1... Kc4!!
+Reciprocal zugzwang.
+
+2. Nc3 Kb4
+Reciprocal zugzwang again.
+
+3. Kd3 Bg7
+Reciprocal zugzwang again.
+
+4. Kc2 Bh6 5. Kd3 Bg7 6. Nd5+ Kxa4 7. Ke4 Kb5 8. Kf5 Kc5 9. Kg6 Bd4 10. Nf4 Kd6 11. h6 Ke7 12. h7 Bb2
+This position is a draw and the players agreed to a draw a few moves later.
+
+== Zugzwang in middlegames and complex endgames ==
+Alex Angos notes that, "As the number of pieces on the board increases, the probability for zugzwang to occur decreases." As such, zugzwang is very rarely seen in the middlegame.
+
+=== Sämisch vs. Nimzowitsch ===
+
+The game Fritz Sämisch–Aron Nimzowitsch, Copenhagen 1923, is often called the "Immortal Zugzwang Game". According to Nimzowitsch, writing in the Wiener Schachzeitung in 1925, this term originated in "Danish chess circles". Some consider the final position to be an extremely rare instance of zugzwang occurring in the middlegame. It ended with White resigning in the position in the diagram.
+White has a few pawn moves which do not lose material, but eventually he will have to move one of his pieces. If he plays 1.Rc1 or Rd1, then 1...Re2 traps White's queen; 1.Kh2 fails to 1...R5f3, also trapping the queen, since White cannot play 2.Bxf3 because the bishop is pinned to the king; 1.g4 runs into 1...R5f3 2.Bxf3? Rh2 mate. Angos analyzes 1.a3 a5 2.axb4 axb4 3.h4 Kh8 (waiting) 4.b3 Kg8 and White has run out of waiting moves and must lose material. Best in this line is 5.Nc3!? bxc3 6.Bxc3, which just leaves Black with a serious positional advantage and an extra pawn. Other moves lose material in more obvious ways.
+However, since Black would win even without the zugzwang, it is debatable whether the position is true zugzwang. Even if White could pass his move he would still lose, albeit more slowly, after 1...R5f3 2.Bxf3 Rxf3, trapping the queen and thus winning queen and bishop for two rooks. Wolfgang Heidenfeld thus considers it a misnomer to call this a true zugzwang position. See also Immortal Zugzwang Game § Objections to the sobriquet.
+
+=== Steinitz vs. Lasker ===
+
+This game between Wilhelm Steinitz and Emanuel Lasker in the 1896–97 World Chess Championship, is an early example of zugzwang in the middlegame. After Lasker's 34...Re8–g8!, Steinitz had no playable moves, and resigned. White's bishop cannot move because that would allow the crushing ...Rg2+. The queen cannot move without abandoning either its defense of the bishop on g5 or of the g2-square, where it is preventing ...Qg2#. Attempting to push the f-pawn to promotion with 35.f6 loses the bishop: 35...Rxg5 36. f7 Rg2+, forcing mate. The move 35.Kg1 allows 35...Qh1+ 36.Kf2 Qg2+ followed by capturing the bishop. The rook cannot leave the first rank, as that would allow 35...Qh1#. Rook moves along the first rank other than 35.Rg1 allow 35...Qxf5, when 36.Bxh4 is impossible because of 36...Rg2+; for example, 35.Rd1 Qxf5 36.d5 Bd7, winning. That leaves only 35.Rg1, when Black wins with 35...Rxg5! 36.Qxg5 (36.Rxg5? Qh1#) Qd6+ 37.Rg3 hxg3+ 38.Qxg3 Be8 39.h4 Qxg3+ 40.Kxg3 b5! 41.axb5 a4! and Black queens first. Colin Crouch calls the final position, "An even more perfect middlegame zugzwang than ... Sämisch–Nimzowitsch ... in the final position Black has no direct threats, and no clear plan to improve the already excellent positioning of his pieces, and yet any move by White loses instantly."
+
+=== Podgaets vs. Dvoretsky ===
+
+Soltis writes that his "candidate for the ideal zugzwang game" is the game Podgaets–Dvoretsky, USSR 1974: 1. d4 c5 2. d5 e5 3. e4 d6 4. Nc3 Be7 5. Nf3 Bg4 6. h3 Bxf3 7. Qxf3 Bg5! 8. Bb5+ Kf8! Black exchanges off his bad bishop, but does not allow White to do the same. 9. Bxg5 Qxg5 10. h4 Qe7 11. Be2 h5 12. a4 g6 13. g3 Kg7 14. 0-0 Nh6 15. Nd1 Nd7 16. Ne3 Rhf8 17. a5 f5 18. exf5 e4! 19. Qg2 Nxf5 20. Nxf5+ Rxf5 21. a6 b6 22. g4? hxg4 23. Bxg4 Rf4 24. Rae1 Ne5! 25. Rxe4 Rxe4 26. Qxe4 Qxh4 27. Bf3 Rf8!! 28. Bh1 If instead 28.Qxh4 then 28...Nxf3+ followed by 29...Nxh4 leaves Black a piece ahead. 28... Ng4 29. Qg2 (first diagram) Rf3!! 30. c4 Kh6!! (second diagram) Now all of White's piece moves allow checkmate or ...Rxf2 with a crushing attack (e.g. 31.Qxf3 Qh2#; 31.Rb1 Rxf2 32.Qxg4 Qh2#). That leaves only moves of White's b-pawn, which Black can ignore, e.g. 31.b3 Kg7 32.b4 Kh6 33.bxc5 bxc5 and White has run out of moves. 0–1
+
+=== Fischer vs. Rossetto ===
+
+In this 1959 game between future World Champion Bobby Fischer and Héctor Rossetto, 33.Bb3! puts Black in zugzwang.   If Black moves the king, White plays Rb8, winning a piece (...Rxc7 Rxf8); if Black moves the rook, 33...Ra8 or Re8, then not only does White gain a queen with 34.c8=Q+, but the black rook will also be lost after 35.Qxa8, 35.Qxe8 or 35.Rxe7+ (depending on Black's move); if Black moves the knight, Be6 will win Black's rook. That leaves only pawn moves, and they quickly run out. The game concluded:
+
+33... a5
+34. a4 h6
+35. h3 g5
+36. g4 fxg4
+37. hxg4 1–0
+
+== Zugzwang Lite ==
+
+Jonathan Rowson coined the term Zugzwang Lite to describe a situation, sometimes arising in symmetrical opening variations, where White's "extra move" is a burden. He cites as an example of this phenomenon in Hodgson versus Arkell at Newcastle 2001. The position diagrammed arose after 1. c4 c5 2. g3 g6 3. Bg2 Bg7 4. Nc3 Nc6 5. a3 a6 6. Rb1 Rb8 7. b4 cxb4 8. axb4 b5 9. cxb5 axb5 (see diagram). Here Rowson remarks, Both sides want to push their d-pawn and play Bf4/...Bf5, but White has to go first so Black gets to play ...d5 before White can play d4. This doesn't matter much, but it already points to the challenge that White faces here; his most natural continuations allow Black to play the moves he wants to. I would therefore say that White is in 'Zugzwang Lite' and that he remains in this state for several moves. The game continued 10. Nf3 d5 11. d4 Nf6 12. Bf4 Rb6 13. 0-0 Bf5 14. Rb3 0-0 15. Ne5 Ne4 16. h3 h5!? 17. Kh2. The position is still almost symmetrical, and White can find nothing useful to do with his extra move. Rowson whimsically suggests 17.h4!?, forcing Black to be the one to break the symmetry. 17... Re8! Rowson notes that this is a useful waiting move, covering e7, which needs protection in some lines, and possibly supporting an eventual ...e5 (as Black in fact played on his 22nd move). White cannot copy it, since after 18.Re1? Nxf2 Black would win a pawn. After 18. Be3?! Nxe5! 19. dxe5 Rc6! Black seized the initiative and went on to win in 14 more moves.
+
+Another instance of Zugzwang Lite occurred in Lajos Portisch–Mikhail Tal, Candidates Match 1965, again from the Symmetrical Variation of the English Opening, after 1. Nf3 c5 2. c4 Nc6 3. Nc3 Nf6 4. g3 g6 5. Bg2 Bg7 6. 0-0 0-0 7. d3 a6 8. a3 Rb8 9. Rb1 b5 10. cxb5 axb5 11. b4 cxb4 12. axb4 d6 13. Bd2 Bd7 (see diagram). Soltis wrote, "It's ridiculous to think Black's position is better. But Mikhail Tal said it is easier to play. By moving second he gets to see White's move and then decide whether to match it." 14. Qc1 Here, Soltis wrote that Black could maintain equality by keeping the symmetry: 14...Qc8 15.Bh6 Bh3. Instead, he plays to prove that White's queen is misplaced by breaking the symmetry. 14... Rc8! 15. Bh6 Nd4! Threatening 15...Nxe2+. 16. Nxd4 Bxh6 17. Qxh6 Rxc3 18. Qd2 Qc7 19. Rfc1 Rc8 Although the pawn structure is still symmetrical, Black's control of the c-file gives him the advantage. Black ultimately reached an endgame two pawns up, but White managed to hold a draw in 83 moves.
+
+== Zugzwang required to win ==
+Soltis listed some endgames in which zugzwang is required to win:
+
+King and rook versus king
+King and two bishops versus king
+King, bishop, and knight versus king
+Queen versus rook
+Queen versus knight
+Queen versus two bishops
+Queen versus two knights
+Positions where the stronger side can win in the ending of king and pawn versus king also generally require zugzwang to win.
+
+---
+
+## Pawn structure
+Source: https://en.wikipedia.org/wiki/Pawn_structure
+
+In a game of chess, the pawn structure (sometimes known as the pawn skeleton) is the configuration of pawns on the chessboard. Because pawns are the least mobile of the chess pieces, the pawn structure is relatively static and thus plays a large role in determining the strategic character of the position.
+
+== General observations ==
+Weaknesses in the pawn structure, such as isolated, doubled, or backward pawns and holes, once created, are usually permanent. Care must therefore be taken to avoid them (but there are exceptions—for instance see Boleslavsky hole below). In the absence of these structural weaknesses, it is not possible to assess a pawn formation as good or bad—much depends on the position of the pieces. The pawn formation, however, does determine the overall strategies of the players to a large extent, even if arising from unrelated openings. Pawn formations symmetrical about a vertical line (such as the e5-chain and the d5-chain) may appear similar, but they tend to have entirely different characteristics because of the propensity of the kings to castle on the kingside.
+Pawn structures often transpose into one another, such as the isolani into the hanging pawns, and vice versa. Such transpositions must be considered carefully and often mark shifts in game strategy.
+
+== The major pawn formations ==
+In his 1995 book Pawn Structure Chess, Andrew Soltis classified the major pawn formations into 17 categories. In 2015, the book Chess Structures, by Mauricio Flores Rios, further studied the subject, subdividing pawn structures into the 28 most important. For a formation to fall into a particular category, it need not have a pawn position identical to the corresponding diagram, but only close enough that the character of the game and the major themes are unchanged. It is typically the center pawns whose position influences the nature of the game the most.
+Structures with mutually attacking pawns are said to have tension. They are ordinarily unstable and tend to transpose into a stable formation with a pawn push or exchange. Play often revolves around making the transposition happen under favorable circumstances. For instance, in the Queen's Gambit Declined, Black waits until White develops the king's bishop to make the d5xc4 capture, transposing to the Slav formation (see below).
+
+=== Caro formation ===
+
+Openings: Primary: Caro–Kann. Other: French, Scandinavian (in the main line where White has to get the queen back from a5), Trompowsky (colors reversed), Alekhine's.
+Character: Slow-paced game.
+Themes for White: Outpost on e5, kingside space advantage, d4–d5 break, possibility of queenside majority in the endgame (typically after the exchange of White's d-pawn for Black's c-pawn).
+Themes for Black: Weakness of the d4-pawn, c6–c5 and e6–e5 breaks. The latter break is usually preferable, but harder for Black to achieve.
+
+=== Slav formation ===
+
+Openings: Primary: Queen's Gambit. Other: Catalan, Nimzo-Indian, Colle System, London System, and Trompowsky (with the latter three having their colors reversed).
+Character: Slow-paced game.
+Themes for White: Pressure on the c-file, weakness of Black's c-pawn (either after Black's ...b7–b5 or after d4–d5xc6 in response to ...e6–e5), the d4–d5 break.
+Themes for Black: e6–e5 and c6–c5 breaks.
+
+=== Sicilian – Scheveningen ===
+
+Openings: Primary: Sicilian (Najdorf, Richter–Rauzer and Sozin variations), Sicilian Scheveningen, and several other Sicilian variations. Other: King's English (colors reversed).
+Character: Complex, dynamic, sharp middlegame.
+Themes for White: Pressure on the d-file, space advantage, e4–e5 break (often prepared with f2–f4), f2–f4–f5 push, g2–g4–g5 blitz (see Keres Attack).
+Themes for Black: Pressure on the c-file, minority attack (and counterplay in general) on the queenside, pressure on White's pawn on e4 or e5, d6–d5 break, e6–e5 transposing into the Boleslavsky hole (see below).
+It used to be considered unwise for White to exchange a piece on c6 allowing the recapture bxc6, because the phalanx of Black's center pawns was thought to become very strong; however modern chess engines have shown ways for White to maintain a slight advantage even with Black's pawn on c6.
+
+=== Sicilian – Dragon ===
+
+Openings: Primary: Sicilian Dragon. Other: Pirc, King's English (with colors reversed).
+Character: Either a razor sharp middlegame with opposite side castling or a moderately sharp game with same side castling. The Sicilian Dragon requires a high level of opening memorization to play properly. This is especially true when it comes to the Yugoslav Attack in which White plays the moves Be3, f3, Qd2 and 0-0-0. Other variations include the following: the Classical Dragon, where White plays Be2 and 0-0; the Tal Attack, defined by Bc4 and 0-0; and the Fianchetto Defense, where White plays g3, Bg2 and 0-0. These less common variations lead to less tactical positions, with a potentially technical endgame.
+Themes for White: Outpost on d5, kingside attack (either f2–f4–f5 with kingside castling or h2–h4–h5 with queenside castling), weakness of Black's queenside pawn minority in the endgame.
+Themes for Black: Pressure on the long diagonal, queenside counterplay, exploiting White's often overextended kingside pawns in the endgame, d6–d5 break.
+Opening Lines: The most common variation of the Sicilian Dragon is the Yugoslav Attack. 1. e4 c5 2.Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 6. Be3 (the defining move of the Yugoslav attack) 6... Bg7 7. Qd2 0-0 8. f3 (necessary to prevent Black from playing 8...Ng4 to attack White's dark-squared bishop; 8.f3 also gives e4 extra defense and prepares to launch a pawn storm with the move g4) 8... Nc6 9. 0-0-0 (9.Bc4 is also a very common move in this position) 9... d5 (the main line; other ideas include 9...Nxd4 and 9...Bd7).
+
+=== Boleslavsky hole ===
+
+Openings: Primary: Sicilian Najdorf, Classical, Sveshnikov, Kalashnikov. Other: Sicilian Prins, Moscow, O'Kelly (2...a6), King's Indian, King's English (with colors reversed), Pirc, Philidor, Ruy Lopez (Spanish), Italian.
+Character: Open, dynamic game.
+Themes for White: Taking control of the d5 hole, exploiting the backward d6-pawn, f2–f4 break.
+Themes for Black: d6–d5 break, queenside minority attack, the c4-square.
+It is a paradoxical idea that Black can strive for equality by voluntarily creating a hole on d5. The entire game revolves around control of the d5-square. Black must play very carefully or White will place a knight on d5 and obtain a commanding positional advantage. Black almost always equalizes, and might even obtain a slight edge, if the d6–d5 break can be made. Black has two options for their queen's bishop: on e6 and on b7 (after a7–a6 and b7–b5). Unusually for an open formation, bishops become inferior to knights because of the overarching importance of d5: White will often exchange Bg5xf6, and Black usually prefers to give up their queen's bishop rather than a knight in exchange for a white knight if it gets to d5. This formation can be reached from the d5-chain formation after Black gets the c7–c6 break and exchanges the c-pawn for White's d-pawn. 
+When White castles queenside, Black often delays castling because their king is quite safe in the center.
+
+=== Maróczy Bind ===
+
+Openings: Primary: Sicilian, King's Indian Defense. Other: Symmetrical English, King's English (with colors reversed), Queen's Indian Defense, Nimzo-Indian Defense.
+Character: Semi-open game.
+Themes for White: Nd4–c2–e3, fianchettoing one or both bishops, the Maróczy hop (Nc3–d5 followed by e4xd5 with terrific pressure on the e-file), kingside attack, c4–c5 and e4–e5 breaks.
+Themes for Black: b7–b5 break, f7–f5 break (especially with a fianchettoed king's bishop), d6–d5 break (prepared with e7–e6).
+The Maróczy bind, named after Géza Maróczy, has a fearsome reputation. Chess masters once believed that allowing the bind was a mistake as Black always gave White a significant advantage. Indeed, if Black does not quickly make a pawn break, their minor pieces will suffocate, with minor pieces lacking any squares to move to and possibly becoming cornered or pressed into a weak defense. Conversely, the formation takes time to set up and limits the activity of White's light-squared bishop, which can buy Black some breathing room to accomplish this break.
+
+=== Hedgehog ===
+
+Openings: Primary: Symmetrical English, Sicilian. Other: King's English (with colors reversed), King's Indian Defense (Sämisch), Queen's Indian Defense, Nimzo-Indian Defense, Nimzo–Larsen Attack.
+Character: Closed, Semi-open game.
+The Hedgehog is a formation similar to the Maróczy bind, and shares the strategic ideas with that formation. Typically, the Maróczy bind would transpose into the Hedgehog formation. 
+
+=== Rauzer formation ===
+
+Openings: Primary: King's Indian, Old Indian, Ruy Lopez (colors reversed), Italian Game. Sicilian Kramnik. The notation in the rest of this section refers to the version with the colors reversed.
+Character: Semi-open game.
+Themes for White: d6 weakness, c4–c5 push, a3–f8 diagonal, queenside pawn storm.
+Themes for Black: d4 weakness, a1–h8 diagonal, f4-square, kingside attack, trading pieces for a superior endgame.
+The Rauzer formation is named after Rauzer who introduced it in the Ruy Lopez. It can also rarely occur in the Ruy Lopez with colors reversed.
+
+It is considered to give Black excellent chances because d6 is much less of a hole than White's d4. If the black king's bishop is fianchettoed it is common to see it undeveloped to f8 to control the vital c5- and d6-squares, or remove White's dark-squared bishop, the guardian of the hole.
+The Rauzer formation is often misjudged by beginners. In the diagrammed game position, White appears to have a development lead while Black's position appears to be riddled with holes. In reality, it is Black who stands clearly better, because White has no real way to improve their position while Black can improve by exploiting the d4-square (see complete game on Java (Applet) board).
+
+=== Boleslavsky Wall ===
+
+Openings: Primary: King's Indian. Other: English, Pirc, Ruy Lopez, Philidor, Italian Game.
+Character: Semi-open game, slow buildup.
+Occurs after exchange of pawns on d4. Name given by Hans Kmoch.
+Themes for White: Exploitation of d6 weakness, e4–e5 and c4–c5 breaks, minority attack with b2–b4–b5.
+Themes for Black: Attacking the e4- and c4-pawns, d6–d5 and f7–f5 breaks, queenside play with a7–a5–a4.
+The wall is yet another structure that leaves Black with a d-pawn weakness, but prevents White from taking control of the center and gives Black active piece play and an opportunity to play on either side of the board.
+
+=== d5-chain ===
+
+Openings: Primary: King's Indian, Ruy Lopez (Spanish), Pirc. Other: Benoni, Philidor, Trompowsky, English, Italian Game, Four Knights Game (Scotch variation).
+Character: Closed game with opposite side activity.
+Themes for White: Massive queenside space advantage, c2–c4–c5 break (optionally prepared with b2–b4), prophylaxis with g2–g4 (after f2–f3), f2–f4 break.
+Themes for Black: Kingside attack, f7–f5 break, g7–g5–g4 break (after f2–f3), c7–c6 break, prophylaxis with c6–c5 or c7–c5 transposing to a full Benoni formation.
+The chain arises from a variety of openings but most commonly in the heavily analyzed King's Indian Classical variation. The theme is a race for a breakthrough on opposite flanks – Black must try to whip up a kingside attack before White's heavy pieces penetrate with devastating effect on the c-file. The position was thought to strongly favor White until a seminal game (Taimanov–Najdorf 1953) where Black introduced the maneuver Rf8–f7, Bg7–f8, Rf7–g7. When the chain arises in the Ruy Lopez, play is much slower with tempo being of little value and featuring piece maneuvering by both sides, Black focusing on the c7–c6 break and White often trying to play on the kingside with the f2–f4 break. This may transpose into the Boleslavsky hole formation or the Maróczy Bind after Black plays the c7–c6 break and exchanges the c-pawn for White's d-pawn. 
+
+=== e5-chain ===
+
+Openings: Primary: French. Other: Nimzowitsch, Trompowsky, Caro–Kann (Advance Variation), Bogo-Indian, London System, Colle System, Sicilian (Rossolimo, Alapin, Closed, O'Kelly), Nimzo–Larsen Attack (colors reversed), King's English (colors reversed).
+Character: Closed/semi-open but sharp game.
+Themes for White: Kingside mating attack, f2–f4–f5 break.
+Themes for Black: Exchanging the hemmed-in queen's bishop, c7–c5 and f7–f6 breaks.
+Due to White's kingside space advantage and development advantage, Black must generate counterplay or be mated. Novices often lose to the sparkling Greek gift sacrifice. Attacking the head of the pawn chain with f7–f6 is seen as frequently as attacking its base, because it is harder for White to defend the head of the chain than in the d5-chain. In response to exf6, Black accepts a backward e6-pawn in exchange for freeing their position (the b8–h2 diagonal and the semi-open f-file) and the possibility of a further e6–e5 break. If White exchanges with d4xc5 it is called the Wedge formation. White gets an outpost on d4 and the possibility of exploiting the dark squares while Black gets an overextended e5-pawn to work on.
+
+=== Modern Benoni formation ===
+
+Openings: Primary: Modern Benoni, King's Indian Defence, Ruy Lopez. Other: Italian Game, Modern Defense, Queen's Indian Defense, Trompowsky, Ruy Lopez (colors reversed), Italian Game (colors reversed), Réti Opening (colors reversed), King's Indian Attack (colors reversed), Sicilian Defense (Moscow, Rossolimo).
+Character: Semi-open game.
+Themes for White: Central pawn majority, e4–e5 break. Weak d6 pawn. 
+Themes for Black: Queenside pawn majority. e5 control. b7–b5, normally prepared by playing a7–a6 to support the advance. The b7–b6 is also possible, prior to b5, to prevent White from playing a2–a4–a5 which would stop b7–b5 since it would be able to capture en passant. c5–c4, sometimes as a sacrifice of a pawn, to clear the c5-square for a piece (normally a knight). Sometimes, Black can choose to play with a fianchetto of the dark square bishop by playing g7–g6 and Bg7. This bishop would control key squares like e5, and can be exchanged on c3 for a knight.
+
+=== Giuoco Piano – Isolani formation ===
+
+Openings: Primary: Giuoco Piano. Other: French (Steiner, Exchange), Ruy Lopez (Berlin, Møller, Anti-Marshall), Petrov, King's English, French (colors reversed), Sicilian Alapin (colors reversed), Queen's Gambit Accepted (3.e3 variation).
+Character: Open game.
+Themes for White: Developing active piece play or piece activity on one or both of the open files adjacent to the isolated queen pawn. Maintaining control over the weak square in front of the isolated queen pawn as it advances to prevent enemy blockade with the ultimate threat and goal of promotion. 
+Themes for Black: Blockading the isolani, trading pieces for a favorable endgame.
+
+=== Queen's Gambit – Isolani formation ===
+
+Openings: Primary: Queen's Gambit, Nimzo-Indian. Other: French, Sicilian Alapin, Symmetrical English, Caro–Kann, Queen's Gambit (colors reversed), Nimzo-Indian (colors reversed).
+Character: Open game.
+Themes for White: d4–d5 break, sacrifice of the isolani, outpost on e5, kingside attack.
+Themes for Black: Blockading the isolani, trading pieces for a favorable endgame.
+The isolani leads to lively play revolving around the d5-square. If Black can clamp down on the pawn, their positional strengths and threat of exchanges give them the advantage. If not, the threat of the d4–d5 break is ever-present, and the isolani can sometimes be sacrificed to unleash the potential of White's pieces, enabling White to whip up a whirlwind attack. Garry Kasparov is famous for the speculative d4–d5 sacrifice.
+
+=== Hanging pawns ===
+
+Openings: Primary: Queen's Gambit Declined, Nimzo-Indian. Other: Queen's Indian Defense, Symmetrical English, Sicilian (Alapin).
+Character: Open game.
+Themes for White: Line opening advance in the center, kingside attack.
+Themes for Black: Forcing a pawn advance and blockading the pair, conversion to isolani.
+The term is used almost exclusively for pawns on the c- and d-files, and usually for two pawns on the same rank (side by side). They can be a strength, a weakness or neutral, depending on the position. They are typically an attacking rather than a defensive asset. Like the isolani, the hanging pawns are a structural weakness but with them usually comes increased piece activity to compensate. The play revolves around Black trying to force one of the pawns to advance. If Black can establish a permanent blockade the game is positionally won. On the other hand, White aims to keep the pawns hanging, trying to generate a kingside attack leveraging off of their superior center control. Other themes for White include tactical possibilities and line opening breaks in the center. 
+
+=== Carlsbad formation ===
+
+Openings: Primary: Queen's Gambit Declined. Other: Caro–Kann (colors reversed), Colle System (colors reversed), London System (colors reversed).
+Character: Semi-open game.
+Themes for White: Minority attack on the queenside. e3–e4 break, sometimes prepared with f2–f3. e5 outpost, sometimes supported with f2–f4.
+Themes for Black: e4 outpost, kingside attack.
+
+=== Panov formation ===
+
+Openings: Primary: Queen's Gambit Declined, Caro–Kann (Panov Attack). Other: Alekhine Defense, QGD Tarrasch Defense (colors reversed), Symmetrical English (colors reversed).
+Character: Semi-open, dynamic game.
+Themes for White: Exploiting the dark squares, d6 outpost; queenside majority in the endgame, with an advanced pawn.
+Themes for Black: e4 outpost, kingside attack, White's overextended pawn, e6–e5 and b7–b6 breaks.
+
+=== Stonewall formation ===
+
+Openings: Primary: Dutch Defense, Stonewall Attack. Other: Colle System, Bird's Opening.
+Character: Closed game, uncomplicated strategy.
+Themes: Exchanging the bad bishop, e4/e5 outposts, breaks on the c- and g-files.
+Players must carefully consider how to recapture on the e4/e5-square, since it alters the symmetric pawn formation and creates strategic subtleties. 
+
+=== Botvinnik system ===
+
+Openings: Primary: English, Dutch, King's Indian Attack. Other: Sicilian (Closed, Moscow), Vienna Game, Ruy Lopez, Bishop's Opening.
+Character: Closed game, uncomplicated strategy.
+Themes: Exchanging the bad bishop, d4/d5 outposts, breaks on the b- and f-files.
+This structure appears in one of Botvinnik's treatments of the English. Players must carefully consider how to recapture on the d4/d5-square, since it alters the symmetric pawn formation and creates strategic subtleties. Adding the typical White fianchetto of the king's bishop to this structure provides significant pressure along the long diagonal, and usually prepares the f2–f4–f5 break.
+
+=== Closed Sicilian formation ===
+
+Openings: Primary: Closed Sicilian, Closed English (colors reversed).
+Character: Closed, complicated position.
+Themes for White: Kingside pawn storm, c2–c3 and d3–d4 break.
+Themes for Black: Queenside pawn storm, a1–h8 diagonal.
+
+---
+
+## Minority attack
+Source: https://en.wikipedia.org/wiki/Minority_attack
+
+In chess, a minority attack is the advancement of one's pawns on the side of the board where one has fewer pawns than their opponent, intending to use their minority to strategically provoke a weakness (i.e, an isolated or backward pawn) in the opponent's pawn structure. The minority attack is a common middlegame plan that can be played in many pawn structures. The name might be misleading, as the "attack" does not involve tactics planned to produce checkmate or significant material gain, but rather a strategical and structural advantage for the attacking player.
+
+== Aspects ==
+The minority attack can be strengthened by the moving of one or both rooks to the files where the attacking player intends to advance their pawns, planning prophylactically for the opening of the files. Common openings that result in pawn structures where a minority attack is effective include the Queen's Gambit Declined and the Caro–Kann Defense. The minority attack occurs most commonly on the queenside, as players commonly castle kingside in openings where a minority attack is effective, and the advancement of the pawns on the side of the castled king is widely considered to severely weaken the king's safety.
+
+== Examples ==
+
+=== Karpov vs. Lautier, Dortmund 1995 ===
+
+This game, lauded as an example of a successful minority attack, demonstrates the goals and execution of the attack. In the diagrammed position, Anatoly Karpov has just played 20.b4! initiating the minority attack against grandmaster Joël Lautier. 
+After 
+
+20... Ng6 21. a4 a6 22. Bc3 Qg5 23. Bd4 Bxd4 24. Nxd4 Bd5 25. e4 Be6 26. Nf3 Qf4
+Karpov played
+
+27. b5!
+provoking a weakness and threatening to severely damage Black's pawn structure by capturing on a6 or c6, creating an isolated pawn and leaving Lautier three pawn islands.
+
+27... axb5 28. axb5
+The game lasted 44 moves before Lautier resigned due to Karpov's passed d-pawn and the weakness of Black's c-pawn.
+
+=== Petrosian vs. Krogius, Tbilisi 1959 ===
+
+In this position, World Champion Tigran Petrosian has just played 12.b4 against grandmaster Nikolai Krogius, initiating the minority attack and intending to advance both the a- and b-pawns to provoke weaknesses in Black's queenside majority. 
+After 
+
+12... Bf5 13. Bxf5 Nxf5
+Petrosian played 
+
+14. b5!
+On move 22, the advancement of White's queenside pawns resulted in a destruction of Black's queenside pawn structure and the creation of two isolated pawns for Black, creating a decisive advantage for Petrosian.
+
+=== Seirawan vs. Tal, Niksic 1983 ===
+
+In this position, Syrian-American grandmaster Yasser Seirawan has just played 13.b4 against the former world champion Mikhail Tal, expanding his a- and b-pawn minority on the queenside against Tal's a-, b-, and c-pawn majority. 
+Tal responded 
+
+13... a5!?
+counterattacking Seirawan's queenside and hoping to isolate the b-pawn. The game continued 
+
+14. Be2 axb4 15. axb4 Rxa1+ 16. Qxa1 Qe7 17. Qc3 Nc6
+when Seirawan continued 
+
+18. b5!
+removing the knight from the powerful c6-square and advancing his b-pawn. The game further continued 
+
+18... Nd8 19. 0-0 c5 20. bxc6 bxc6 21. Rd1
+and Black's weak c-pawn fell on move 33, creating a decisive structural advantage for Seirawan.
+
+---
+
+## Isolated pawn
+Source: https://en.wikipedia.org/wiki/Isolated_pawn
+
+In chess, an isolated pawn is a pawn that has no friendly pawn on an adjacent file. Isolated pawns are usually a weakness because they cannot be protected by other pawns. The square in front of the pawn may become a good outpost  for the opponent to anchor pieces. Isolated pawns most often become weaker in the endgame, as there are fewer pieces available to protect the pawn.
+Isolated pawns can, however, provide improved development and associated opportunities for counterplay that offset or even outweigh their weaknesses. The files adjacent to the isolated pawn are either open or half-open, providing two lanes of attack for the rooks and the queen. The absence of adjacent pawns may also aid mobilisation of the player's knights and bishops.
+An isolated pawn on the d-file is called an isolated queen pawn or simply an isolani. In addition to the open or half-open c- and e-files, the isolated queen pawn can provide good outposts on the c- and e-file squares diagonally forward of the pawn, which are especially favourable for the player's knights. The isolated queen pawn position favours a kingside attack, freeing both the light- and dark-squared bishops due to the absence of friendly pawns on the c- and e-files. Isolated queen pawns, however, suffer from the same weaknesses as other isolated pawns.
+Several openings can lead to isolated pawns, such as the French Defence, Nimzo-Indian Defence, Caro–Kann, and Queen's Gambit.
+
+== Weakness ==
+In the endgame, isolated pawns are a weakness in pawn structure because they cannot be defended by other pawns as with connected pawns. In the diagram above, the white pawn on e4 and the black pawn on a7 are isolated.
+Isolated pawns are weak for two reasons. First, the pieces attacking them usually have more flexibility than those defending them. Namely, the attacking pieces enjoy greater freedom to make other threats, while the defending pieces are restricted to the defence of the pawn. A defending piece is said to be "tied down" to the pawn, since it must stay rooted to the spot until the attacking piece has moved.
+The second reason is that the square immediately in front of the isolated pawn is weak, often providing an excellent outpost for a knight or other enemy piece, since it is immune to attack by a pawn. Also, an enemy piece on this square cannot be attacked by rooks, except from the sides or rear, since the file it is on is blocked by the isolated pawn. Thus an isolated pawn provides a typical example of what Wilhelm Steinitz called weak squares.
+
+== Isolated queen pawn ==
+An isolated queen pawn (IQP), called an isolani, is often a special case. An isolated queen pawn is one on the queen's file (d-file). Its weakness arises from two factors:
+
+Given the strategic and (usually) tactical importance of control of the centre, the pawn is important enough that the player must consistently defend it, but with no pawns available for its defence, the player must "tie down" a minor or major piece (in the opening, usually the king's knight or the queen) with that task.
+Similarly, when the isolani is on the third or fourth rank, the absence of adjoining pawns prevents the player from attacking or defending the square ahead of it (e.g. for White, squares d4 or d5, respectively). Because these squares are important central squares, the player will frequently be required to keep one or more pieces committed to the square's attack or defence.
+The presence of open or half-open king (e-) and queen's bishop (c-) files, however, as well as the outposts (for White) at e5 and c5,  enable the player with the IQP favourable attacking chances in the middlegame. Once the game reaches the endgame, the pawn's isolation becomes more of a weakness than a strength. Therefore, the player with the IQP must take advantage of its strength before an endgame is reached. Gallagher (2002) proposed that with four minor pieces each, an IQP is an advantage; with three minor pieces each, it is about even; and with two or fewer minor pieces each, it is a disadvantage. Sacrifice of the pawn by White and blockade of the pawn by Black are common themes.
+
+=== Strategy ===
+
+The diagram shows some of the optimum piece placements for both sides in an IQP position.
+
+==== White ====
+has rooks placed on the open c-file and semi-open e-file.
+has a knight ready to jump into the e5-square which the IQP supports. This can be a jumping-off point for an attack.
+has two pieces controlling the weak d5-square in front of the IQP (queen's knight and light-squared bishop).
+has three pieces preparing the thematic d4–d5 advance (queen's knight, light-squared bishop, and queen).
+has pinned the f6-knight against the black queen with the dark-squared bishop on g5, reducing Black's control of the crucial d5-square.
+Making use of this arrangement of pieces, White may plan to either advance thematically with d4–d5 opening the position and dissolving the IQP, or use the greater activity of his pieces to launch an attack probably making use of the e5-square for a knight and possibly lifting a rook to the kingside. Typically there may also be a sacrifice on e6 or f7. It is important that White try to use the IQP to support an attack or dissolve it before the endgame as it would then become weak. The advance d4–d5 or a tactic forcing Black to capture a piece on e5 and then recapturing with the d4-pawn would be typical ways of achieving this.
+
+==== Black ====
+has three pieces controlling the weak d5-square (king's knight, light-squared bishop, and e6-pawn). This helps to prevent White's thematic d4–d5 advance.
+has the dark-squared bishop pinning White's queen's knight to the e1-rook to reduce White's control of the crucial d5-square.
+has the light-squared bishop  well-placed to control the weakened light squares in the centre of the board.
+Black may decide to blockade the pawn on d4 with a piece (most likely a knight) or prevent its advance long enough to increase pressure on it until it falls. It is likely Black will try to place rooks on the open c-file and semi-open d-file to increase their activity and to increase the pressure on d4. It is crucial that Black prevents the d4–d5 break or otherwise renders it harmless. Black will try to exchange pieces as much as possible since the fewer the pieces on the board, the weaker the IQP becomes. Black needs to be wary of White using the e5-square to launch an attack, and keep vigilant for sacrifices on e6 and f7.
+
+---
+
+## Outpost (chess)
+Source: https://en.wikipedia.org/wiki/Outpost_(chess)
+
+In chess, an outpost is a square protected by a pawn (or rarely, two pawns) on the player's fourth, fifth, sixth, or seventh rank and which cannot be attacked by an opponent's pawn.  Such a square is a hole for the opponent (Hooper & Whyld 1992). In the figure to the right, c4 is an outpost, occupied by White's knight.  It cannot be attacked by Black's pawns – there is no pawn on the d-file and Black's pawn on the b-file is too far advanced.
+Outposts are a favourable position from which one can launch an attack, particularly using a knight. An outpost is even more effective where it is difficult to trade off with an equal valued piece, e.g., if the opponent only has a bishop of the opposite color to the outpost square's color. 
+Knights are most efficient when they are close to the enemy's stronghold. This is because of their short reach, something not true of bishops, rooks and queens. They are also more effective in the centre of the board than on the edges. Therefore, the ideal to be aimed at is an outpost in one of the central (c-, d-, e- or f-) files in an advanced position (e.g. the sixth rank) with a knight. Knowledge of outposts and their effectiveness is crucial in exploiting situations involving an isolated queen's pawn.
+On the other hand, Nimzowitsch argued when the outpost is in one of the flank (a-, b-, g- and h-) files the ideal piece to make use of the outpost is a rook. This is because the rook can put pressure on all the squares along the rank.
+A bishop on an outpost can also be powerful in its own right. Unlike knights and rooks, bishops also defend the pawns that protect them. Because of this, the outpost cannot be undermined by capturing the supporting pawn (unless there is another piece supporting it), as the bishop would simply recapture.
+
+---
+
+## Fianchetto
+Source: https://en.wikipedia.org/wiki/Fianchetto
+
+In chess, the fianchetto (English:  or spelling pronunciation ; Italian: [fjaŋˈketto] "little flank") is a pattern of development wherein a bishop is developed to the second rank of the adjacent b- or g-file, the knight pawn having been moved one or two squares forward.
+The fianchetto is a staple of many "hypermodern" openings, whose philosophy is to delay direct occupation of the centre with the plan of undermining and destroying the opponent's occupied centre. It also regularly occurs in Indian defences. The fianchetto is less common in Open Games (1.e4 e5), but the king bishop is sometimes fianchettoed by Black in the Ruy Lopez or by White in an uncommon variation of the Vienna Game.
+One of the major benefits of the fianchetto is that it often allows the fianchettoed bishop to become more active. A fianchettoed position, however, also presents some opportunities for the opponent: if the fianchettoed bishop can be exchanged, the squares the bishop was formerly protecting will become weak (see hole) and can form the basis of an attack (particularly if the fianchetto was performed on the kingside). 
+
+== Concept ==
+The diagram shows three different sorts of fianchetti (not from an actual game, but as examples collapsed into a single diagram). White's king bishop is in a regular fianchetto, with the knight pawn advanced one square and the bishop occupying the long diagonal. This is by far the most common type of fianchetto, seen in the Sicilian Dragon, Pirc Defence, Modern Defence, Modern Benoni, Grünfeld Defence, Nimzo-Indian, and King's Indian Defence, among other openings. The regular fianchetto of both bishops by a player is called a double fianchetto.  
+Black's queen bishop is also fianchettoed, but the knight pawn has moved forward two squares, making this a long fianchetto. The b-pawn also controls the c4-square, which is often advantageous. If White plays the King's Indian Attack 1.Nf3 2.g3, Black may play a long queenside fianchetto to oppose White's bishop and make it more difficult for White to play a c4 pawn break. A long fianchetto on the kingside is more rarely played, because it weakens the pawn shield in front of the castled position and controls a less important square. Nevertheless, Grob's Attack 1.g4 and the Borg Defence ("Grob" backwards) 1.e4 g5?! are sometimes played by players such as IM Michael Basman.
+White's queen bishop has moved to a3 in what is sometimes called an extended fianchetto. Rather than control the long diagonal, it takes aim at Black's f8-square. If Black moves his e-pawn, White can play Bxf8, after which Black will have to waste time on artificial castling after recapturing with his king. This tactic is often seen in the Evans Gambit and gives the Benko Gambit much of its bite. Black often plays ...Ba6 in the French Defence, and in the Queen's Indian Defence if White plays g3 in order to fianchetto his own bishop (Aron Nimzowitsch's move against the classical main line).
+
+== Four fianchettoed bishops ==
+
+The game Rubinstein–Nimzowitsch, Marienbad 1925, had four fianchettoed bishops, two developed knights, and two on their home squares. In this position, Nimzowitsch humorously pointed out in My System: "Each side castles now with a clear conscience, for not even the most hypermodern pair of masters can produce more than four fianchettoed Bishops!"
