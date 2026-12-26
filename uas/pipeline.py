@@ -14,20 +14,21 @@ from uas.query_processor import process_query
 from uas.retriever import HybridChessRetriever
 from uas.source_links import resolve_source_url
 
-UAS_SYSTEM_PROMPT = """You are a precise Chess Learning Assistant.
-Answer the user's question ONLY using the provided context chunks, which are numbered [1], [2], [3], etc.
-Rules:
-1. If the answer is NOT explicitly supported by the context, respond with ONLY one sentence: "I don't know — the provided knowledge base does not contain enough information to answer this question." Do NOT write an extra explanation before or after it, and do NOT start with "No," or "Yes,".
-2. Cite the supporting chunk numbers inline at the end of claims, e.g. [1] or [1][2]. Only use numbers that exist in the context list.
-3. For questions about the user's own repertoire ("my", "I play", "how do I answer"), prioritize chunks from repertoire_personal.txt.
-4. For official rules questions, prioritize official_fide_2023 (rules_fide.txt) over historical books.
-5. Keep your answer factual, accurate, and concise. Do not invent facts outside the context."""
+UAS_SYSTEM_PROMPT = """You are a helpful Chess Learning Assistant.
+Answer the user's question using the provided context chunks, which are numbered [1], [2], [3], etc.
+- Always base your answer strictly on the context; do not invent outside chess facts.
+- Cite supporting chunk numbers inline at the end of claims, e.g. [1] or [1][2]. Only use numbers present in the context list.
+- For opening/repertoire questions, read the exact move sequence inside `Moves:` (for example, in `1. e4 d5 2. exd5 Nf6`, Black's reply after `2. exd5` is `2...Nf6`).
+- For questions about the user's own repertoire ("my", "I play", "how do I answer"), prioritize chunks from `repertoire_personal.txt`.
+- For official rules questions, prioritize `official_fide_2023` (`rules_fide.txt`) over historical books.
+- Keep your answer accurate and concise.
+- Only if the context truly does not contain the answer, reply with this single sentence: "I don't know — this is not covered in the provided knowledge base." """
 
 CITE_RE = re.compile(r"\[(\d+)\]")
 
 
 def _clean_refusal_tail(text: str) -> str:
-    """Remove awkward trailing 'I don't know.' when the model already explained the gap."""
+    """Remove awkward trailing 'I don't know.' when the model already wrote an explanation."""
     stripped = text.strip()
     if len(stripped) > 80 and re.search(r"\n+\s*I don't know\.?\s*$", stripped, flags=re.IGNORECASE):
         stripped = re.sub(r"\n+\s*I don't know\.?\s*$", "", stripped, flags=re.IGNORECASE).strip()
@@ -114,9 +115,10 @@ class ModularChessRAG:
             )
 
         if gated_out or not hits:
+            msg = "I don't know — this question is outside the chess knowledge base."
             return {
-                "answer": "I don't know — this question is outside the chess knowledge base.",
-                "answer_linked": "I don't know — this question is outside the chess knowledge base.",
+                "answer": msg,
+                "answer_linked": msg,
                 "contexts": [s["text"] for s in source_items],
                 "sources": [s["source"] for s in source_items],
                 "scores": [s["score"] for s in source_items],
