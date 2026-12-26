@@ -38,11 +38,11 @@ def _build_corpus_df() -> pd.DataFrame:
         rows.append(
             {
                 "File": fp.name,
-                "Kategori": cat,
-                "Otoritas": auth,
-                "Ukuran (KB)": round(fp.stat().st_size / 1024, 1),
-                "Jumlah Chunk": CHUNK_COUNTS.get(fp.name, 0),
-                "Link Sumber": FILE_DEFAULT_URLS.get(fp.name, ""),
+                "Category": cat,
+                "Authority": auth,
+                "Size (KB)": round(fp.stat().st_size / 1024, 1),
+                "Chunks": CHUNK_COUNTS.get(fp.name, 0),
+                "Processed Source Link": FILE_DEFAULT_URLS.get(fp.name, ""),
             }
         )
     return pd.DataFrame(rows)
@@ -52,65 +52,92 @@ def _load_csv_safe(rel_path: str) -> pd.DataFrame:
     p = BASE_DIR / rel_path
     if p.exists():
         return pd.read_csv(p)
-    return pd.DataFrame({"Info": [f"File tidak ditemukan: {rel_path}"]})
+    return pd.DataFrame({"Info": [f"File not found: {rel_path}"]})
 
 
 def ask_chess(question: str):
     q = (question or "").strip()
     if not q:
-        return "Silakan tulis pertanyaan catur terlebih dahulu.", "", ""
+        yield (
+            "Please enter a chess question first.",
+            "*Waiting for question...*",
+            "",
+            gr.update(value="Ask Assistant", interactive=True),
+        )
+        return
+
+    # Immediate visual processing indicator
+    yield (
+        "⏳ **Processing your question...**\n\nRunning query rewriting, BM25 + FAISS hybrid search, Cross-Encoder reranking, and answer generation (`qwen3.5:9b`).",
+        "⏳ **Status:** Processing...",
+        "*Retrieving top-4 supporting chunks...*",
+        gr.update(value="Processing...", interactive=False),
+    )
 
     t0 = time.time()
     res = RAG.answer(q)
     elapsed = time.time() - t0
 
-    # Build clickable answer + source list
     ans_md = res["answer_linked"]
+
     if res["gated_out"]:
         status_md = (
-            f"**Status Gate:** DITOLAK (`score = {res['top_score']:.4f} < {RELEVANCE_THRESHOLD}`)\n\n"
-            f"**Waktu:** {elapsed:.1f} detik (LLM tidak dipanggil)"
+            f"**Gate Status:** REFUSED (`top_score = {res['top_score']:.4f} < {RELEVANCE_THRESHOLD}`)\n\n"
+            f"**Intent:** `{res['intent'] or ['none']}`\n\n"
+            f"**Elapsed Time:** `{elapsed:.1f}s` (LLM skipped)"
         )
-        sources_md = "*Tidak ada sumber digunakan karena pertanyaan di luar topik catur.*"
+        sources_md = "*No sources cited because this question is outside the chess knowledge base.*"
         passages_md = "\n\n---\n\n".join(
-            f"**[{it['id']}] {it['source']}** (skor: `{it['score']:.4f}`)\n\n```text\n{it['text'][:600]}\n```"
+            f"**[{it['id']}] [{it['source']}]({it['url']})** (score: `{it['score']:.4f}`)\n\n```text\n{it['text'][:600]}\n```"
             for it in res["source_items"]
         )
-        return f"{ans_md}\n\n---\n{sources_md}", status_md, passages_md
+        yield (
+            f"{ans_md}\n\n---\n{sources_md}",
+            status_md,
+            passages_md,
+            gr.update(value="Ask Assistant", interactive=True),
+        )
+        return
 
-    # List clickable sources (prioritize cited ones, fallback to all top-k)
     cited = set(res["valid_citations"])
-    src_lines = ["**Sumber yang Bisa Diklik:**"]
+    src_lines = ["**Processed Sources (Click to Jump to Exact Line in Repo):**"]
     for it in res["source_items"]:
-        mark = " *(dikutip)*" if it["id"] in cited else ""
+        mark = " *(cited)*" if it["id"] in cited else ""
         sec_info = f" — {it['section']}" if it["section"] else ""
         src_lines.append(
-            f"- **[{it['id']}]** [{it['source']}{sec_info}]({it['url']}) (skor: `{it['score']:.3f}`){mark}"
+            f"- **[{it['id']}]** [{it['source']}{sec_info}]({it['url']}) (score: `{it['score']:.3f}`){mark}"
         )
     if res["invalid_citations"]:
-        src_lines.append(f"\n*Catatan validasi: ID sitasi tidak valid {res['invalid_citations']} dihapus otomatis.*")
+        src_lines.append(
+            f"\n*Validation note: invalid citation IDs {res['invalid_citations']} were automatically removed.*"
+        )
 
     status_md = (
-        f"**Status Gate:** LOLOS (`top_score = {res['top_score']:.4f} ≥ {RELEVANCE_THRESHOLD}`)\n\n"
-        f"**Intent:** `{res['intent'] or ['umum']}`\n\n"
-        f"**Query Rewrite:** `{res['rewritten_query']}`\n\n"
-        f"**Validasi Sitasi:** `{len(res['valid_citations'])} valid / {len(res['invalid_citations'])} tidak valid`\n\n"
-        f"**Waktu:** {elapsed:.1f} detik"
+        f"**Gate Status:** PASS (`top_score = {res['top_score']:.4f} ≥ {RELEVANCE_THRESHOLD}`)\n\n"
+        f"**Intent:** `{res['intent'] or ['general']}`\n\n"
+        f"**Rewritten Query:** `{res['rewritten_query']}`\n\n"
+        f"**Citation Check:** `{len(res['valid_citations'])} valid / {len(res['invalid_citations'])} invalid`\n\n"
+        f"**Elapsed Time:** `{elapsed:.1f}s`"
     )
     passages_md = "\n\n---\n\n".join(
-        f"**[{it['id']}] [{it['source']}]({it['url']})** | skor: `{it['score']:.4f}`\n\n```text\n{it['text'][:900]}\n```"
+        f"**[{it['id']}] [{it['source']}]({it['url']})** | score: `{it['score']:.4f}`\n\n```text\n{it['text'][:900]}\n```"
         for it in res["source_items"]
     )
-    return f"{ans_md}\n\n---\n" + "\n".join(src_lines), status_md, passages_md
+    yield (
+        f"{ans_md}\n\n---\n" + "\n".join(src_lines),
+        status_md,
+        passages_md,
+        gr.update(value="Ask Assistant", interactive=True),
+    )
 
 
 def preview_file(filename: str) -> str:
     p = UAS_DATA_DIR / filename
     if not p.exists():
-        return "File tidak ditemukan."
+        return "File not found."
     url = FILE_DEFAULT_URLS.get(filename, "")
     content = p.read_text(encoding="utf-8", errors="replace")[:3500]
-    return f"**Sumber asli:** [{url}]({url})\n\n```text\n{content}\n```\n\n*(Menampilkan 3.500 karakter pertama)*"
+    return f"**Processed file:** [{filename}]({url})\n\n```text\n{content}\n```\n\n*(Showing first 3,500 characters)*"
 
 
 CORPUS_DF = _build_corpus_df()
@@ -134,12 +161,12 @@ with gr.Blocks(title="Chess Learning Assistant — RAG (UAS)") as demo:
             with gr.Row():
                 with gr.Column(scale=2):
                     q_input = gr.Textbox(
-                        label="Pertanyaan Catur (English)",
-                        placeholder="Contoh: What happens with threefold and fivefold repetition?",
+                        label="Chess Question",
+                        placeholder="Example: What happens with threefold and fivefold repetition?",
                         lines=2,
                     )
-                    ask_btn = gr.Button("Tanya Asisten", variant="primary")
-                    ans_out = gr.Markdown(label="Jawaban AI & Sumber")
+                    ask_btn = gr.Button("Ask Assistant", variant="primary")
+                    ans_out = gr.Markdown(label="AI Answer & Processed Sources")
                     gr.Examples(
                         examples=[
                             ["What happens with threefold and fivefold repetition?"],
@@ -149,40 +176,64 @@ with gr.Blocks(title="Chess Learning Assistant — RAG (UAS)") as demo:
                             ["How do I cook fried rice?"],
                         ],
                         inputs=q_input,
-                        label="Contoh Pertanyaan Cepat",
+                        label="Quick Example Questions",
                     )
                 with gr.Column(scale=1):
-                    gr.Markdown("### Jejak Retrieval & Gate")
-                    trace_out = gr.Markdown()
-                    with gr.Accordion("Lihat Potongan Teks Bukti (Top-4 Chunks)", open=False):
+                    gr.Markdown("### Retrieval & Gate Trace")
+                    trace_out = gr.Markdown("*Ask a question to inspect intent, query rewrite, gate status, and latency.*")
+                    with gr.Accordion("View Retrieved Evidence (Top-4 Chunks)", open=False):
                         passages_out = gr.Markdown()
 
-            ask_btn.click(ask_chess, inputs=q_input, outputs=[ans_out, trace_out, passages_out])
-            q_input.submit(ask_chess, inputs=q_input, outputs=[ans_out, trace_out, passages_out])
+            ask_btn.click(
+                ask_chess,
+                inputs=q_input,
+                outputs=[ans_out, trace_out, passages_out, ask_btn],
+                show_progress="full",
+            )
+            q_input.submit(
+                ask_chess,
+                inputs=q_input,
+                outputs=[ans_out, trace_out, passages_out, ask_btn],
+                show_progress="full",
+            )
 
         # TAB 2: DATA & PIPELINE
         with gr.Tab("Data & Pipeline"):
             gr.Markdown(
-                f"### Korpus Pengetahuan `data_uas/` — **13 File | {len(CHUNKS)} Structured Chunks**\n"
-                "Alur: *Structure-Aware Chunker* → *BM25 + FAISS (`bge-m3`)* → *RRF* → *`bge-reranker-v2-m3`* → *CRAG Gate (`τ=0.25`)* → *`qwen3.5:9b`*."
+                f"### Processed Corpus `data_uas/` — **13 Files | {len(CHUNKS)} Structured Chunks**\n"
+                "Pipeline: *Structure-Aware Chunker* → *BM25 + FAISS (`bge-m3`)* → *RRF* → *`bge-reranker-v2-m3`* → *CRAG Gate (`τ=0.25`)* → *`qwen3.5:9b`*."
             )
             gr.Dataframe(value=CORPUS_DF, interactive=False, wrap=True)
-            file_dd = gr.Dropdown(choices=FILE_NAMES, value=FILE_NAMES[0], label="Pratinjau Isi File Sumber")
+            file_dd = gr.Dropdown(choices=FILE_NAMES, value=FILE_NAMES[0], label="Preview Processed File")
             file_preview = gr.Markdown(value=preview_file(FILE_NAMES[0]))
             file_dd.change(preview_file, inputs=file_dd, outputs=file_preview)
 
-        # TAB 3: HASIL EVALUASI
-        with gr.Tab("Hasil Evaluasi"):
-            gr.Markdown("### Ringkasan Evaluasi Tersimpan (`eval/` & `eval_uas/`, Tanpa Memanggil API)")
-            gr.Markdown("#### 1. Perbandingan Tugas Baseline vs Exp 1")
+        # TAB 3: EVALUATION RESULTS
+        with gr.Tab("Evaluation Results"):
+            gr.Markdown("### Saved Evaluation Results (`eval/` & `eval_uas/`, No Live API Calls)")
+            gr.Markdown("#### 1. Baseline vs Chunking Experiment (Previous Assignment)")
             gr.Dataframe(value=_load_csv_safe("eval/comparison_summary.csv"), interactive=False)
-            gr.Markdown("#### 2. Ablasi Retrieval UAS (4 Mode)")
+            gr.Markdown("#### 2. UAS Retrieval Ablation (4 Modes)")
             gr.Dataframe(value=_load_csv_safe("eval_uas/retrieval_ablation.csv"), interactive=False)
-            gr.Markdown("#### 3. Ringkasan Skor RAGAS UAS (`ragas==0.4.4`, judge: `gemini-3.5-flash-lite`, `NaN: 0`)")
+            gr.Markdown("#### 3. UAS RAGAS Summary (`ragas==0.4.4`, judge: `gemini-3.5-flash-lite`, `NaN: 0`)")
             gr.Dataframe(value=_load_csv_safe("eval_uas/ragas_uas_summary.csv"), interactive=False)
-            with gr.Accordion("Lihat Skor Lengkap 25 Soal (ragas_uas_full.csv)", open=False):
+            with gr.Accordion("View Full 25-Question Scores (ragas_uas_full.csv)", open=False):
                 full_df = _load_csv_safe("eval_uas/ragas_uas_full.csv")
-                keep_cols = [c for c in ["id", "subset", "category", "gated_out", "top_score", "retrieved_sources", "faithfulness", "answer_relevancy", "context_relevance"] if c in full_df.columns]
+                keep_cols = [
+                    c
+                    for c in [
+                        "id",
+                        "subset",
+                        "category",
+                        "gated_out",
+                        "top_score",
+                        "retrieved_sources",
+                        "faithfulness",
+                        "answer_relevancy",
+                        "context_relevance",
+                    ]
+                    if c in full_df.columns
+                ]
                 gr.Dataframe(value=full_df[keep_cols] if keep_cols else full_df, interactive=False)
 
 if __name__ == "__main__":
