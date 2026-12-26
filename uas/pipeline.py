@@ -17,13 +17,21 @@ from uas.source_links import resolve_source_url
 UAS_SYSTEM_PROMPT = """You are a precise Chess Learning Assistant.
 Answer the user's question ONLY using the provided context chunks, which are numbered [1], [2], [3], etc.
 Rules:
-1. If the answer is NOT explicitly supported by the context, say "I don't know."
+1. If the answer is NOT explicitly supported by the context, respond with ONLY one sentence: "I don't know — the provided knowledge base does not contain enough information to answer this question." Do NOT write an extra explanation before or after it, and do NOT start with "No," or "Yes,".
 2. Cite the supporting chunk numbers inline at the end of claims, e.g. [1] or [1][2]. Only use numbers that exist in the context list.
 3. For questions about the user's own repertoire ("my", "I play", "how do I answer"), prioritize chunks from repertoire_personal.txt.
 4. For official rules questions, prioritize official_fide_2023 (rules_fide.txt) over historical books.
 5. Keep your answer factual, accurate, and concise. Do not invent facts outside the context."""
 
 CITE_RE = re.compile(r"\[(\d+)\]")
+
+
+def _clean_refusal_tail(text: str) -> str:
+    """Remove awkward trailing 'I don't know.' when the model already explained the gap."""
+    stripped = text.strip()
+    if len(stripped) > 80 and re.search(r"\n+\s*I don't know\.?\s*$", stripped, flags=re.IGNORECASE):
+        stripped = re.sub(r"\n+\s*I don't know\.?\s*$", "", stripped, flags=re.IGNORECASE).strip()
+    return stripped
 
 
 def _linkify_and_validate_citations(text: str, source_items: list[dict]) -> tuple[str, list[int], list[int]]:
@@ -43,7 +51,8 @@ def _linkify_and_validate_citations(text: str, source_items: list[dict]) -> tupl
             invalid_ids.append(num)
         return ""
 
-    linked = CITE_RE.sub(repl, text).strip()
+    cleaned = _clean_refusal_tail(text)
+    linked = CITE_RE.sub(repl, cleaned).strip()
     return linked, valid_ids, invalid_ids
 
 
@@ -106,8 +115,8 @@ class ModularChessRAG:
 
         if gated_out or not hits:
             return {
-                "answer": "I don't know.",
-                "answer_linked": "I don't know.",
+                "answer": "I don't know — this question is outside the chess knowledge base.",
+                "answer_linked": "I don't know — this question is outside the chess knowledge base.",
                 "contexts": [s["text"] for s in source_items],
                 "sources": [s["source"] for s in source_items],
                 "scores": [s["score"] for s in source_items],
@@ -120,9 +129,7 @@ class ModularChessRAG:
                 "top_score": round(top_score, 4),
             }
 
-        formatted_blocks = []
-        for item in source_items:
-            formatted_blocks.append(f"[{item['id']}] {item['text']}")
+        formatted_blocks = [f"[{item['id']}] {item['text']}" for item in source_items]
         formatted_context = "\n\n---\n\n".join(formatted_blocks)
 
         messages = self.prompt.format_messages(
