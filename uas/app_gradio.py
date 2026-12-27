@@ -18,6 +18,9 @@ from uas.source_links import FILE_DEFAULT_URLS
 print("Loading & chunking data_uas/...")
 CHUNKS = load_and_chunk_uas(UAS_DATA_DIR)
 CHUNK_COUNTS = Counter(c.metadata["source"] for c in CHUNKS)
+TOTAL_FILES = len(list(UAS_DATA_DIR.glob("*.txt")))
+TOTAL_KB = sum(p.stat().st_size for p in UAS_DATA_DIR.glob("*.txt")) / 1024.0
+TOTAL_CATEGORIES = len({c.metadata.get("category", "general") for c in CHUNKS})
 
 print("Building Dual Index (BM25 + FAISS bge-m3) & loading Reranker...")
 RETRIEVER = HybridChessRetriever(CHUNKS, load_reranker=True)
@@ -29,6 +32,123 @@ RAG = ModularChessRAG(
     use_gate=True,
 )
 print("Chess Learning Assistant UI ready!")
+
+
+def _card_row(section_label: str, items: list[str]) -> str:
+    parts = []
+    for idx, text in enumerate(items):
+        parts.append(
+            f"""
+            <div style="
+                border:1px solid var(--border-color-primary, #d1d5db);
+                background:var(--block-background-fill, transparent);
+                border-radius:8px;
+                padding:8px 12px;
+                font-size:12.5px;
+                font-weight:500;
+                color:var(--body-text-color, inherit);
+                white-space:nowrap;
+            ">{text}</div>
+            """
+        )
+        if idx < len(items) - 1:
+            parts.append(
+                '<span style="color:var(--body-text-color-subdued, #6b7280);font-size:14px;">&#8594;</span>'
+            )
+    return f"""
+    <div style="margin-top:10px;">
+      <div style="
+          font-size:11px;
+          font-weight:600;
+          letter-spacing:0.05em;
+          text-transform:uppercase;
+          color:var(--body-text-color-subdued, #6b7280);
+          margin-bottom:6px;
+      ">{section_label}</div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
+        {"".join(parts)}
+      </div>
+    </div>
+    """
+
+
+def _processing_box(title: str, detail: str) -> str:
+    return f"""
+    <div style="
+        margin-top:34px;
+        margin-bottom:10px;
+        padding:16px 18px;
+        border:1px solid var(--border-color-primary, #d1d5db);
+        background:var(--block-background-fill, transparent);
+        border-radius:8px;
+    ">
+      <div style="font-weight:600;font-size:14px;color:var(--body-text-color, inherit);margin-bottom:6px;">
+        {title}
+      </div>
+      <div style="font-size:13px;color:var(--body-text-color-subdued, #6b7280);line-height:1.5;">
+        {detail}
+      </div>
+    </div>
+    """
+
+
+HEADER_HTML = f"""
+<div style="
+    padding:10px 4px 18px 4px;
+    margin-bottom:12px;
+    border-bottom:1px solid var(--border-color-primary, #d1d5db);
+">
+  <h2 style="margin:0 0 4px 0;color:var(--body-text-color, inherit);font-weight:700;">
+    Chess Learning Assistant &mdash; Modular Hybrid RAG
+  </h2>
+  {_card_row("Architecture", [
+      "qwen3.5:9b (Ollama)",
+      "BM25 + FAISS (bge-m3)",
+      "RRF Fusion",
+      "bge-reranker-v2-m3",
+      "CRAG Gate (tau = 0.25)",
+  ])}
+  {_card_row("Workflow", [
+      "Data Acquisition (PGN, HTML, TSV, API)",
+      "Cleaning &amp; Chunking",
+      "Dual Indexing",
+      "Retrieval &amp; Generation",
+      "RAGAS Evaluation",
+  ])}
+</div>
+"""
+
+PIPELINE_CARDS_HTML = f"""
+<div style="margin:6px 0 18px 0;">
+  <div style="display:grid;grid-template-columns:repeat(4, minmax(140px, 1fr));gap:10px;margin-bottom:14px;">
+    <div style="border:1px solid var(--border-color-primary, #d1d5db);border-radius:8px;padding:12px 14px;background:var(--block-background-fill, transparent);">
+      <div style="font-size:11px;text-transform:uppercase;color:var(--body-text-color-subdued, #6b7280);margin-bottom:4px;">Processed Files</div>
+      <div style="font-size:20px;font-weight:700;color:var(--body-text-color, inherit);">{TOTAL_FILES}</div>
+    </div>
+    <div style="border:1px solid var(--border-color-primary, #d1d5db);border-radius:8px;padding:12px 14px;background:var(--block-background-fill, transparent);">
+      <div style="font-size:11px;text-transform:uppercase;color:var(--body-text-color-subdued, #6b7280);margin-bottom:4px;">Total Corpus Size</div>
+      <div style="font-size:20px;font-weight:700;color:var(--body-text-color, inherit);">{TOTAL_KB:.1f} KB</div>
+    </div>
+    <div style="border:1px solid var(--border-color-primary, #d1d5db);border-radius:8px;padding:12px 14px;background:var(--block-background-fill, transparent);">
+      <div style="font-size:11px;text-transform:uppercase;color:var(--body-text-color-subdued, #6b7280);margin-bottom:4px;">Structured Chunks</div>
+      <div style="font-size:20px;font-weight:700;color:var(--body-text-color, inherit);">{len(CHUNKS):,}</div>
+    </div>
+    <div style="border:1px solid var(--border-color-primary, #d1d5db);border-radius:8px;padding:12px 14px;background:var(--block-background-fill, transparent);">
+      <div style="font-size:11px;text-transform:uppercase;color:var(--body-text-color-subdued, #6b7280);margin-bottom:4px;">Categories</div>
+      <div style="font-size:20px;font-weight:700;color:var(--body-text-color, inherit);">{TOTAL_CATEGORIES}</div>
+    </div>
+  </div>
+  {_card_row("Data &amp; Retrieval Pipeline", [
+      "Raw Sources",
+      "Extraction Scripts",
+      "Structure-Aware Chunker",
+      "BM25 + FAISS (bge-m3)",
+      "RRF + bge-reranker-v2-m3",
+      "CRAG Gate (tau = 0.25)",
+      "qwen3.5:9b",
+  ])}
+</div>
+"""
 
 
 def _build_corpus_df() -> pd.DataFrame:
@@ -66,10 +186,16 @@ def ask_chess(question: str):
         )
         return
 
-    # Immediate visual processing indicator
+    # Immediate visual processing indicator with top spacing below Gradio progress bar
     yield (
-        "⏳ **Processing your question...**\n\nRunning query rewriting, BM25 + FAISS hybrid search, Cross-Encoder reranking, and answer generation (`qwen3.5:9b`).",
-        "⏳ **Status:** Processing...",
+        _processing_box(
+            "Processing your question...",
+            "Running query rewriting, BM25 + FAISS hybrid search, Cross-Encoder reranking, and answer generation (qwen3.5:9b).",
+        ),
+        _processing_box(
+            "Status: Processing...",
+            "Retrieving top-4 supporting chunks and checking CRAG relevance gate.",
+        ),
         "*Retrieving top-4 supporting chunks...*",
         gr.update(value="Processing...", interactive=False),
     )
@@ -100,10 +226,10 @@ def ask_chess(question: str):
         return
 
     cited = set(res["valid_citations"])
-    src_lines = ["**Processed Sources (Click to Jump to Exact Line in Repo):**"]
+    src_lines = ["**Processed Sources (Click to Open Exact Line in Repository):**"]
     for it in res["source_items"]:
         mark = " *(cited)*" if it["id"] in cited else ""
-        sec_info = f" — {it['section']}" if it["section"] else ""
+        sec_info = f" - {it['section']}" if it["section"] else ""
         src_lines.append(
             f"- **[{it['id']}]** [{it['source']}{sec_info}]({it['url']}) (score: `{it['score']:.3f}`){mark}"
         )
@@ -113,7 +239,7 @@ def ask_chess(question: str):
         )
 
     status_md = (
-        f"**Gate Status:** PASS (`top_score = {res['top_score']:.4f} ≥ {RELEVANCE_THRESHOLD}`)\n\n"
+        f"**Gate Status:** PASS (`top_score = {res['top_score']:.4f} >= {RELEVANCE_THRESHOLD}`)\n\n"
         f"**Intent:** `{res['intent'] or ['general']}`\n\n"
         f"**Rewritten Query:** `{res['rewritten_query']}`\n\n"
         f"**Citation Check:** `{len(res['valid_citations'])} valid / {len(res['invalid_citations'])} invalid`\n\n"
@@ -143,17 +269,8 @@ def preview_file(filename: str) -> str:
 CORPUS_DF = _build_corpus_df()
 FILE_NAMES = sorted(p.name for p in UAS_DATA_DIR.glob("*.txt"))
 
-with gr.Blocks(title="Chess Learning Assistant — RAG (UAS)") as demo:
-    gr.HTML(
-        """
-        <div style="background:#3D5E2A;color:#FFFFFF;padding:16px 20px;border-radius:10px;margin-bottom:10px;">
-          <h2 style="margin:0;color:#FFFFFF;">Chess Learning Assistant — Modular Hybrid RAG (UAS)</h2>
-          <p style="margin:4px 0 0 0;color:#EEEED2;font-size:14px;">
-            qwen3.5:9b (Ollama) &bull; BM25 + FAISS (bge-m3) + RRF &bull; bge-reranker-v2-m3 &bull; CRAG Gate (&tau; = 0.25)
-          </p>
-        </div>
-        """
-    )
+with gr.Blocks(title="Chess Learning Assistant - Modular Hybrid RAG") as demo:
+    gr.HTML(HEADER_HTML)
 
     with gr.Tabs():
         # TAB 1: CHAT
@@ -199,10 +316,8 @@ with gr.Blocks(title="Chess Learning Assistant — RAG (UAS)") as demo:
 
         # TAB 2: DATA & PIPELINE
         with gr.Tab("Data & Pipeline"):
-            gr.Markdown(
-                f"### Processed Corpus `data_uas/` — **13 Files | {len(CHUNKS)} Structured Chunks**\n"
-                "Pipeline: *Structure-Aware Chunker* → *BM25 + FAISS (`bge-m3`)* → *RRF* → *`bge-reranker-v2-m3`* → *CRAG Gate (`τ=0.25`)* → *`qwen3.5:9b`*."
-            )
+            gr.Markdown("### Processed Corpus (`data_uas/`)")
+            gr.HTML(PIPELINE_CARDS_HTML)
             gr.Dataframe(value=CORPUS_DF, interactive=False, wrap=True)
             file_dd = gr.Dropdown(choices=FILE_NAMES, value=FILE_NAMES[0], label="Preview Processed File")
             file_preview = gr.Markdown(value=preview_file(FILE_NAMES[0]))
@@ -211,11 +326,11 @@ with gr.Blocks(title="Chess Learning Assistant — RAG (UAS)") as demo:
         # TAB 3: EVALUATION RESULTS
         with gr.Tab("Evaluation Results"):
             gr.Markdown("### Saved Evaluation Results (`eval/` & `eval_uas/`, No Live API Calls)")
-            gr.Markdown("#### 1. Baseline vs Chunking Experiment (Previous Assignment)")
+            gr.Markdown("#### 1. Baseline vs Chunking Experiment")
             gr.Dataframe(value=_load_csv_safe("eval/comparison_summary.csv"), interactive=False)
-            gr.Markdown("#### 2. UAS Retrieval Ablation (4 Modes)")
+            gr.Markdown("#### 2. Retrieval Ablation (4 Modes)")
             gr.Dataframe(value=_load_csv_safe("eval_uas/retrieval_ablation.csv"), interactive=False)
-            gr.Markdown("#### 3. UAS RAGAS Summary (`ragas==0.4.4`, judge: `gemini-3.5-flash-lite`, `NaN: 0`)")
+            gr.Markdown("#### 3. RAGAS Summary (`ragas==0.4.4`, judge: `gemini-3.5-flash-lite`, `NaN: 0`)")
             gr.Dataframe(value=_load_csv_safe("eval_uas/ragas_uas_summary.csv"), interactive=False)
             with gr.Accordion("View Full 25-Question Scores (ragas_uas_full.csv)", open=False):
                 full_df = _load_csv_safe("eval_uas/ragas_uas_full.csv")
