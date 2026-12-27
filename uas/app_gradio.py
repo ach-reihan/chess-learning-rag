@@ -352,4 +352,9 @@ with gr.Blocks(title="Chess Learning Assistant - Modular Hybrid RAG") as demo:
                 gr.Dataframe(value=full_df[keep_cols] if keep_cols else full_df, interactive=False)
 
 if __name__ == "__main__":
-    demo.launch(share=True, debug=False)
+    try:
+        demo.launch(share=True, debug=False)
+    except KeyboardInterrupt:
+        print("\nGradio stopped cleanly.")
+    finally:
+        demo.close()
