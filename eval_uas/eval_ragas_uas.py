@@ -239,4 +239,7 @@ async def main_async():
 
 
 if __name__ == "__main__":
-    asyncio.run(main_async())
+    try:
+        asyncio.run(main_async())
+    except KeyboardInterrupt:
+        print("\nRAGAS evaluation interrupted cleanly.")
